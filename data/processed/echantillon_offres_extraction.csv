@@ -1,0 +1,1077 @@
+﻿job_id,titre,description,texte_normalise,code_rome,intitule_rome,type_contrat
+209VCCG,Data Engineer (H/F),"Ciril GROUP met son esprit d'innovation et son savoir-faire d'éditeur au service des acteurs publics et privés partout dans le monde, grâce à un écosystème complet de solutions interopérables : ERP, SIG, décisionnel, GMAO...
+Ciril GROUP Cloud complète cette offre logicielle par un hébergement Cloud souverain de haute qualité et haute sécurité certifié.
+En rejoignant nos équipes transverses, vous évoluerez dans un environnement dynamique où chaque service contribue à relever les défis variés de nos clients.
+
+Intégré(e) au sein de l'équipe de Nathalie (Manager DSI Applicative), nous recherchons un profil capable d'intervenir sur toute la chaîne de valeur de la donnée : ingestion → transformation → modélisation → exposition → visualisation
+
+Votre objectif est de transformer les données brutes en informations fiables et exploitables, afin de soutenir la prise de décision des équipes métiers.
+Vous intervenez à la fois sur l'architecture et les pipelines de données, la modélisation et la structuration des données et la mise à disposition de tableaux de bord et indicateurs décisionnels.
+Vous contribuez à la conception, la mise en place et l'exploitation de la plateforme de données de l'entreprise.
+
+Dans le cadre de vos missions, vous devrez notamment :
+
+1.      Participer à la conception de l'architecture data
+-       Contribuer à la définition et à l'évolution de l'architecture data (data warehouse, data lake).
+-       Participer au choix des technologies et des outils (ETL/ELT, stockage, orchestration).
+-       Définir les modèles de données adaptés aux besoins analytiques.
+-       Concevoir et maintenir des pipelines d'ingestion et de transformation de données (collecte, transformation, stockage).
+-       Automatiser les flux de données depuis différentes sources (bases de données, API, fichiers, outils métiers).
+-       Optimiser les performances des flux et des requêtes.
+-       Superviser et monitorer les pipelines de données.
+-       Garantir la qualité, la fiabilité et la cohérence des données.
+-       Mettre en place des mécanismes de contrôle et de validation des données.
+-       Documenter les architectures et procédures. 
+
+2.      Aide à la mise en œuvre d'un outil de BI
+-       Participer à la sélection et à l'implémentation d'un outil de Business Intelligence.
+-       Animer des ateliers pour recueillir et analyser les besoins métiers.
+-       Collaborer avec les équipes métiers pour définir les indicateurs clés (KPI).
+-       Intégrer et modéliser les données dans l'outil.
+-       Administrer la plateforme BI et optimiser le modèle de données.
+-       Développer et maintenir des rapports et tableaux de bord pour le suivi de la performance.
+-       Assurer la cohérence et la fiabilité des métriques utilisées.
+-       Travailler en étroite collaboration avec les équipes Qualité, Data et métiers.
+-       Contribuer à l'amélioration continue de la qualité des données.
+-       Contribuer à la documentation et au partage de bonnes pratiques autour de la donnée (data engineering, BI et gouvernance).
+-       Réaliser de la veille technologique et être force de proposition.
+
+Vous évoluerez dans un environnement agile, en interaction avec les équipes métiers et techniques.
+
+VOTRE PROFIL
+Issu(e) d'une formation supérieure en informatique ou en data (Bac+5), vous justifiez d'une expérience d'au moins 3 ans sur des problématiques liées à la gestion et à l'architecture des données.
+Vos compétences :
+Langages : Python, Java, PowerShell
+Bases de données et SGBD : PostgreSQL, Oracle
+Connaissance du concept d'ETL
+Dataviz : Power BI, BusinessObjects, Qlik Sense
+Data warehouse / stockage : BigQuery, Snowflake
+Versioning : Git
+Systèmes d'exploitation : OS Linux, Windows
+
+La connaissance de plateforme docker est un plus (conteneurisation, consommation de ressources).
+Une expérience en modélisation d'architecture data ou urbanisation du SI (Modèle C1 à C4) serait particulièrement appréciée.
+","data engineer (h/f) ciril group met son esprit d'innovation et son savoir-faire d'éditeur au service des acteurs publics et privés partout dans le monde, grâce à un écosystème complet de solutions interopérables : erp, sig, décisionnel, gmao... ciril group cloud complète cette offre logicielle par un hébergement cloud souverain de haute qualité et haute sécurité certifié. en rejoignant nos équipes transverses, vous évoluerez dans un environnement dynamique où chaque service contribue à relever les défis variés de nos clients. intégré(e) au sein de l'équipe de nathalie (manager dsi applicative), nous recherchons un profil capable d'intervenir sur toute la chaîne de valeur de la donnée : ingestion → transformation → modélisation → exposition → visualisation votre objectif est de transformer les données brutes en informations fiables et exploitables, afin de soutenir la prise de décision des équipes métiers. vous intervenez à la fois sur l'architecture et les pipelines de données, la modélisation et la structuration des données et la mise à disposition de tableaux de bord et indicateurs décisionnels. vous contribuez à la conception, la mise en place et l'exploitation de la plateforme de données de l'entreprise. dans le cadre de vos missions, vous devrez notamment : 1. participer à la conception de l'architecture data - contribuer à la définition et à l'évolution de l'architecture data (data warehouse, data lake). - participer au choix des technologies et des outils (etl/elt, stockage, orchestration). - définir les modèles de données adaptés aux besoins analytiques. - concevoir et maintenir des pipelines d'ingestion et de transformation de données (collecte, transformation, stockage). - automatiser les flux de données depuis différentes sources (bases de données, api, fichiers, outils métiers). - optimiser les performances des flux et des requêtes. - superviser et monitorer les pipelines de données. - garantir la qualité, la fiabilité et la cohérence des données. - mettre en place des mécanismes de contrôle et de validation des données. - documenter les architectures et procédures. 2. aide à la mise en œuvre d'un outil de bi - participer à la sélection et à l'implémentation d'un outil de business intelligence. - animer des ateliers pour recueillir et analyser les besoins métiers. - collaborer avec les équipes métiers pour définir les indicateurs clés (kpi). - intégrer et modéliser les données dans l'outil. - administrer la plateforme bi et optimiser le modèle de données. - développer et maintenir des rapports et tableaux de bord pour le suivi de la performance. - assurer la cohérence et la fiabilité des métriques utilisées. - travailler en étroite collaboration avec les équipes qualité, data et métiers. - contribuer à l'amélioration continue de la qualité des données. - contribuer à la documentation et au partage de bonnes pratiques autour de la donnée (data engineering, bi et gouvernance). - réaliser de la veille technologique et être force de proposition. vous évoluerez dans un environnement agile, en interaction avec les équipes métiers et techniques. votre profil issu(e) d'une formation supérieure en informatique ou en data (bac+5), vous justifiez d'une expérience d'au moins 3 ans sur des problématiques liées à la gestion et à l'architecture des données. vos compétences : langages : python, java, powershell bases de données et sgbd : postgresql, oracle connaissance du concept d'etl dataviz : power bi, businessobjects, qlik sense data warehouse / stockage : bigquery, snowflake versioning : git systèmes d'exploitation : os linux, windows la connaissance de plateforme docker est un plus (conteneurisation, consommation de ressources). une expérience en modélisation d'architecture data ou urbanisation du si (modèle c1 à c4) serait particulièrement appréciée.",M1811,Data engineer,CDI
+214YWWX,Alternance - Assistant(e) IA / BI (H/F),"Dans un contexte d'hypercroissance et d'industrialisation des processus, Côté Sushi accélère sa 
+transition vers l'automatisation et l'usage de l'IA. Ce poste est clé pour créer, déployer et 
+maintenir des agents IA, automatiser les flux inter-systèmes, structurer les données et 
+industrialiser les dashboards Power BI. Vous collaborerez au quotidien avec les équipes Supply, 
+Achats, Finance, QHSE et DSI. 
+
+VOS MISSIONS 
+1. Automatisation & agents IA : Vous concevez et déployez des agents IA opérationnels et des workflows automatisés pour 
+fiabiliser et accélérer les processus métier. 
+- Créer des agents IA dédiés aux thématiques supply, prévisionnel, achats et data 
+quality : définition des prompts structurés, paramétrage et documentation 
+- Développer des workflows Power Automate pour automatiser les flux ERP, la 
+gestion de fichiers, les alertes et les synchronisations inter-systèmes 
+- Mettre en place des alertes intelligentes sur les ruptures, anomalies et incohérences 
+data, ainsi que des systèmes de prédiction et d'alerting avancés 
+- Automatiser les prévisionnels de bout en bout : collecte, calcul, export et diffusion 
+
+2. Data Engineering & intégrations : Vous structurez et fiabilisez la donnée en construisant des pipelines robustes et des connexions 
+automatisées entre les systèmes. 
+- Traiter, nettoyer et structurer les données issues de sources multiples (ERP, 
+SharePoint, fichiers internes) 
+- Construire et maintenir des pipelines de données automatisés, fiables et 
+documentés 
+- Développer les connexions API entre l'ERP, SharePoint et Power BI 
+- Créer et maintenir les dictionnaires de données et référentiels, et assurer la 
+vérification systématique de la qualité des données 
+
+3. Business Intelligence : Vous concevez des tableaux de bord Power BI industrialisés, orientés décision, adoptés par les 
+équipes métier. 
+- Construire, optimiser et maintenir les dashboards Power BI : modélisation DAX, data 
+refresh incrémental, optimisation des performances 
+- Créer les modèles de données et mettre en place des conventions de nommage et 
+standards BI 
+- Définir et instrumenter les KPIs clés en lien avec les équipes Supply, Finance et 
+Achats 
+
+4. Support transverse & amélioration continue : Vous êtes un relais tech au sein des équipes, capable d'accompagner, de former et de documenter 
+pour ancrer les pratiques dans la durée. 
+- Accompagner les équipes dans la prise en main des outils IA et Power Platform : 
+formation, support, pédagogie 
+- Participer aux projets digitaux transverses (BI, automatisation, data) en lien avec la 
+DSI et la direction générale 
+- Produire une documentation technique systématique et des guides utilisateurs pour 
+chaque livrable déployé 
+
+
+PROFIL RECHERCHÉ 
+- Formation : étudiant(e) Bac+3 à Bac+5 en Data, BI, IA, digital ou informatique 
+- Une première expérience (stage ou alternance) en automatisation, BI ou data 
+engineering est un plus 
+- Forte capacité d'apprentissage, rigueur, logique et sens du détail 
+- Autonomie, organisation et espérit d'initiative : vous savez avancer seul(e) sur des 
+sujets complexes 
+- Pédagogie et aisance relationnelle pour interagir avec des équipes métier non 
+techniques 
+- Fort appétit pour la tech, la data et la supply chain 
+
+COMPÉTENCES TECHNIQUES 
+- Power Automate - niveau confirmé ou fort potentiel 
+- Power BI - modélisation & DAX 
+- SQL - un plus 
+- Notions d'API et intégrations inter-systèmes 
+- IA / LLM - Copilot Studio, agents IA 
+- Bases en Python appréciées 
+- Compréhension ERP / Supply Chain 
+
+
+Pourquoi nous rejoindre ? 
+- Contrat d'apprentissage uniquement 
+- Durée du contrat : 1 an 
+- Début de contrat : Septembre 2026 
+- Localisation : Paris 8e (St-Augustin / St-Lazare)","alternance - assistant(e) ia / bi (h/f) dans un contexte d'hypercroissance et d'industrialisation des processus, côté sushi accélère sa transition vers l'automatisation et l'usage de l'ia. ce poste est clé pour créer, déployer et maintenir des agents ia, automatiser les flux inter-systèmes, structurer les données et industrialiser les dashboards power bi. vous collaborerez au quotidien avec les équipes supply, achats, finance, qhse et dsi. vos missions 1. automatisation & agents ia : vous concevez et déployez des agents ia opérationnels et des workflows automatisés pour fiabiliser et accélérer les processus métier. - créer des agents ia dédiés aux thématiques supply, prévisionnel, achats et data quality : définition des prompts structurés, paramétrage et documentation - développer des workflows power automate pour automatiser les flux erp, la gestion de fichiers, les alertes et les synchronisations inter-systèmes - mettre en place des alertes intelligentes sur les ruptures, anomalies et incohérences data, ainsi que des systèmes de prédiction et d'alerting avancés - automatiser les prévisionnels de bout en bout : collecte, calcul, export et diffusion 2. data engineering & intégrations : vous structurez et fiabilisez la donnée en construisant des pipelines robustes et des connexions automatisées entre les systèmes. - traiter, nettoyer et structurer les données issues de sources multiples (erp, sharepoint, fichiers internes) - construire et maintenir des pipelines de données automatisés, fiables et documentés - développer les connexions api entre l'erp, sharepoint et power bi - créer et maintenir les dictionnaires de données et référentiels, et assurer la vérification systématique de la qualité des données 3. business intelligence : vous concevez des tableaux de bord power bi industrialisés, orientés décision, adoptés par les équipes métier. - construire, optimiser et maintenir les dashboards power bi : modélisation dax, data refresh incrémental, optimisation des performances - créer les modèles de données et mettre en place des conventions de nommage et standards bi - définir et instrumenter les kpis clés en lien avec les équipes supply, finance et achats 4. support transverse & amélioration continue : vous êtes un relais tech au sein des équipes, capable d'accompagner, de former et de documenter pour ancrer les pratiques dans la durée. - accompagner les équipes dans la prise en main des outils ia et power platform : formation, support, pédagogie - participer aux projets digitaux transverses (bi, automatisation, data) en lien avec la dsi et la direction générale - produire une documentation technique systématique et des guides utilisateurs pour chaque livrable déployé profil recherché - formation : étudiant(e) bac+3 à bac+5 en data, bi, ia, digital ou informatique - une première expérience (stage ou alternance) en automatisation, bi ou data engineering est un plus - forte capacité d'apprentissage, rigueur, logique et sens du détail - autonomie, organisation et espérit d'initiative : vous savez avancer seul(e) sur des sujets complexes - pédagogie et aisance relationnelle pour interagir avec des équipes métier non techniques - fort appétit pour la tech, la data et la supply chain compétences techniques - power automate - niveau confirmé ou fort potentiel - power bi - modélisation & dax - sql - un plus - notions d'api et intégrations inter-systèmes - ia / llm - copilot studio, agents ia - bases en python appréciées - compréhension erp / supply chain pourquoi nous rejoindre ? - contrat d'apprentissage uniquement - durée du contrat : 1 an - début de contrat : septembre 2026 - localisation : paris 8e (st-augustin / st-lazare)",M1419,Data analyst,alternance
+215FJMX,Chargé de traitement des données et Référent UNESS (H/F),"La faculté de santé Sorbonne Université assure l'enseignement des études médicales : du PASS au 3e cycle incluant DES, DESC et la thèse d'exercice et près de 300 DU et DIU. Elle forme les sages-femmes mais aussi des formations paramédicales : l'orthophonie, la psychomotricité et l'orthoptie.
+Elle prend une part majeure dans le processus d'universitarisation en accueillant des étudiants des IFSI, podologie et ergothérapie.
+La direction des Formations en Santé de Sorbonne Université, a en charge la coordination et la gestion des scolarités des différentes formations initiales de la faculté de santé, de la vie étudiante, de l'insertion et de l'orientation professionnelle et de la formation continue. Elle garantit la conformité réglementaire, l'harmonisation et la coordination des étapes administratives des différents cycles des études.
+Localisation : 27, rue Chaligny, 75012 Paris
+
+Fonctions : Chargé de traitement des données et Référent UNESS de la faculté de santé
+Catégorie : A
+Corps : ASI 
+BAP : J : Gestion administrative et E : Statistique
+
+Mission : Le chargé de traitement des données et référent UNESS est en charge des traitements des données issues des enquêtes et résultats aux examens et du suivi de l'outil applicatif UNESS. Ill assiste les usagers dans l'utilisation et l'appropriation de l'outil et participe à quelques activités à savoir la rédaction de tutoriels.
+
+Activités principales :
+- Traitement des données relatives aux études de santé
+- Assistance fonctionnelle dans l'utilisation de l'outil applicatif de l'UNESS
+- Gestion des examens sur la plateforme : Paramétrage et post traitement
+- Informe les usagers lors de nouvelles mises en place ou évolutions
+- Assure la formation des usagers
+- Rédige les tutoriels sur les outils applicatifs.","chargé de traitement des données et référent uness (h/f) la faculté de santé sorbonne université assure l'enseignement des études médicales : du pass au 3e cycle incluant des, desc et la thèse d'exercice et près de 300 du et diu. elle forme les sages-femmes mais aussi des formations paramédicales : l'orthophonie, la psychomotricité et l'orthoptie. elle prend une part majeure dans le processus d'universitarisation en accueillant des étudiants des ifsi, podologie et ergothérapie. la direction des formations en santé de sorbonne université, a en charge la coordination et la gestion des scolarités des différentes formations initiales de la faculté de santé, de la vie étudiante, de l'insertion et de l'orientation professionnelle et de la formation continue. elle garantit la conformité réglementaire, l'harmonisation et la coordination des étapes administratives des différents cycles des études. localisation : 27, rue chaligny, 75012 paris fonctions : chargé de traitement des données et référent uness de la faculté de santé catégorie : a corps : asi bap : j : gestion administrative et e : statistique mission : le chargé de traitement des données et référent uness est en charge des traitements des données issues des enquêtes et résultats aux examens et du suivi de l'outil applicatif uness. ill assiste les usagers dans l'utilisation et l'appropriation de l'outil et participe à quelques activités à savoir la rédaction de tutoriels. activités principales : - traitement des données relatives aux études de santé - assistance fonctionnelle dans l'utilisation de l'outil applicatif de l'uness - gestion des examens sur la plateforme : paramétrage et post traitement - informe les usagers lors de nouvelles mises en place ou évolutions - assure la formation des usagers - rédige les tutoriels sur les outils applicatifs.",M1405,Data scientist,CDD
+214RZRX,Développeur DevOps & Intégration IA (H/F),"Eureka Education recherche un Développeur DevOps & Intégration IA pour rejoindre sa DSI.
+Au sein de l'équipe technique, vous participerez au développement, à l'intégration et à la mise en production de solutions internes, avec une forte dimension automatisation, Data et IA.
+Vos missions
+- Développer et faire évoluer des applications et services internes
+- Concevoir et intégrer des API REST et connecteurs entre différents systèmes
+- Automatiser des processus et des flux de données
+- Concevoir et exploiter des bases de données SQL / PostgreSQL
+- Participer au déploiement et à l'industrialisation des solutions : Docker, CI/CD, Cloud
+- Assurer le monitoring et le maintien en conditions opérationnelles
+- Intégrer progressivement des solutions d'IA générative / LLM dans les applications et workflows
+- Échanger avec les équipes métiers pour comprendre leurs besoins et proposer les solutions adaptées
+
+Profil recherché
+De formation supérieure en informatique, développement, Data ou IA, idéalement Bac+5, vous disposez d'une première expérience significative en développement et maîtrisez plusieurs des environnements suivants :
+Python - JavaScript / Node.js - SQL / PostgreSQL - API REST - Git - CI/CD - Docker - Cloud
+Une expérience en intégration SI, automatisation, Data ou IA générative est particulièrement appréciée.
+Nous recherchons avant tout une personne autonome, curieuse, avec un bon socle en développement et capable de chercher et proposer des solutions. 
+
+CDI - Paris
+40-45 K€ brut annuel selon profil et expérience
+Prise de poste : dès que possible","développeur devops & intégration ia (h/f) eureka education recherche un développeur devops & intégration ia pour rejoindre sa dsi. au sein de l'équipe technique, vous participerez au développement, à l'intégration et à la mise en production de solutions internes, avec une forte dimension automatisation, data et ia. vos missions - développer et faire évoluer des applications et services internes - concevoir et intégrer des api rest et connecteurs entre différents systèmes - automatiser des processus et des flux de données - concevoir et exploiter des bases de données sql / postgresql - participer au déploiement et à l'industrialisation des solutions : docker, ci/cd, cloud - assurer le monitoring et le maintien en conditions opérationnelles - intégrer progressivement des solutions d'ia générative / llm dans les applications et workflows - échanger avec les équipes métiers pour comprendre leurs besoins et proposer les solutions adaptées profil recherché de formation supérieure en informatique, développement, data ou ia, idéalement bac+5, vous disposez d'une première expérience significative en développement et maîtrisez plusieurs des environnements suivants : python - javascript / node.js - sql / postgresql - api rest - git - ci/cd - docker - cloud une expérience en intégration si, automatisation, data ou ia générative est particulièrement appréciée. nous recherchons avant tout une personne autonome, curieuse, avec un bon socle en développement et capable de chercher et proposer des solutions. cdi - paris 40-45 k€ brut annuel selon profil et expérience prise de poste : dès que possible",M1889,Ingénieur / Ingénieure en Intelligence Artificielle (IA),CDI
+215KQXC,Ingénieur Fullstack et IA (H/F),"Description de l'entreprise 
+Plaiades est une startup de l'écosystème IA et numérique souverain. Nous proposons des formations à l'usage de l'IA en entreprise, de l'audit ainsi que du conseil en stratégie numérique et IA, du développement logiciel et installation sur mesure d'outils d'IA. Nous portons des valeurs fortes sur l'éthique, la souveraineté et l'écoresponsabilité.
+
+Description du poste
+Nous recherchons un(e) ingénieur(e) ou équivalent bac +5 en informatique avec une dominante principale en intelligence artificielle pour rejoindre notre équipe. 
+Sous la supervision du fondateur, vous participerez activement à la veille technologique, au développement ou l'intégration de modèles d'IA et à l'accompagnement de leur installation chez les clients ou en interne (Mon Assistant IA). Vous aurez l'opportunité de travailler sur des projets novateurs, au plus proche des dernières technologies disponibles.
+
+Missions principales :
+1. Recherche et développement :
+- Développer ou intégrer des modèles d'intelligence artificielle, en traitement de texte, d'image ou de son.
+- Développer des logiciels webs et applicatifs lourds.
+- Mener une veille technologique soutenue pour suivre les avancées dans la recherche et dans les modèles open source disponibles.
+- Développement de connecteurs métier ou de pipeline de traitement de données.
+
+2. Sécurité des données :
+- Mettre en place des processus de sécurisation des données avec la notion de souveraineté au centre.
+
+Missions secondaires :
+- Participations à des salons, conférences, webinaires pro
+- Animations d'ateliers ou formations (selon profil)
+- Participations à des hackathons en équipe (selon disponibilités)","ingénieur fullstack et ia (h/f) description de l'entreprise plaiades est une startup de l'écosystème ia et numérique souverain. nous proposons des formations à l'usage de l'ia en entreprise, de l'audit ainsi que du conseil en stratégie numérique et ia, du développement logiciel et installation sur mesure d'outils d'ia. nous portons des valeurs fortes sur l'éthique, la souveraineté et l'écoresponsabilité. description du poste nous recherchons un(e) ingénieur(e) ou équivalent bac +5 en informatique avec une dominante principale en intelligence artificielle pour rejoindre notre équipe. sous la supervision du fondateur, vous participerez activement à la veille technologique, au développement ou l'intégration de modèles d'ia et à l'accompagnement de leur installation chez les clients ou en interne (mon assistant ia). vous aurez l'opportunité de travailler sur des projets novateurs, au plus proche des dernières technologies disponibles. missions principales : 1. recherche et développement : - développer ou intégrer des modèles d'intelligence artificielle, en traitement de texte, d'image ou de son. - développer des logiciels webs et applicatifs lourds. - mener une veille technologique soutenue pour suivre les avancées dans la recherche et dans les modèles open source disponibles. - développement de connecteurs métier ou de pipeline de traitement de données. 2. sécurité des données : - mettre en place des processus de sécurisation des données avec la notion de souveraineté au centre. missions secondaires : - participations à des salons, conférences, webinaires pro - animations d'ateliers ou formations (selon profil) - participations à des hackathons en équipe (selon disponibilités)",M1855,Développeur / Développeuse web,CDD
+6928205,DATA ENGINEER (SPARK/SCALA/JAVA) (H/F)," O2MAX est une ESN en croissance : 40 collaborateurs, +10 ans d'expérience, et une expertise reconnue en Java, Angular, Cloud, Data et Modern Work.
+
+ Historiquement implantés à Lyon, nous accompagnons aujourd'hui nos clients multi-sites à Paris, Rennes et Aix-en-Provence pour renforcer proximité et réactivité.
+
+ Notre taille humaine favorise la convivialité, l'agilité et des parcours de carrière sur-mesure : formations, certifications, mobilité entre agences, perspectives de management.
+
+ Nos valeurs : convivialité & esprit d'équipe / exigence & bienveillance / engagement & persévérance.
+
+Avec O2MAX, chaque mission est une aventure collective où consultants et clients grandissent ensemble.
+
+Le poste : 
+
+ Recherche Data Engineer
+
+Dans le cadre du renforcement de notre équipe Data, nous recherchons un(e) Data Engineer expérimenté(e) pour intervenir sur des projets à forte volumétrie et enjeux de production.
+
+Compétences obligatoires
+Spark
+Java
+PL/SQL
+Forte culture du RUN (gestion de production, supervision, traitement des incidents, optimisation et maintien en condition opérationnelle)
+
+Missions
+Développer et maintenir des pipelines de données robustes et performants
+Participer aux traitements Big Data et à l'optimisation des performances
+Assurer le support et le suivi des traitements en production
+Analyser et corriger les incidents
+Collaborer avec les équipes Data, Dev et Production
+
+Profil recherché : 
+
+Profil recherché
+Expérience significative en environnement Data Engineering
+Bonne maîtrise des architectures Big Data
+Capacité à travailler dans un environnement exigeant et orienté production
+Autonomie, rigueur et esprit d'équipe","data engineer (spark/scala/java) (h/f) o2max est une esn en croissance : 40 collaborateurs, +10 ans d'expérience, et une expertise reconnue en java, angular, cloud, data et modern work. historiquement implantés à lyon, nous accompagnons aujourd'hui nos clients multi-sites à paris, rennes et aix-en-provence pour renforcer proximité et réactivité. notre taille humaine favorise la convivialité, l'agilité et des parcours de carrière sur-mesure : formations, certifications, mobilité entre agences, perspectives de management. nos valeurs : convivialité & esprit d'équipe / exigence & bienveillance / engagement & persévérance. avec o2max, chaque mission est une aventure collective où consultants et clients grandissent ensemble. le poste : recherche data engineer dans le cadre du renforcement de notre équipe data, nous recherchons un(e) data engineer expérimenté(e) pour intervenir sur des projets à forte volumétrie et enjeux de production. compétences obligatoires spark java pl/sql forte culture du run (gestion de production, supervision, traitement des incidents, optimisation et maintien en condition opérationnelle) missions développer et maintenir des pipelines de données robustes et performants participer aux traitements big data et à l'optimisation des performances assurer le support et le suivi des traitements en production analyser et corriger les incidents collaborer avec les équipes data, dev et production profil recherché : profil recherché expérience significative en environnement data engineering bonne maîtrise des architectures big data capacité à travailler dans un environnement exigeant et orienté production autonomie, rigueur et esprit d'équipe",M1868,Architecte base de données,CDI
+4635452,Sw engineer senior / tech lead - ia défense f/h (H/F),"Lieu : CortAIx Factory Issy, France
+
+Construisons ensemble un avenir de confiance
+Thales est un leader mondial des hautes technologies spécialisé dans trois secteurs d'activité : Défense & Sécurité, Aéronautique & Spatial, et Cyber & Digital. Il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l'environnement et plus inclusif. Le Groupe investit près de 4,5 milliards d'euros par an en Recherche & Développement, notamment dans des domaines clés de l'innovation tels que l'IA, la cybersécurité, le quantique, les technologies du cloud et la 6G. Thales compte près de 85 000 collaborateurs dans 65 pays. 
+
+
+
+
+
+
+Nos engagements, vos avantages- Une réussite portée par notre excellence technologique, votre expérience et notre ambition partagée
+
+- Un package de rémunération attractif
+
+- Un développement des compétences en continu : parcours de formation, académies et communautés internes
+
+- Un environnement inclusif, bienveillant et respectant l'équilibre des collaborateurs
+
+- Un engagement sociétal et environnemental reconnu
+
+
+
+
+
+Votre quotidien
+
+Notre organisation : 
+Thales, géant technologique mondial, se distingue dans les secteurs de la Défense & Sécurité, de l'Aéronautique & Spatial, et de la Cybersécurité & Identité numérique. Avec un investissement annuel de près de 4 milliards d'euros en Recherche & Développement, Thales se positionne à l'avant-garde de l'innovation dans des domaines clés tels que l'intelligence artificielle (IA), le quantum, et la cybersécurité. Le groupe emploie 81 000 collaborateurs à travers 68 pays et a généré un chiffre d'affaires de 20,6 milliards d'euros en 2024.
+
+CortAIx :
+CortAIx est la nouvelle entité du groupe dédiée à l'innovation en IA de défense. Elle se compose de 3 piliers cortAIx Labs concentre ses efforts sur la recherche, CortAIx Sensors vise à l'intégration de l'IA dans les capteurs, et enfin CortAIx Factory qui vise à industrialiser des solutions d'IA avancées dans les systèmes des forces armées, des avionneurs, et des aéroports. Cette initiative reflète l'ambition de Thales d'améliorer significativement l'analyse de données et la prise de décision dans des contextes critiques, en répondant à des exigences élevées de cybersécurité, d'embarquabilité et de frugalité. CortAIx s'appuie sur l'expertise de plus de 600 spécialistes en IA et engage annuellement une centaine de doctorants, témoignant de l'importance accordée à la recherche et à l'innovation. Avec un réseau étendu de partenaires industriels, de start-ups, et d'institutions académiques, Thales s'impose comme un leader de l'IA dans les systèmes critiques, en tête des dépôts de brevets dans ce domaine en Europe. Cette démarche s'inscrit dans la vision à long terme de Thales pour une IA transparente, explicable, et éthique, affirmant son rôle de pionnier dans le développement de solutions embarquables et sécurisées répondant aux enjeux de souveraineté et de sécurité de ses clients.
+
+Votre profil : 
+- Vous êtes titulaire d'un Master 2 (BAC +5) d'une école d'Ingénieur ou d'un parcours universitaire et vous avez un minimum de 7 à 10 ans d'expérience pratique en tant que SW FullStack y compris une expérience de Tech Lead sur des projets exigeants.
+
+- Vous avez une expérience de mise en place de solutions bout en bout, embarquant des algorithmes complexes ou de l'IA, depuis la collecte de la donnée jusqu'à la mise en production de la solution.
+
+- Vous êtes reconnu pour votre esprit d'équipe et aimez le travail collaboratif
+
+- Vous avez fait du software Craftsmanship et de l'agilité les éléments centraux de votre démarche
+
+- Vous faites preuve de motivation, d'autonomie et d'initiative 
+
+- Une expérience dans le développement de systèmes critiques et dans la software assurance est un plus
+
+
+Vos compétences : 
+- Vous avez une expérience d'au moins 5 ans avec Java et Spring Framework
+
+- Vous possédez de solides connaissances en TypeScript, NodeJS, React, Kotlin et/ou Python.
+
+- Vous avez une expérience solide avec SQL, les bases de données relationnelles et noSQL.
+
+- Vous avez des 
+
+","sw engineer senior / tech lead - ia défense f/h (h/f) lieu : cortaix factory issy, france construisons ensemble un avenir de confiance thales est un leader mondial des hautes technologies spécialisé dans trois secteurs d'activité : défense & sécurité, aéronautique & spatial, et cyber & digital. il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l'environnement et plus inclusif. le groupe investit près de 4,5 milliards d'euros par an en recherche & développement, notamment dans des domaines clés de l'innovation tels que l'ia, la cybersécurité, le quantique, les technologies du cloud et la 6g. thales compte près de 85 000 collaborateurs dans 65 pays. nos engagements, vos avantages- une réussite portée par notre excellence technologique, votre expérience et notre ambition partagée - un package de rémunération attractif - un développement des compétences en continu : parcours de formation, académies et communautés internes - un environnement inclusif, bienveillant et respectant l'équilibre des collaborateurs - un engagement sociétal et environnemental reconnu votre quotidien notre organisation : thales, géant technologique mondial, se distingue dans les secteurs de la défense & sécurité, de l'aéronautique & spatial, et de la cybersécurité & identité numérique. avec un investissement annuel de près de 4 milliards d'euros en recherche & développement, thales se positionne à l'avant-garde de l'innovation dans des domaines clés tels que l'intelligence artificielle (ia), le quantum, et la cybersécurité. le groupe emploie 81 000 collaborateurs à travers 68 pays et a généré un chiffre d'affaires de 20,6 milliards d'euros en 2024. cortaix : cortaix est la nouvelle entité du groupe dédiée à l'innovation en ia de défense. elle se compose de 3 piliers cortaix labs concentre ses efforts sur la recherche, cortaix sensors vise à l'intégration de l'ia dans les capteurs, et enfin cortaix factory qui vise à industrialiser des solutions d'ia avancées dans les systèmes des forces armées, des avionneurs, et des aéroports. cette initiative reflète l'ambition de thales d'améliorer significativement l'analyse de données et la prise de décision dans des contextes critiques, en répondant à des exigences élevées de cybersécurité, d'embarquabilité et de frugalité. cortaix s'appuie sur l'expertise de plus de 600 spécialistes en ia et engage annuellement une centaine de doctorants, témoignant de l'importance accordée à la recherche et à l'innovation. avec un réseau étendu de partenaires industriels, de start-ups, et d'institutions académiques, thales s'impose comme un leader de l'ia dans les systèmes critiques, en tête des dépôts de brevets dans ce domaine en europe. cette démarche s'inscrit dans la vision à long terme de thales pour une ia transparente, explicable, et éthique, affirmant son rôle de pionnier dans le développement de solutions embarquables et sécurisées répondant aux enjeux de souveraineté et de sécurité de ses clients. votre profil : - vous êtes titulaire d'un master 2 (bac +5) d'une école d'ingénieur ou d'un parcours universitaire et vous avez un minimum de 7 à 10 ans d'expérience pratique en tant que sw fullstack y compris une expérience de tech lead sur des projets exigeants. - vous avez une expérience de mise en place de solutions bout en bout, embarquant des algorithmes complexes ou de l'ia, depuis la collecte de la donnée jusqu'à la mise en production de la solution. - vous êtes reconnu pour votre esprit d'équipe et aimez le travail collaboratif - vous avez fait du software craftsmanship et de l'agilité les éléments centraux de votre démarche - vous faites preuve de motivation, d'autonomie et d'initiative - une expérience dans le développement de systèmes critiques et dans la software assurance est un plus vos compétences : - vous avez une expérience d'au moins 5 ans avec java et spring framework - vous possédez de solides connaissances en typescript, nodejs, react, kotlin et/ou python. - vous avez une expérience solide avec sql, les bases de données relationnelles et nosql. - vous avez des",M1831,Développeur / Développeuse - jeux vidéo,CDI
+5133836,Compensation hr data analyst - f/h (H/F),"Lieu : Vélizy-Villacoublay, France
+
+Construisons ensemble un avenir de confiance
+Thales est un leader mondial des hautes technologies spécialisé dans trois secteurs d'activité : Défense & Sécurité, Aéronautique & Spatial, et Cyber & Digital. Il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l'environnement et plus inclusif. Le Groupe investit près de 4,5 milliards d'euros par an en Recherche & Développement, notamment dans des domaines clés de l'innovation tels que l'IA, la cybersécurité, le quantique, les technologies du cloud et la 6G. Thales compte près de 85 000 collaborateurs dans 65 pays. 
+
+
+
+
+
+
+Nos engagements, vos avantages- Une réussite portée par notre excellence technologique, votre expérience et notre ambition partagée
+
+- Un package de rémunération attractif
+
+- Un développement des compétences en continu : parcours de formation, académies et communautés internes
+
+- Un environnement inclusif, bienveillant et respectant l'équilibre des collaborateurs
+
+- Un engagement sociétal et environnemental reconnu
+
+
+
+
+
+Votre quotidienRejoignez-nous sur le campus Vélizy qui héberge une grande diversité d'activités Thales, aéro, défense, civile,... A l'ouest de Paris, ce site offre un environnement de travail équipé des dernières innovations technologiques et propose des services permettant de concilier vie professionnelle et personnelle.
+
+En tant que partenaire clé de la fonction Core HR des Ressources Humaines, vous travaillerez en étroite collaboration avec le Business Process Owner (BPO) de cette fonction ainsi qu'avec le Product Owner (PO) de cette partie pour transformer les données RH en informations exploitables. Vous concevrez des tableaux de bord et des indicateurs clés de performance (KPI) pertinents qui soutiendront la stratégie RH fondée sur les données en utilisant les données extraites de Workday et, à terme, le Data Warehouse RH..
+
+Dans ce cadre vos principales missions seront :
+- Participer de manière proactive aux ateliers de cadrage et de conception avec les BPO et PO afin de comprendre les processus RH, les flux de données et les besoins métiers
+- Développer, de manière collaborative, des spécifications fonctionnelles et techniques complètes, en veillant à l'alignement avec la stratégie RH et les besoins opérationnels
+- Concevoir, construire et améliorer en continu des tableaux de bord interactifs (sous Power BI) pour la visualisation des données RH, permettant une prise de décision orientée par les données
+- Définir quels besoins doivent rester ponctuels et lesquels doivent devenir des solutions standardisées
+- Concevoir, développer et améliorer le cube SSaS afin de garantir la pertinence des indicateurs RH et leur alignement avec l'évolution des besoins et spécifications
+- Suivre les demandes de partage de données RH en respectant les protocoles de gouvernance des données, notamment en vérifiant la nature des données demandées (données sensibles)
+
+Votre profil :
+- Esprit d'analyse et capacité à traduire les besoins métiers en modèles de données.
+- Maîtrise avancée de Power BI, incluant une expertise en DAX, une bonne connaissance du langage M pour la visualisation de données ainsi qu'une solide connaissance des Business Objects pour structurer, organiser et catégoriser les données RH.
+- Maîtrise de l'anglais et à l'aise dans un environnement international et multiculturel.
+- Expérience avec des applications SIRH telles que Workday et/ou Cornerstone
+Par ailleurs vous avez une bonne :
+- Compréhension des processus RH.
+- Capacité à collaborer et à communiquer avec des profils fonctionnels (RH) et techniques (IS/IT).
+- Connaissance du langage Python pour la transformation et l'automatisation des données.
+- Connaissance des environnements de type Data Warehouse RH and SSAS.
+
+Le mot de l'équipe
+Vous êtes passionné(e) par les défis et souhaitez participer activement à la transformation
+digitale des Ressources Humaines ? Rejoignez le tout nouvel HR Data Office du groupe Thales et intégrez une équipe collaborative, innovante et engagée. Ensemble, relevon
+","compensation hr data analyst - f/h (h/f) lieu : vélizy-villacoublay, france construisons ensemble un avenir de confiance thales est un leader mondial des hautes technologies spécialisé dans trois secteurs d'activité : défense & sécurité, aéronautique & spatial, et cyber & digital. il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l'environnement et plus inclusif. le groupe investit près de 4,5 milliards d'euros par an en recherche & développement, notamment dans des domaines clés de l'innovation tels que l'ia, la cybersécurité, le quantique, les technologies du cloud et la 6g. thales compte près de 85 000 collaborateurs dans 65 pays. nos engagements, vos avantages- une réussite portée par notre excellence technologique, votre expérience et notre ambition partagée - un package de rémunération attractif - un développement des compétences en continu : parcours de formation, académies et communautés internes - un environnement inclusif, bienveillant et respectant l'équilibre des collaborateurs - un engagement sociétal et environnemental reconnu votre quotidienrejoignez-nous sur le campus vélizy qui héberge une grande diversité d'activités thales, aéro, défense, civile,... a l'ouest de paris, ce site offre un environnement de travail équipé des dernières innovations technologiques et propose des services permettant de concilier vie professionnelle et personnelle. en tant que partenaire clé de la fonction core hr des ressources humaines, vous travaillerez en étroite collaboration avec le business process owner (bpo) de cette fonction ainsi qu'avec le product owner (po) de cette partie pour transformer les données rh en informations exploitables. vous concevrez des tableaux de bord et des indicateurs clés de performance (kpi) pertinents qui soutiendront la stratégie rh fondée sur les données en utilisant les données extraites de workday et, à terme, le data warehouse rh.. dans ce cadre vos principales missions seront : - participer de manière proactive aux ateliers de cadrage et de conception avec les bpo et po afin de comprendre les processus rh, les flux de données et les besoins métiers - développer, de manière collaborative, des spécifications fonctionnelles et techniques complètes, en veillant à l'alignement avec la stratégie rh et les besoins opérationnels - concevoir, construire et améliorer en continu des tableaux de bord interactifs (sous power bi) pour la visualisation des données rh, permettant une prise de décision orientée par les données - définir quels besoins doivent rester ponctuels et lesquels doivent devenir des solutions standardisées - concevoir, développer et améliorer le cube ssas afin de garantir la pertinence des indicateurs rh et leur alignement avec l'évolution des besoins et spécifications - suivre les demandes de partage de données rh en respectant les protocoles de gouvernance des données, notamment en vérifiant la nature des données demandées (données sensibles) votre profil : - esprit d'analyse et capacité à traduire les besoins métiers en modèles de données. - maîtrise avancée de power bi, incluant une expertise en dax, une bonne connaissance du langage m pour la visualisation de données ainsi qu'une solide connaissance des business objects pour structurer, organiser et catégoriser les données rh. - maîtrise de l'anglais et à l'aise dans un environnement international et multiculturel. - expérience avec des applications sirh telles que workday et/ou cornerstone par ailleurs vous avez une bonne : - compréhension des processus rh. - capacité à collaborer et à communiquer avec des profils fonctionnels (rh) et techniques (is/it). - connaissance du langage python pour la transformation et l'automatisation des données. - connaissance des environnements de type data warehouse rh and ssas. le mot de l'équipe vous êtes passionné(e) par les défis et souhaitez participer activement à la transformation digitale des ressources humaines ? rejoignez le tout nouvel hr data office du groupe thales et intégrez une équipe collaborative, innovante et engagée. ensemble, relevon",G1302,Yield manager,CDI
+215MFVN,Business data analyst CDD (H/F),"Découvrez un univers professionnel étonnant !
+
+Depuis 1923, Netexial (anciennement Initial Textile), acteur majeur de la blanchisserie industrielle, accompagne les sociétés qui souhaitent externaliser le nettoyage de leurs vêtements et linge professionnels.  
+
+Plus de 50 000 clients issus de tous secteurs d'activité, de l'industrie, de l'hôtellerie-restauration, et des commerces de proximité nous font confiance.
+
+Nos 25 sites en France gèrent l'entretien du linge et la livraison avec l'ambition d'apporter le meilleur niveau de service.
+
+Seul expert de ce marché à réaliser la création de vêtements, nos gammes allient confort, style et sécurité, répondant aux besoins spécifiques de chaque métier. Nous assurons également la traçabilité de nos articles, offrant ainsi une valeur ajoutée unique à nos prestations de service.
+
+Dans le cadre de notre politique RSE, 100% de notre linge est recyclé vers d'autres industries et nous poursuivons nos engagements sur la transition énergétique.
+
+Nous découvrir
+
+https://www.netexial.com/rejoignez-nous
+
+https://www.youtube.com/watch?v=aTRufQ3DRBo
+Netexial recherche un Business Data Analyst Commerce H/F en CDD 6 mois, poste basé au siège à Boulogne Billancourt.
+
+Rattaché au Directeur de la Performance et au sein d'une équipe de 5 personnes, vous êtes en charge d'exploiter et d'interpréter les données commerciales.
+
+Vos principales missions sont : 
+
+Edition hebdomadaire / mensuelle, des différents reportings commerciaux,
+Recueil et extraction des sources de données,
+Traitement, exploitation et intégration des données,
+Amélioration et automatisation des tableaux de bord,
+Transfert des reportings excel en rapports Power BI,
+Rationalisation des reportings / rapports,
+Gestion des outils d'analyses,
+Veille technologique des nouveaux outils.
+
+Vous êtes issu d'une formation supérieure de type école de commerce ou universitaire.
+
+Vous justifiez d'une expérience d'environ 7 ans  à une fonction similaire, idéalement acquise au sein d'un service commercial ou administration des ventes ou contrôle de gestion commercial.
+
+Vous maîtrisez les outils et logiciels tels que Excel, Power BI, Power Query et une connaissance SQL serait un plus.
+
+Votre relationnel, votre rigueur, votre esprit analytique et votre optimisme, font de vous une personne en qui la confiance est de mise. 
+
+Salaire
+
+CDD durée 6 mois
+
+55 K€ fixe annuel brut sur 12 mois","business data analyst cdd (h/f) découvrez un univers professionnel étonnant ! depuis 1923, netexial (anciennement initial textile), acteur majeur de la blanchisserie industrielle, accompagne les sociétés qui souhaitent externaliser le nettoyage de leurs vêtements et linge professionnels. plus de 50 000 clients issus de tous secteurs d'activité, de l'industrie, de l'hôtellerie-restauration, et des commerces de proximité nous font confiance. nos 25 sites en france gèrent l'entretien du linge et la livraison avec l'ambition d'apporter le meilleur niveau de service. seul expert de ce marché à réaliser la création de vêtements, nos gammes allient confort, style et sécurité, répondant aux besoins spécifiques de chaque métier. nous assurons également la traçabilité de nos articles, offrant ainsi une valeur ajoutée unique à nos prestations de service. dans le cadre de notre politique rse, 100% de notre linge est recyclé vers d'autres industries et nous poursuivons nos engagements sur la transition énergétique. nous découvrir https://www.netexial.com/rejoignez-nous https://www.youtube.com/watch?v=atrufq3drbo netexial recherche un business data analyst commerce h/f en cdd 6 mois, poste basé au siège à boulogne billancourt. rattaché au directeur de la performance et au sein d'une équipe de 5 personnes, vous êtes en charge d'exploiter et d'interpréter les données commerciales. vos principales missions sont : edition hebdomadaire / mensuelle, des différents reportings commerciaux, recueil et extraction des sources de données, traitement, exploitation et intégration des données, amélioration et automatisation des tableaux de bord, transfert des reportings excel en rapports power bi, rationalisation des reportings / rapports, gestion des outils d'analyses, veille technologique des nouveaux outils. vous êtes issu d'une formation supérieure de type école de commerce ou universitaire. vous justifiez d'une expérience d'environ 7 ans à une fonction similaire, idéalement acquise au sein d'un service commercial ou administration des ventes ou contrôle de gestion commercial. vous maîtrisez les outils et logiciels tels que excel, power bi, power query et une connaissance sql serait un plus. votre relationnel, votre rigueur, votre esprit analytique et votre optimisme, font de vous une personne en qui la confiance est de mise. salaire cdd durée 6 mois 55 k€ fixe annuel brut sur 12 mois",M1806,Consultant fonctionnel / Consultante fonctionnelle des systèmes d'information,CDD
+7835577,"Alternance Data Analyst, Dashboards & Pilotage - Paris (F/H)","Appuyer les Data Analysts de l'équipe sur leurs analyses et projets dataConcevoir et maintenir des dashboards pour les équipes Commerce, Expérience Client, Marketing et ProduitProduire des indicateurs, analyses et restitutions synthétiques pour le pilotage de l'activitéContribuer à des travaux de modélisation et de machine learning, de la préparation des données à l'interprétation des résultatsTravailler avec les équipes data, produit et métiers pour transformer la donnée en décisions","alternance data analyst, dashboards & pilotage - paris (f/h) appuyer les data analysts de l'équipe sur leurs analyses et projets dataconcevoir et maintenir des dashboards pour les équipes commerce, expérience client, marketing et produitproduire des indicateurs, analyses et restitutions synthétiques pour le pilotage de l'activitécontribuer à des travaux de modélisation et de machine learning, de la préparation des données à l'interprétation des résultatstravailler avec les équipes data, produit et métiers pour transformer la donnée en décisions",G1211,Analyste de la performance sportive,alternance
+8423962,Contrôleur Financier(e) & Data Analyst (H/F),"Contexte du poste
+
+Rattaché directement au VP Finance et au sein d'une équipe à taille humaine, vous prenez notamment la responsabilité du contrôle de gestion sur toutes les charges de la marge brute au résultat net et la production des états financiers consolidés.
+
+Dans un environnement dynamique marqué par l'utilisation d'outils modernes et la bascule vers l'ERP Microsoft Business Central, votre rôle est d'allier la rigueur du contrôle de gestion financier à la puissance de la modélisation de données pour offrir des livrables de pilotage fiables, automatisés et exploitables.
+
+Vos Missions Principales
+
+1. Data Management, Power BI & Transformation Finance
+
+- Modélisation et Structuration : Créer, contrôler et administrer les bases de données comptabilité et gestion. Concevoir et maintenir les tables de fait et modèles sous Power Query/Power BI.
+
+- Automatisation : Automatiser la remontée et le traitement des données (comptabilité, masse salariale, OPEX) pour réduire les tâches manuelles et garantir le ""zéro erreur"".
+
+- Transformation : Assurer la remise des historiques de données au format standard du groupe.
+
+- Tableaux de Bord : Monter et faire évoluer des dashboards synthétiques et ergonomiques pour la Direction Générale, les actionnaires et les opérationnels.
+
+2. Reporting Financier, Consolidation & Clôture
+
+- Production & Consolidation : Consolider le reporting mensuel des différentes entités (BU) à partir des balances comptables.
+
+- Contrôle & Fiabilité : Contrôler la cohérence de la comptabilité, participer à la clôture comptable mensuelle et assurer le cadrage rigoureux des CCA (Charges Constatées d'Avance) et FAR (Factures à Recevoir).
+
+- Analyse experte : Sur l'ensemble des charges (de la marge au résultat net), identifier et expliquer les écarts (réalisé, budget, forecast), et proposer des analyses poussées.
+
+- Gouvernance : Mettre en forme le reporting pour son animation, documenter la présentation finale sur la partie des charges, et garantir l'accès permanent à l'historique des reportings.
+
+3. Pilotage Budgétaire & Animation des Opérationnels
+
+- Construction Budgétaire : Participer à l'élaboration du budget (notamment sur les charges) en collaboration avec la comptabilité et produire le fichier de budget.
+
+- Animation : Organiser les réunions, animer les points de suivi budgétaires avec les managers opérationnels (Marketing, Tech, Sales.) et enrichir leurs analyses.
+
+- Masse Salariale (Staff Expenses) : Suivre et modéliser les dépenses de personnel. Garantir la fiabilité des données en lien avec la paie et les contrats, suivre les écarts, animer ces indicateurs avec les RH, tout en garantissant une stricte confidentialité et l'accès à l'historique de ces données.
+
+4. Trésorerie, Refacturation Interne & Opérations transverses
+
+- Refacturation : Garantir la pertinence de la politique de refacturation interne multi-entités. Mettre à jour la documentation, produire les éléments chiffrés chaque mois et communiquer les informations en temps et en heure pour les clôtures.
+
+- Cash : Collaborer à la création d'états prévisionnels de trésorerie et in fine à la production du reporting ""cash"".
+
+- Soutien & Backup : Assurer le contrôle de gestion en backup sur la partie marge (CA, coût des ventes) et apporter un soutien quotidien aux diverses tâches administratives incombant à la DAF.
+
+Profil recherché
+Formation & Expérience
+
+- De formation supérieure en Finance / Contrôle de Gestion ou en Data Analytics / Business Intelligence.
+
+- Vous justifiez d'une expérience réussie de 3 à 5 ans sur un poste similaire alliant contrôle de gestion et forte dimension BI, idéalement dans le secteur du SaaS ou en environnement international multi-filiales.
+
+Compétences Techniques
+
+- Outils BI : Maîtrise avancée de Power BI & Power Query (M / DAX). Excellente compréhension de l'architecture des bases de données.
+
+- Bureautique : Maîtrise très poussée d'Excel et Google Sheets.
+
+- Bonus : La connaissance d'un ERP moderne (ex. Business Central) et des outils d'automatisation (Zapier, IA) est un vrai plus.
+
+- Langues : Anglais opérationnel obligatoire (échanges réguliers avec les filiales européennes).
+
+Savoir-être & Posture
+
+- Rigueur et Fiabilité : Auto-contrôle systématique de vos chiffres, respect strict des délais de clôture et de reporting.
+
+- Discrétion / confidentialité : compte tenu de l'accès à des données sensibles sur ce poste, il est demandé une discrétion à toute épreuve.
+
+- Proactivité : Autonomie assumée, forte prise d'initiative et capacité à proposer des solutions.
+
+- Esprit de synthèse & Pédagogie : Capacité à rendre intelligibles des jeux de données complexes pour faciliter la prise de décision.
+
+Conditions du poste
+
+- Type de contrat : CDD 9 mois - Cadre au forfait jours.
+
+- Lieu : Saint-Sébastien-sur-Loire / Nantes (44) ou Paris, avec politique de télétravail organisée.
+
+Notre processus de recrutement
+
+Échange RH (-30 min  Visio ou téléphone)
+
+- Un premier contact pour faire connaissance, faire le point ","contrôleur financier(e) & data analyst (h/f) contexte du poste rattaché directement au vp finance et au sein d'une équipe à taille humaine, vous prenez notamment la responsabilité du contrôle de gestion sur toutes les charges de la marge brute au résultat net et la production des états financiers consolidés. dans un environnement dynamique marqué par l'utilisation d'outils modernes et la bascule vers l'erp microsoft business central, votre rôle est d'allier la rigueur du contrôle de gestion financier à la puissance de la modélisation de données pour offrir des livrables de pilotage fiables, automatisés et exploitables. vos missions principales 1. data management, power bi & transformation finance - modélisation et structuration : créer, contrôler et administrer les bases de données comptabilité et gestion. concevoir et maintenir les tables de fait et modèles sous power query/power bi. - automatisation : automatiser la remontée et le traitement des données (comptabilité, masse salariale, opex) pour réduire les tâches manuelles et garantir le ""zéro erreur"". - transformation : assurer la remise des historiques de données au format standard du groupe. - tableaux de bord : monter et faire évoluer des dashboards synthétiques et ergonomiques pour la direction générale, les actionnaires et les opérationnels. 2. reporting financier, consolidation & clôture - production & consolidation : consolider le reporting mensuel des différentes entités (bu) à partir des balances comptables. - contrôle & fiabilité : contrôler la cohérence de la comptabilité, participer à la clôture comptable mensuelle et assurer le cadrage rigoureux des cca (charges constatées d'avance) et far (factures à recevoir). - analyse experte : sur l'ensemble des charges (de la marge au résultat net), identifier et expliquer les écarts (réalisé, budget, forecast), et proposer des analyses poussées. - gouvernance : mettre en forme le reporting pour son animation, documenter la présentation finale sur la partie des charges, et garantir l'accès permanent à l'historique des reportings. 3. pilotage budgétaire & animation des opérationnels - construction budgétaire : participer à l'élaboration du budget (notamment sur les charges) en collaboration avec la comptabilité et produire le fichier de budget. - animation : organiser les réunions, animer les points de suivi budgétaires avec les managers opérationnels (marketing, tech, sales.) et enrichir leurs analyses. - masse salariale (staff expenses) : suivre et modéliser les dépenses de personnel. garantir la fiabilité des données en lien avec la paie et les contrats, suivre les écarts, animer ces indicateurs avec les rh, tout en garantissant une stricte confidentialité et l'accès à l'historique de ces données. 4. trésorerie, refacturation interne & opérations transverses - refacturation : garantir la pertinence de la politique de refacturation interne multi-entités. mettre à jour la documentation, produire les éléments chiffrés chaque mois et communiquer les informations en temps et en heure pour les clôtures. - cash : collaborer à la création d'états prévisionnels de trésorerie et in fine à la production du reporting ""cash"". - soutien & backup : assurer le contrôle de gestion en backup sur la partie marge (ca, coût des ventes) et apporter un soutien quotidien aux diverses tâches administratives incombant à la daf. profil recherché formation & expérience - de formation supérieure en finance / contrôle de gestion ou en data analytics / business intelligence. - vous justifiez d'une expérience réussie de 3 à 5 ans sur un poste similaire alliant contrôle de gestion et forte dimension bi, idéalement dans le secteur du saas ou en environnement international multi-filiales. compétences techniques - outils bi : maîtrise avancée de power bi & power query (m / dax). excellente compréhension de l'architecture des bases de données. - bureautique : maîtrise très poussée d'excel et google sheets. - bonus : la connaissance d'un erp moderne (ex. business central) et des outils d'automatisation (zapier, ia) est un vrai plus. - langues : anglais opérationnel obligatoire (échanges réguliers avec les filiales européennes). savoir-être & posture - rigueur et fiabilité : auto-contrôle systématique de vos chiffres, respect strict des délais de clôture et de reporting. - discrétion / confidentialité : compte tenu de l'accès à des données sensibles sur ce poste, il est demandé une discrétion à toute épreuve. - proactivité : autonomie assumée, forte prise d'initiative et capacité à proposer des solutions. - esprit de synthèse & pédagogie : capacité à rendre intelligibles des jeux de données complexes pour faciliter la prise de décision. conditions du poste - type de contrat : cdd 9 mois - cadre au forfait jours. - lieu : saint-sébastien-sur-loire / nantes (44) ou paris, avec politique de télétravail organisée. notre processus de recrutement échange rh (-30 min visio ou téléphone) - un premier contact pour faire connaissance, faire le point",M1201,Analyste financier / Analyste financière,CDD
+7748340,Tech Lead IA Junior (H/F),"Fed IT, cabinet entièrement dédié aux recrutements spécialisés sur les métiers de l'informatique (Infra, Data, Développement, MOA, MOE, Management), recherche pour un de ses clients dans le secteur de la santé basé à Paris, un ou une : Tech Lead IA Junior (H/F). Le poste est à pourvoir dans le cadre d'un CDI chez le client final.
+
+Au sein de la Direction des Systèmes d'Information (DSI) composée d'une centaine de personnes, vous intégrerez une équipe de 10 personnes en charge du développement de l'IA dans la structure (développements classiques et Vibe Coding) et vous servirez de référent technique et de chef d'orchestre des projets d'intelligence artificielle. Vous ferez le lien entre la stratégie, la technique et l'équipe. A ce titre, vos principales missions seront : 
+- Analyser l'existant en termes d'utilisation de l'IA dans la structure ; 
+- Participer au recueil des besoins auprès des utilisateurs (équipes de développements, services supports, .) ; 
+- Définir et faire appliquer le cadre d'usage responsable de l'IA générative (assistants de code, « vibe coding ») ; 
+- Assurer la conduite technique des projets, piloter les phases de développement en garantissant la qualité, la maintenabilité et la performance des solutions ; 
+- Structurer les développements selon une approche Spec-Driven Development (SDD) : spécification claire des besoins et des contrats techniques en amont, pour cadrer et fiabiliser la génération de code assistée par IA ; 
+- Veiller au respect des bonnes pratiques de développement et des normes de codage, réaliser des revues de code régulières et accompagner les développeurs dans leur montée en compétences ; 
+- Contribuer à la rédaction et à la mise à jour de la documentation technique ; 
+- Assurer l'intégration des pratiques de sécurité (DevSecOps, gestion des vulnérabilités) dans les développements ; 
+- Participer activement aux tests et à la validation des fonctionnalités ; 
+- Résoudre les problèmes techniques complexes rencontrés par l'équipe et apporter un support technique permanent ; 
+- Faciliter la communication entre les développeurs, les architectes, les équipes fonctionnelles et les partenaires, animer les réunions techniques, 
+- Participer à l'identification des besoins en formation et à l'amélioration des processus de développement ; 
+- Assurer une veille technologique, maintenir la dette technique sous contrôle, proposer des expérimentations ciblées pour valider l'apport de nouvelles technologies.
+
+Niveau Bac+5 : écoles d'ingénieurs (informatique, télécoms, généralistes) ou masters spécialisés en informatique, architecture des systèmes d'information, ou génie logiciel. 
+Expérience professionnelle de 3 ans minimum en développement logiciel assisté par l'IA, avec une expérience significative en conduite technique de projets. 
+* Frameworks et outils de développement fullstack modernes (Spring Boot, React, TypeScript) 
+* Langages de programmation : Java, TypeScript 
+* Bases de données et intégration : SQL Server, Liquibase, Kafka 
+* Maîtrise des architectures micro-services et des environnements conteneurisés (Docker, Kubernetes) 
+* Méthodologies Agile et pratiques DevOps 
+* Outils d'observabilité et de supervision (ex. Dynatrace) 
+* Tests automatisés, intégration continue, déploiement continu 
+* Outils d'IA générative appliqués au développement (assistants de code type GitHub Copilot, Claude Code, etc.) et bonnes pratiques de « vibe coding » encadré 
+* Méthodologie Spec-Driven Development (SDD) et rédaction de spécifications techniques structurées 
+Localisation : Paris Rémunération : 50-60K€ + Package","tech lead ia junior (h/f) fed it, cabinet entièrement dédié aux recrutements spécialisés sur les métiers de l'informatique (infra, data, développement, moa, moe, management), recherche pour un de ses clients dans le secteur de la santé basé à paris, un ou une : tech lead ia junior (h/f). le poste est à pourvoir dans le cadre d'un cdi chez le client final. au sein de la direction des systèmes d'information (dsi) composée d'une centaine de personnes, vous intégrerez une équipe de 10 personnes en charge du développement de l'ia dans la structure (développements classiques et vibe coding) et vous servirez de référent technique et de chef d'orchestre des projets d'intelligence artificielle. vous ferez le lien entre la stratégie, la technique et l'équipe. a ce titre, vos principales missions seront : - analyser l'existant en termes d'utilisation de l'ia dans la structure ; - participer au recueil des besoins auprès des utilisateurs (équipes de développements, services supports, .) ; - définir et faire appliquer le cadre d'usage responsable de l'ia générative (assistants de code, « vibe coding ») ; - assurer la conduite technique des projets, piloter les phases de développement en garantissant la qualité, la maintenabilité et la performance des solutions ; - structurer les développements selon une approche spec-driven development (sdd) : spécification claire des besoins et des contrats techniques en amont, pour cadrer et fiabiliser la génération de code assistée par ia ; - veiller au respect des bonnes pratiques de développement et des normes de codage, réaliser des revues de code régulières et accompagner les développeurs dans leur montée en compétences ; - contribuer à la rédaction et à la mise à jour de la documentation technique ; - assurer l'intégration des pratiques de sécurité (devsecops, gestion des vulnérabilités) dans les développements ; - participer activement aux tests et à la validation des fonctionnalités ; - résoudre les problèmes techniques complexes rencontrés par l'équipe et apporter un support technique permanent ; - faciliter la communication entre les développeurs, les architectes, les équipes fonctionnelles et les partenaires, animer les réunions techniques, - participer à l'identification des besoins en formation et à l'amélioration des processus de développement ; - assurer une veille technologique, maintenir la dette technique sous contrôle, proposer des expérimentations ciblées pour valider l'apport de nouvelles technologies. niveau bac+5 : écoles d'ingénieurs (informatique, télécoms, généralistes) ou masters spécialisés en informatique, architecture des systèmes d'information, ou génie logiciel. expérience professionnelle de 3 ans minimum en développement logiciel assisté par l'ia, avec une expérience significative en conduite technique de projets. * frameworks et outils de développement fullstack modernes (spring boot, react, typescript) * langages de programmation : java, typescript * bases de données et intégration : sql server, liquibase, kafka * maîtrise des architectures micro-services et des environnements conteneurisés (docker, kubernetes) * méthodologies agile et pratiques devops * outils d'observabilité et de supervision (ex. dynatrace) * tests automatisés, intégration continue, déploiement continu * outils d'ia générative appliqués au développement (assistants de code type github copilot, claude code, etc.) et bonnes pratiques de « vibe coding » encadré * méthodologie spec-driven development (sdd) et rédaction de spécifications techniques structurées localisation : paris rémunération : 50-60k€ + package",M1861,Développeur / Développeuse logiciel ou d'application,CDI
+6492720,Senior data engineer - aws (h/f) (H/F),"Safran est un groupe international de haute technologie opérant dans les domaines de l'aéronautique (propulsion, équipements et intérieurs), de l'espace et de la défense. Sa mission : contribuer durablement à un monde plus sûr, où le transport aérien devient toujours plus respectueux de l'environnement, plus confortable et plus accessible. Implanté sur tous les continents, le Groupe emploie 110 000 collaborateurs pour un chiffre d'affaires de 31,3 milliards d'euros en 2025, et occupe, seul ou en partenariat, des positions de premier plan mondial ou européen sur ses marchés. 
+
+Safran est la 2ème entreprise du secteur aéronautique et défense du classement « World's Best Companies 2025 » du magazine TIME.
+
+
+
+Leader mondial des systèmes électriques aéronautiques, Safran Electrical & Power est un acteur dans l'électrification des équipements et de la propulsion électrique et hybride. Maîtrisant la chaîne énergétique embarquée, l'entreprise conçoit et fournit des architectures et des solutions modulaires, innovantes et optimisées.
+
+
+
+Parce que nous sommes persuadés que chaque talent compte, nous valorisons et encourageons les candidatures de personnes en situation de handicap pour nos opportunités d'emploi.
+
+
+Descriptif missionCore Responsibilities
+
+o Architect and implement scalable data lake and lakehouse solutions on AWS for telemetry, analytics, and AI workloads.
+
+o Design and manage secure data ingestion pipelines from edge devices and external systems into AWS S3 and structured storage.
+
+o Develop and optimize ETL/ELT workflows using AWS Glue, Lambda, and Kinesis for structured, semi-structured, and unstructured data.
+
+o Integrate LLM-based smart assistants with vector databases for contextual search and retrieval.
+
+o Implement data partitioning, versioning, and metadata management strategies for high-volume datasets.
+
+o Ensure data governance, audit logging, and compliance using Lake Formation, CloudTrail, and encryption mechanisms.
+
+o Collaborate with platform, operations, and domain teams to curate domain-specific corpora and manage ingestion/index refresh jobs.","senior data engineer - aws (h/f) (h/f) safran est un groupe international de haute technologie opérant dans les domaines de l'aéronautique (propulsion, équipements et intérieurs), de l'espace et de la défense. sa mission : contribuer durablement à un monde plus sûr, où le transport aérien devient toujours plus respectueux de l'environnement, plus confortable et plus accessible. implanté sur tous les continents, le groupe emploie 110 000 collaborateurs pour un chiffre d'affaires de 31,3 milliards d'euros en 2025, et occupe, seul ou en partenariat, des positions de premier plan mondial ou européen sur ses marchés. safran est la 2ème entreprise du secteur aéronautique et défense du classement « world's best companies 2025 » du magazine time. leader mondial des systèmes électriques aéronautiques, safran electrical & power est un acteur dans l'électrification des équipements et de la propulsion électrique et hybride. maîtrisant la chaîne énergétique embarquée, l'entreprise conçoit et fournit des architectures et des solutions modulaires, innovantes et optimisées. parce que nous sommes persuadés que chaque talent compte, nous valorisons et encourageons les candidatures de personnes en situation de handicap pour nos opportunités d'emploi. descriptif missioncore responsibilities o architect and implement scalable data lake and lakehouse solutions on aws for telemetry, analytics, and ai workloads. o design and manage secure data ingestion pipelines from edge devices and external systems into aws s3 and structured storage. o develop and optimize etl/elt workflows using aws glue, lambda, and kinesis for structured, semi-structured, and unstructured data. o integrate llm-based smart assistants with vector databases for contextual search and retrieval. o implement data partitioning, versioning, and metadata management strategies for high-volume datasets. o ensure data governance, audit logging, and compliance using lake formation, cloudtrail, and encryption mechanisms. o collaborate with platform, operations, and domain teams to curate domain-specific corpora and manage ingestion/index refresh jobs.",M1702,Planneur / Planneuse stratégique,CDI
+6899741,Chef(fe) de projets data & data analyst confirmé(e) H/F,"LA MISSION :Dans le cadre d'un contrat de mise à disposition de l'Union sociale pour l'habitat vers le GIP SNE, le/laChef(fe) de projets data & data analyst confirmé(e) assurera les missions suivantes : 1 - Gestion de projet applicatif et mise en œuvre : assurer le rôle de PO sur le périmètre de l'outil décisionnel SNE- Assurer le pilotage et la gestion opérationnels du S.I. décisionnel dans une organisation projet de type Agile ou de cycle en V : développements, corrections et évolutions, délai, qualité, adéquation aux besoins et exigences métiers- Rédiger des spécifications technico-fonctionnelles et les User Stories- Organiser et mettre en œuvre la recette fonctionnelle et data- Traiter les incidents et piloter les gestions de crise en coordination avec la responsable du Pôle Data et la direction du GIP SNE- Piloter opérationnellement les prestataires intervenant sur les activités de maîtrise d'œuvre (MOE) SI et data- Assurer le lien avec le Pôle projets sur les sujets SI (hébergement / gestion de l'infrastructure, architecture et urbanisation, sécurité informatique)- Préparer et animer la comitologie projet : comités de projet, go/no go, comités techniquesEffectuer un reporting hebdomadaire et mensuel des projets sous sa responsabilité et remonter des alertes et proposition de solutions2 - Gestion des flux de données et gouvernance data : garantir la qualité, l'intégrité et la sécurité des données tout au long de leur cycle de vie- Piloter la mise en œuvre, par la TMA data, des évolutions et corrections sur l'ETL (Talend) et les flux de données, en coordination avec l'autre data analyst de l'équipe- Être le(la) référent(e) pour l'articulation des outils décisionnels avec les outils transactionnels : contribuer à la coordination inter-pôles, analyser les impacts data des évolutions, proposer et mettre en œuvre les actions nécessaires- Intervenir en qualité de référent(e) sur la qualité des données et la gestion de référentiels en étroite collaboration avec la responsable de pôle en charge du pilotage de la gouvernance data- Apporter son expertise technique dans les pratiques et méthodologies à déployer dans la gestion des données, leur recette et l'amélioration des outils data  3 - Valorisation des données : exploiter et mettre à disposition les donnéesEn binôme avec l'autre data-analyst - Exploiter les bases de données et/ou analyser les résultats de manière critique afin de fournir des réponses aux demandes ponctuelles des différents interlocuteurs internes et externes- Créer et développer des tableaux de bord et reporting permettant le pilotage des politiques publiques de gestion de la demande et des attributions de logement social- Contribuer au support fonctionnel et technique de niveau 2 et 3 auprès des utilisateurs en complément de l'équipe support Relations hiérarchiques et fonctionnellesRattachement hiérarchique auprès de la responsable du Pôle Data","chef(fe) de projets data & data analyst confirmé(e) h/f la mission :dans le cadre d'un contrat de mise à disposition de l'union sociale pour l'habitat vers le gip sne, le/lachef(fe) de projets data & data analyst confirmé(e) assurera les missions suivantes : 1 - gestion de projet applicatif et mise en œuvre : assurer le rôle de po sur le périmètre de l'outil décisionnel sne- assurer le pilotage et la gestion opérationnels du s.i. décisionnel dans une organisation projet de type agile ou de cycle en v : développements, corrections et évolutions, délai, qualité, adéquation aux besoins et exigences métiers- rédiger des spécifications technico-fonctionnelles et les user stories- organiser et mettre en œuvre la recette fonctionnelle et data- traiter les incidents et piloter les gestions de crise en coordination avec la responsable du pôle data et la direction du gip sne- piloter opérationnellement les prestataires intervenant sur les activités de maîtrise d'œuvre (moe) si et data- assurer le lien avec le pôle projets sur les sujets si (hébergement / gestion de l'infrastructure, architecture et urbanisation, sécurité informatique)- préparer et animer la comitologie projet : comités de projet, go/no go, comités techniqueseffectuer un reporting hebdomadaire et mensuel des projets sous sa responsabilité et remonter des alertes et proposition de solutions2 - gestion des flux de données et gouvernance data : garantir la qualité, l'intégrité et la sécurité des données tout au long de leur cycle de vie- piloter la mise en œuvre, par la tma data, des évolutions et corrections sur l'etl (talend) et les flux de données, en coordination avec l'autre data analyst de l'équipe- être le(la) référent(e) pour l'articulation des outils décisionnels avec les outils transactionnels : contribuer à la coordination inter-pôles, analyser les impacts data des évolutions, proposer et mettre en œuvre les actions nécessaires- intervenir en qualité de référent(e) sur la qualité des données et la gestion de référentiels en étroite collaboration avec la responsable de pôle en charge du pilotage de la gouvernance data- apporter son expertise technique dans les pratiques et méthodologies à déployer dans la gestion des données, leur recette et l'amélioration des outils data 3 - valorisation des données : exploiter et mettre à disposition les donnéesen binôme avec l'autre data-analyst - exploiter les bases de données et/ou analyser les résultats de manière critique afin de fournir des réponses aux demandes ponctuelles des différents interlocuteurs internes et externes- créer et développer des tableaux de bord et reporting permettant le pilotage des politiques publiques de gestion de la demande et des attributions de logement social- contribuer au support fonctionnel et technique de niveau 2 et 3 auprès des utilisateurs en complément de l'équipe support relations hiérarchiques et fonctionnellesrattachement hiérarchique auprès de la responsable du pôle data",M1853,Chef / Cheffe de projet étude et développement informatique,CDI
+7734947,Senior Data Engineer : SQL Server et Analytics - CDI (H/F),"Salaire: 550/600
+
+LES MISSIONS DU POSTE
+
+1. Mission
+
+Faire évoluer les reconstructions complètes des données actuelles vers une synchronisation incrémentale rapide (delta sync), et garantir des requêtes performantes pour tous les utilisateurs, sur des centaines de bases de données clients.
+
+Compétences indispensables (Must have)
+
+ * 
+
+   Expertise SQL Server et T-SQL : optimisation des performances (performance tuning), indexation, partitionnement, analyse des plans d'exécution (query plans).
+
+ * 
+
+   Pipelines de données incrémentaux : utilisation de Change Tracking ou CDC (Change Data Capture), gestion des opérations MERGE et upsert, conception de pipelines idempotents et capables de redémarrer proprement après un échec (restartable design).
+
+ * 
+
+   Expérience pratique d'au moins une couche sémantique ou d'un modèle OLAP : SSAS (Tabular ou Multidimensional), modèles Power BI / DAX, LookML, dbt Metrics, AtScale ou Cube.
+
+ * 
+
+   Stratégies d'agrégation et de mise en cache : tables d'agrégation, partitions, planification des rafraîchissements.
+
+ * 
+
+   Modélisation de données financières : hiérarchies, consolidation, P&L (compte de résultat).
+
+ * 
+
+   Scripting en Node.js / TypeScript ou Python.
+
+LE PROFIL RECHERCHÉ
+
+Compétences appréciées (Nice to have)
+
+ * 
+
+   Cube
+
+ * 
+
+   Plateformes de données multi-tenant
+
+ * 
+
+   DuckDB, StarRocks ou ClickHouse
+
+ * 
+
+   Docker et Kubernetes
+
+ * 
+
+   Une expérience avec SSAS constitue un atout majeur : c'est précisément l'environnement dont nous sommes en train de nous éloigner","senior data engineer : sql server et analytics - cdi (h/f) salaire: 550/600 les missions du poste 1. mission faire évoluer les reconstructions complètes des données actuelles vers une synchronisation incrémentale rapide (delta sync), et garantir des requêtes performantes pour tous les utilisateurs, sur des centaines de bases de données clients. compétences indispensables (must have) * expertise sql server et t-sql : optimisation des performances (performance tuning), indexation, partitionnement, analyse des plans d'exécution (query plans). * pipelines de données incrémentaux : utilisation de change tracking ou cdc (change data capture), gestion des opérations merge et upsert, conception de pipelines idempotents et capables de redémarrer proprement après un échec (restartable design). * expérience pratique d'au moins une couche sémantique ou d'un modèle olap : ssas (tabular ou multidimensional), modèles power bi / dax, lookml, dbt metrics, atscale ou cube. * stratégies d'agrégation et de mise en cache : tables d'agrégation, partitions, planification des rafraîchissements. * modélisation de données financières : hiérarchies, consolidation, p&l (compte de résultat). * scripting en node.js / typescript ou python. le profil recherché compétences appréciées (nice to have) * cube * plateformes de données multi-tenant * duckdb, starrocks ou clickhouse * docker et kubernetes * une expérience avec ssas constitue un atout majeur : c'est précisément l'environnement dont nous sommes en train de nous éloigner",M1860,Architecte cloud,CDI
+8016677,Data Engineer PySpark - Data Factory - Services Financiers - Ile de France H/F,"En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.
+L'entreprise Sopra Steria recherche actuellement des profils :
+Description de l'entreprise
+Description de l'entreprise
+Sopra Steria, acteur majeur de la Tech en Europe, avec collaborateurs dans près de 30 pays, est reconnu pour ses activités de conseil, de services et solutions numériques. Il aide ses clients à mener leur transformation digitale et à obtenir des bénéfices concrets et durables. Le Groupe apporte une réponse globale aux enjeux de compétitivité des grandes entreprises et organisations, en combinant une connaissance approfondie des secteurs d'activité et des technologies à une approche collaborative. Sopra Steria place l'humain au cœur de son action et s'engage auprès de ses clients à tirer le meilleur parti du numérique pour construire un avenir positif. En , le Groupe a réalisé un chiffre d'affaires de 5,8 milliards d'euros.
+The world is how we shape it
+Description du poste
+Notre Data Factory
+Vous êtes passionné(e) par la valorisation de la donnée, rejoignez notre Data Factory localisée à Paris ! Vous y rencontrerez des experts de la mise en œuvre de Plateformes de Données, des Data Architectes ou autres experts solution autour des problématiques de valorisation de la donnée.
+Vous êtes accompagné(e) au développement de vos connaissances au travers de différents parcours Data que ce soit pour l'ingestion, la construction de datahub, la transformation et valorisation de la donnée, la modélisation et mise à disposition.
+Rejoindre notre Data Factory Sopra Steria, c'est rejoindre une communauté de Data Ingénieurs fiers de partager leur savoir et ouverts aux nouvelles expériences et expérimentations de la donnée.
+Votre rôle et mission :
+Dans le cadre de la mise en place du centre Data pour un grand acteur financier de l'état et selon votre appétence, vous participerez à plusieurs étapes de la chaîne :
+- La compréhension des besoins métiers et la traduction solution de data ingénierie
+- La mise en œuvre de solution d'ingestion des données quelle soit en batch et/ou en streaming dans un contexte Cloud ;
+- La structuration du DataLake, la mise en place des processus de gouvernance et de sécurisation des données ;
+- Le traitement de la donnée jusqu'à l'exposition au métier ;
+- La mise en place de la chaine CI/CD et de sa supervision ;
+- La veille technologie avec nos partenaires éditeurs et la mise en place de Prototype Design, Proof of Concept ou encore MVP dans un objectif d'idéation pour nos clients.
+Qualifications
+Vous maitrisez un langage de programmation appliqué à l'analyse de données (Python principalement, SQL, Scala, R, Java), le traitement distribué de données (Spark, Pyspark , Hadoop) et un Framework de streaming de données (Kafka, RabbitMQ, etc.)
+Vous souhaitez évoluer vers un monde numérique orienté, Cloud, DataOps.
+Vous avez un bon esprit d'analyse, êtes curieux(se) et passionné(e) et vous avez le sens du travail en équipe dans une organisation Agile type Scrum ou SAFE
+Vous accordez une importance particulière au développement de vos compétences sur plusieurs technologies. Vous souhaitez une évolution réelle de carrière à travers l'expérience projet. Vous êtes soucieux de l'apport de valeur pour vos clients. Et vous voulez transmettre votre savoir auprès de collaborateurs moins expérimentés. Alors, n'attendez-plus, ce poste est fait pour vous !
+Diplômé(e) d'une Ecole d'ingénieur ou formation équivalente, vous avez déjà participé à un projet Data (Big Data) et vous avez une expérience de minimum 5 ans.
+Informations supplémentaires
+Un accord télétravail pour télétravailler jusqu'à 2 jours par semaine selon vos missions.
+Un package avantages intéressants : une mutuelle, un CSE, des titres restaurants, un accord d'intéressement, des primes vacances et cooptation.
+Un accompagnement individualisé avec un mentor.
+Des opportunités de carrières multiples : plus de 50 métiers, autant de passerelles à imaginer ensemble.
+Plusieurs centaines de formations accessibles en toute autonomie depuis l'app mobile avec Sopra Steria Academy.
+La possibilité de s'engager auprès de notre fondation ou de notre partenaire « vendredi ».
+L'opportunité de rejoindre le collectif Tech'Me UP (formations, conférences, veille, et bien plus encore).
+Employeur inclusif et engagé, notre société œuvre chaque jour pour lutter contre toute forme de discrimination et favoriser un environnement de travail respectueux. C'est pourquoi, attachés à la mixité et à la diversité, nous encourageons toutes les candidatures et tous les profils.
+Employeur inclusif et engagé, notre société œuvre chaque jour pour lutter contre toute forme de discrimination et favoriser un environnement de travail respectueux. C'est pourquoi, attachés à la mixité et à la diversité, nous encourageons toutes les ca...","data engineer pyspark - data factory - services financiers - ile de france h/f en tant qu'organisateur de forums de recrutement, talents handicap accompagne de très nombreuses entreprises & organisations en france dans leurs recrutements de collaborateurs en situation de handicap. participant actuellement à l'un de nos forums. l'entreprise sopra steria recherche actuellement des profils : description de l'entreprise description de l'entreprise sopra steria, acteur majeur de la tech en europe, avec collaborateurs dans près de 30 pays, est reconnu pour ses activités de conseil, de services et solutions numériques. il aide ses clients à mener leur transformation digitale et à obtenir des bénéfices concrets et durables. le groupe apporte une réponse globale aux enjeux de compétitivité des grandes entreprises et organisations, en combinant une connaissance approfondie des secteurs d'activité et des technologies à une approche collaborative. sopra steria place l'humain au cœur de son action et s'engage auprès de ses clients à tirer le meilleur parti du numérique pour construire un avenir positif. en , le groupe a réalisé un chiffre d'affaires de 5,8 milliards d'euros. the world is how we shape it description du poste notre data factory vous êtes passionné(e) par la valorisation de la donnée, rejoignez notre data factory localisée à paris ! vous y rencontrerez des experts de la mise en œuvre de plateformes de données, des data architectes ou autres experts solution autour des problématiques de valorisation de la donnée. vous êtes accompagné(e) au développement de vos connaissances au travers de différents parcours data que ce soit pour l'ingestion, la construction de datahub, la transformation et valorisation de la donnée, la modélisation et mise à disposition. rejoindre notre data factory sopra steria, c'est rejoindre une communauté de data ingénieurs fiers de partager leur savoir et ouverts aux nouvelles expériences et expérimentations de la donnée. votre rôle et mission : dans le cadre de la mise en place du centre data pour un grand acteur financier de l'état et selon votre appétence, vous participerez à plusieurs étapes de la chaîne : - la compréhension des besoins métiers et la traduction solution de data ingénierie - la mise en œuvre de solution d'ingestion des données quelle soit en batch et/ou en streaming dans un contexte cloud ; - la structuration du datalake, la mise en place des processus de gouvernance et de sécurisation des données ; - le traitement de la donnée jusqu'à l'exposition au métier ; - la mise en place de la chaine ci/cd et de sa supervision ; - la veille technologie avec nos partenaires éditeurs et la mise en place de prototype design, proof of concept ou encore mvp dans un objectif d'idéation pour nos clients. qualifications vous maitrisez un langage de programmation appliqué à l'analyse de données (python principalement, sql, scala, r, java), le traitement distribué de données (spark, pyspark , hadoop) et un framework de streaming de données (kafka, rabbitmq, etc.) vous souhaitez évoluer vers un monde numérique orienté, cloud, dataops. vous avez un bon esprit d'analyse, êtes curieux(se) et passionné(e) et vous avez le sens du travail en équipe dans une organisation agile type scrum ou safe vous accordez une importance particulière au développement de vos compétences sur plusieurs technologies. vous souhaitez une évolution réelle de carrière à travers l'expérience projet. vous êtes soucieux de l'apport de valeur pour vos clients. et vous voulez transmettre votre savoir auprès de collaborateurs moins expérimentés. alors, n'attendez-plus, ce poste est fait pour vous ! diplômé(e) d'une ecole d'ingénieur ou formation équivalente, vous avez déjà participé à un projet data (big data) et vous avez une expérience de minimum 5 ans. informations supplémentaires un accord télétravail pour télétravailler jusqu'à 2 jours par semaine selon vos missions. un package avantages intéressants : une mutuelle, un cse, des titres restaurants, un accord d'intéressement, des primes vacances et cooptation. un accompagnement individualisé avec un mentor. des opportunités de carrières multiples : plus de 50 métiers, autant de passerelles à imaginer ensemble. plusieurs centaines de formations accessibles en toute autonomie depuis l'app mobile avec sopra steria academy. la possibilité de s'engager auprès de notre fondation ou de notre partenaire « vendredi ». l'opportunité de rejoindre le collectif tech'me up (formations, conférences, veille, et bien plus encore). employeur inclusif et engagé, notre société œuvre chaque jour pour lutter contre toute forme de discrimination et favoriser un environnement de travail respectueux. c'est pourquoi, attachés à la mixité et à la diversité, nous encourageons toutes les candidatures et tous les profils. employeur inclusif et engagé, notre société œuvre chaque jour pour lutter contre toute forme de discrimination et favoriser un environnement de travail respectueux. c'est pourquoi, attachés à la mixité et à la diversité, nous encourageons toutes les ca...",C1216,Rédacteur / Rédactrice Banque de France,CDI
+215FNTV,Développeur Full Stack E-commerce - Spécialisation IA (H/F),"1. Présentation du poste
+Télétravail
+Dans le cadre de notre développement digital, nous recherchons un Développeur Full Stack E-commerce spécialisé en Intelligence Artificielle pour concevoir, développer notre site e-commerce et optimiser notre plateforme de vente.
+Véritable référent technique, vous aurez également pour mission d'intégrer des solutions d'intelligence artificielle afin d'améliorer les fonctionnalités du site, d'automatiser les processus internes.
+Vous travaillerez en étroite collaboration avec la direction et les équipes commerciales et marketing.
+
+2. Vos principales missions
+A. Développement Full Stack E-commerce
+- Développer, maintenir et faire évoluer notre site E-commerce.
+- Assurer le développement Front-End et Back-End.
+- Concevoir de nouvelles fonctionnalités commerciales.
+- Gérer les bases de données, les API et les intégrations avec les outils métiers (ERP, CRM, logistique, paiement).
+- Optimiser la vitesse, la sécurité et les performances du site.
+- Garantir une expérience utilisateur optimale sur ordinateur, tablette et mobile.
+- Assurer la maintenance technique et la résolution des incidents.
+B. Développement et intégration de solutions IA
+- Intégrer des solutions d'IA générative via API (OpenAI, Claude, Gemini ou équivalents).
+- Développer des assistants virtuels intelligents pour accompagner les clients.
+- Automatiser la création et l'enrichissement des fiches produits.
+- Développer des outils de recherche intelligente et de recommandation personnalisée.
+- Concevoir des automatisations pour améliorer la productivité des équipes.
+- Exploiter l'IA pour faciliter l'analyse des données commerciales.
+- Tester et déployer de nouvelles applications IA adaptées aux besoins de l'entreprise.
+C. Optimisation de la performance commerciale
+- Améliorer le parcours d'achat et le taux de conversion.
+- Optimiser le référencement naturel (SEO).
+- Participer à l'amélioration de l'ergonomie du site (UX/UI).
+- Analyser les performances techniques et commerciales.
+- Proposer des évolutions permettant d'augmenter les ventes et de fidéliser les clients.
+D. Innovation et accompagnement
+- Assurer une veille technologique sur les évolutions du E-commerce et de l'IA.
+- Identifier les opportunités d'automatisation.
+- Être force de proposition sur les nouveaux projets digitaux.
+- Accompagner les équipes dans l'utilisation des outils IA.
+
+3. Compétences techniques recherchées
+Domaine Compétences
+Front-End HTML5, CSS3, JavaScript, React ou Vue.js
+Back-End PHP, Node.js ou Python
+E-commerce PrestaShop, Shopify, WooCommerce ou Magento
+Bases de données MySQL, PostgreSQL
+Intelligence Artificielle API LLM, OpenAI, Claude, Gemini
+Automatisation n8n, Make, Zapier
+Intégrations API REST, Webhooks, ERP, CRM
+Outils Git, Docker, environnements Cloud
+Performance SEO technique, Core Web Vitals, sécurité Web
+Une expérience pratique dans l'intégration de solutions IA à un environnement E-commerce constituera un atout déterminant.
+
+4. Profil recherché
+- Formation supérieure en informatique ou développement Web (Bac +3 à Bac +5), ou expérience équivalente.
+- Expérience professionnelle de 3 à 5 ans minimum en développement Web Full Stack.
+- Expérience significative dans le développement de sites E-commerce.
+- Bonne compréhension des outils et applications d'intelligence artificielle.
+- Capacité à gérer un projet technique de manière autonome.
+- Sensibilité aux enjeux commerciaux et à l'expérience client.
+Qualités attendues :
+Autonomie, curiosité, créativité, rigueur, esprit d'initiative, capacité d'analyse et goût pour l'innovation.
+Nous recherchons avant tout un profil pragmatique, capable de transformer les nouvelles technologies en solutions concrètes et opérationnelles.","développeur full stack e-commerce - spécialisation ia (h/f) 1. présentation du poste télétravail dans le cadre de notre développement digital, nous recherchons un développeur full stack e-commerce spécialisé en intelligence artificielle pour concevoir, développer notre site e-commerce et optimiser notre plateforme de vente. véritable référent technique, vous aurez également pour mission d'intégrer des solutions d'intelligence artificielle afin d'améliorer les fonctionnalités du site, d'automatiser les processus internes. vous travaillerez en étroite collaboration avec la direction et les équipes commerciales et marketing. 2. vos principales missions a. développement full stack e-commerce - développer, maintenir et faire évoluer notre site e-commerce. - assurer le développement front-end et back-end. - concevoir de nouvelles fonctionnalités commerciales. - gérer les bases de données, les api et les intégrations avec les outils métiers (erp, crm, logistique, paiement). - optimiser la vitesse, la sécurité et les performances du site. - garantir une expérience utilisateur optimale sur ordinateur, tablette et mobile. - assurer la maintenance technique et la résolution des incidents. b. développement et intégration de solutions ia - intégrer des solutions d'ia générative via api (openai, claude, gemini ou équivalents). - développer des assistants virtuels intelligents pour accompagner les clients. - automatiser la création et l'enrichissement des fiches produits. - développer des outils de recherche intelligente et de recommandation personnalisée. - concevoir des automatisations pour améliorer la productivité des équipes. - exploiter l'ia pour faciliter l'analyse des données commerciales. - tester et déployer de nouvelles applications ia adaptées aux besoins de l'entreprise. c. optimisation de la performance commerciale - améliorer le parcours d'achat et le taux de conversion. - optimiser le référencement naturel (seo). - participer à l'amélioration de l'ergonomie du site (ux/ui). - analyser les performances techniques et commerciales. - proposer des évolutions permettant d'augmenter les ventes et de fidéliser les clients. d. innovation et accompagnement - assurer une veille technologique sur les évolutions du e-commerce et de l'ia. - identifier les opportunités d'automatisation. - être force de proposition sur les nouveaux projets digitaux. - accompagner les équipes dans l'utilisation des outils ia. 3. compétences techniques recherchées domaine compétences front-end html5, css3, javascript, react ou vue.js back-end php, node.js ou python e-commerce prestashop, shopify, woocommerce ou magento bases de données mysql, postgresql intelligence artificielle api llm, openai, claude, gemini automatisation n8n, make, zapier intégrations api rest, webhooks, erp, crm outils git, docker, environnements cloud performance seo technique, core web vitals, sécurité web une expérience pratique dans l'intégration de solutions ia à un environnement e-commerce constituera un atout déterminant. 4. profil recherché - formation supérieure en informatique ou développement web (bac +3 à bac +5), ou expérience équivalente. - expérience professionnelle de 3 à 5 ans minimum en développement web full stack. - expérience significative dans le développement de sites e-commerce. - bonne compréhension des outils et applications d'intelligence artificielle. - capacité à gérer un projet technique de manière autonome. - sensibilité aux enjeux commerciaux et à l'expérience client. qualités attendues : autonomie, curiosité, créativité, rigueur, esprit d'initiative, capacité d'analyse et goût pour l'innovation. nous recherchons avant tout un profil pragmatique, capable de transformer les nouvelles technologies en solutions concrètes et opérationnelles.",M1805,Développeur / Développeuse informatique,CDD
+215MPSB,DATA ANALYST - TEMPS PLEIN H/F,"Cette offre d'emploi est confiée à France Travail par LINDUSTRIE-RECRUTE.FR
+
+Votre mission :
+
+
+Préparer un plan de travail de correction des données
+Recueillir toutes les données statiques pour l'ERP de l'entreprise
+Saisir et mettre à jour des données :  produits  (création article, désignation, paramètres, nomenclature, étapes produits), et compte (création compte fournisseurs et clients)
+Documenter l'ensemble des contraintes détectées et des actions correctives mise en place pour réunir l'ensemble des données.
+Catégoriser les données afin de les exploiter au mieux
+Créer et mettre en place des formulaires de collecte de données et de validation
+Créer et mettre à jour des manuels de gestion de données
+Vérifier de la cohérence des données
+Attribuer des priorités aux demandes des différents services
+Émettre un tableau de suivi de performance de la gestion data
+Analyser des données existantes et rechercher des écarts de données
+Modéliser et assurer les mises à jour régulières de la base de données
+Analyser et vulgariser les données pour restituer les résultats aux non-spécialistes de la data
+
+Votre profil :
+
+
+Maîtrise de SQL et Excel
+Maîtrise les techniques statistiques et de datamining
+Bonne connaissance du fonctionnement d'un ERP
+Niveau d'anglais et de français courant exigé (parlé et écrit)
+Savoir apporter des solutions logiques
+Faire les choses jusqu'au bout
+Savoir suivre le même projet sur plusieurs mois
+Capacité à contrôler et s'auto contrôler
+Etre Rigoureux (Capacité à faire un travail sans faute)
+Bonne communication avec d'autres services
+Savoir planifier son temps
+Travailler vite et bien
+
+
+Vos avantages :
+
+
+Rémunération fixe : à négocier selon le profil
+Prime sur objectif si applicable
+Prime à la signature si applicable
+Prime Early bird si applicable
+Welcome pack
+Accord de participation aux bénéfices
+Comité d'entreprise - achats à prix réduit
+Participation à la complémentaire santé
+Prime de présence
+Prime de cooptation
+Participation au transport domicile/travail à partir de 10km jusqu'à 55km pour un trajet par jour (soit 110 km l'aller-retour)
+Prise en charge du transport en commun domicile/travail à 100% jusqu'à 55km pour un trajet par jour (soit 110 km l'aller-retour)
+Chargement gratuit à des bornes pour vélo électrique, moto électrique et voiture électrique
+Convention de la métallurgie (prime d'ancienneté, jours d'ancienneté)
+Une prévoyance dont 43% de la cotisation est prise en charge par l'employeur
+Epargne salariale
+Aide à la mobilité (action logement)
+Du lundi au vendredi, repos le weekend
+Processus d'intégration
+Formation continue
+Formation interne et externe
+Accompagnement vers la polyvalence
+Interaction avec de nombreux services
+Promotion interne
+Possibilité d'évolution (confirmé, sénior, adjointe / adjoint responsable, responsable, direction)
+
+
+Autres informations :
+
+
+Département : Technologie de l'information
+Type de contrat : Contrat à durée indéterminée (CDI), Temps plein
+Durée du contrat : indéterminée
+Date de début : dès que possible
+Horaire : 8H00-12H00 et de 12H50-16H50 du lundi au jeudi et 8H00-12H00 et de 12H50-15H50 le vendredi (soit un total de 39H par semaine)
+Déplacement : à Nogent-sur-Seine
+Télétravail : non
+Poste ouvert aux personnes en situation de handicap
+
+
+Processus de recrutement :
+
+
+Mise en relation téléphonique avec notre chargée de recrutement (ou avec un responsable)
+Test à réaliser chez vous
+Premier entretien : avec notre chargée de recrutement et tests à réaliser sur site, visite d'entreprise suivant le temps imparti
+Deuxième entretien : avec un N+1 ou N+2
+Réponse finale","data analyst - temps plein h/f cette offre d'emploi est confiée à france travail par lindustrie-recrute.fr votre mission : préparer un plan de travail de correction des données recueillir toutes les données statiques pour l'erp de l'entreprise saisir et mettre à jour des données : produits (création article, désignation, paramètres, nomenclature, étapes produits), et compte (création compte fournisseurs et clients) documenter l'ensemble des contraintes détectées et des actions correctives mise en place pour réunir l'ensemble des données. catégoriser les données afin de les exploiter au mieux créer et mettre en place des formulaires de collecte de données et de validation créer et mettre à jour des manuels de gestion de données vérifier de la cohérence des données attribuer des priorités aux demandes des différents services émettre un tableau de suivi de performance de la gestion data analyser des données existantes et rechercher des écarts de données modéliser et assurer les mises à jour régulières de la base de données analyser et vulgariser les données pour restituer les résultats aux non-spécialistes de la data votre profil : maîtrise de sql et excel maîtrise les techniques statistiques et de datamining bonne connaissance du fonctionnement d'un erp niveau d'anglais et de français courant exigé (parlé et écrit) savoir apporter des solutions logiques faire les choses jusqu'au bout savoir suivre le même projet sur plusieurs mois capacité à contrôler et s'auto contrôler etre rigoureux (capacité à faire un travail sans faute) bonne communication avec d'autres services savoir planifier son temps travailler vite et bien vos avantages : rémunération fixe : à négocier selon le profil prime sur objectif si applicable prime à la signature si applicable prime early bird si applicable welcome pack accord de participation aux bénéfices comité d'entreprise - achats à prix réduit participation à la complémentaire santé prime de présence prime de cooptation participation au transport domicile/travail à partir de 10km jusqu'à 55km pour un trajet par jour (soit 110 km l'aller-retour) prise en charge du transport en commun domicile/travail à 100% jusqu'à 55km pour un trajet par jour (soit 110 km l'aller-retour) chargement gratuit à des bornes pour vélo électrique, moto électrique et voiture électrique convention de la métallurgie (prime d'ancienneté, jours d'ancienneté) une prévoyance dont 43% de la cotisation est prise en charge par l'employeur epargne salariale aide à la mobilité (action logement) du lundi au vendredi, repos le weekend processus d'intégration formation continue formation interne et externe accompagnement vers la polyvalence interaction avec de nombreux services promotion interne possibilité d'évolution (confirmé, sénior, adjointe / adjoint responsable, responsable, direction) autres informations : département : technologie de l'information type de contrat : contrat à durée indéterminée (cdi), temps plein durée du contrat : indéterminée date de début : dès que possible horaire : 8h00-12h00 et de 12h50-16h50 du lundi au jeudi et 8h00-12h00 et de 12h50-15h50 le vendredi (soit un total de 39h par semaine) déplacement : à nogent-sur-seine télétravail : non poste ouvert aux personnes en situation de handicap processus de recrutement : mise en relation téléphonique avec notre chargée de recrutement (ou avec un responsable) test à réaliser chez vous premier entretien : avec notre chargée de recrutement et tests à réaliser sur site, visite d'entreprise suivant le temps imparti deuxième entretien : avec un n+1 ou n+2 réponse finale",M1801,Administrateur / Administratrice de systèmes d'information (SI),CDI
+6236514,AI Lead Engineer @ ETI française - Remote - F/H,"L'ENTREPRISE ACCOMPAGNÉE ET LES MISSIONS
+Vous souhaitez positionner l'IA et l'automatisation au cœur de la stratégie d'un grand groupe européen ?
+Pour le compte d'un acteur majeur de l'industrie et de la distribution (client final), le cabinet Externatic recherche un AI Lead (H/F) dans le cadre d'une création de poste.
+Localisation : Paris / Périgueux
+Rattaché(e) directement à la Direction Générale Déléguée (Support & Transformation) et en synergie avec la Direction Digital, Data & IA, vous ne serez pas un simple exécutant : vous jouez un rôle d'arbitre stratégique et d'accélérateur technologique. Votre mission consiste à concevoir, déployer et industrialiser des solutions IA et d'automatisation concrètes pour l'ensemble des métiers de l'entreprise (Commerce, Opérations, Support).
+Vos missions : Passer de l'idée à la valeur industrielle
+Accompagné(e) par une équipe dédiée et en binôme avec un Data Engineer, vous pilotez l'adoption opérationnelle de l'IA :
+- Cadrage et arbitrage stratégique : Analyser les besoins métiers, concevoir les notes de cadrage, évaluer le ROI potentiel et avoir l'autorité technique pour arbitrer ou stopper les projets à faible valeur ajoutée.
+- Développement d'applications IA métiers : Concevoir de A à Z des agents intelligents, des outils d'extraction et de structuration de données (LLM), ainsi que des générateurs de contenus intégrés aux outils internes.
+- Automatisation des process : Orchestrer et déployer des flux d'automatisation complexes sur des volumes importants pour supprimer les tâches chronophages.
+- Leadership & Management : Animer et faire monter en compétences votre équipe d'experts (2 personnes) ainsi qu'un réseau d'ambassadeurs IA répartis dans les différentes directions.
+- Industrialisation et fiabilité : Garantir la robustesse, la sécurité, la documentation et la gestion des coûts des solutions déployées en production (FinOps/MLOps)
+
+
+PROFIL
+Issu(e) d'une formation supérieure en informatique (Bac+5), vous justifiez d'au moins 3 ans d'expérience dans l'automatisation et le développement d'applications IA, avec une première expérience réussie en encadrement.
+Vos savoir-faire techniques :
+- Automatisation & Orchestration : Maîtrise éprouvée de Power Automate. La connaissance de n8n est un véritable atout.
+- Environnement Data & IA : Solides compétences sur les LLM / Prompt Engineering, les API d'IA (Azure AI, Claude) et l'écosystème Microsoft / Azure.
+- Développement & Intégration : Maîtrise de Python, SQL (BigQuery) et conception d'API REST. Des notions en Front-end (JS, HTML/CSS) sont appréciées pour la création d'interfaces simples.
+Vos qualités humaines :
+- Pragmatisme & Sensus du ROI : Vous savez concilier vision prospective et réalités opérationnelles.
+- Pédagogie & Leadership : Vous aimez guider une équipe et rendre des utilisateurs métiers autonomes sur des sujets complexes.
+- Rigueur & Culture Produit : Attentif(ve) à la qualité du code, à la documentation et à la sécurité des données.
+
+
+AVANTAGES
+Les avantages du poste
+- Rémunération : 55 000 € à 75 000 € bruts/an (selon expérience).
+- Projet d'entreprise : Une création de poste clé avec un fort soutien de la direction et une réelle autonomie de décision.
+- Environnement client final : Stabilité, vision long terme et impact direct de vos développements sur le quotidien des équipes.
+Localisation & Rythme de travail :
+Sur site : Poste basé à Paris.
+En télétravail (Reste de la France) : Rythme hybride incluant une semaine sur site à Périgueux toutes les 3 à 4 semaines.
+À noter : Une présence continue sur site à Périgueux sera nécessaire pendant les premières semaines d'intégration afin d'immerger pleinement le/la candidat(e) et rencontrer l'équipe.
+","ai lead engineer @ eti française - remote - f/h l'entreprise accompagnée et les missions vous souhaitez positionner l'ia et l'automatisation au cœur de la stratégie d'un grand groupe européen ? pour le compte d'un acteur majeur de l'industrie et de la distribution (client final), le cabinet externatic recherche un ai lead (h/f) dans le cadre d'une création de poste. localisation : paris / périgueux rattaché(e) directement à la direction générale déléguée (support & transformation) et en synergie avec la direction digital, data & ia, vous ne serez pas un simple exécutant : vous jouez un rôle d'arbitre stratégique et d'accélérateur technologique. votre mission consiste à concevoir, déployer et industrialiser des solutions ia et d'automatisation concrètes pour l'ensemble des métiers de l'entreprise (commerce, opérations, support). vos missions : passer de l'idée à la valeur industrielle accompagné(e) par une équipe dédiée et en binôme avec un data engineer, vous pilotez l'adoption opérationnelle de l'ia : - cadrage et arbitrage stratégique : analyser les besoins métiers, concevoir les notes de cadrage, évaluer le roi potentiel et avoir l'autorité technique pour arbitrer ou stopper les projets à faible valeur ajoutée. - développement d'applications ia métiers : concevoir de a à z des agents intelligents, des outils d'extraction et de structuration de données (llm), ainsi que des générateurs de contenus intégrés aux outils internes. - automatisation des process : orchestrer et déployer des flux d'automatisation complexes sur des volumes importants pour supprimer les tâches chronophages. - leadership & management : animer et faire monter en compétences votre équipe d'experts (2 personnes) ainsi qu'un réseau d'ambassadeurs ia répartis dans les différentes directions. - industrialisation et fiabilité : garantir la robustesse, la sécurité, la documentation et la gestion des coûts des solutions déployées en production (finops/mlops) profil issu(e) d'une formation supérieure en informatique (bac+5), vous justifiez d'au moins 3 ans d'expérience dans l'automatisation et le développement d'applications ia, avec une première expérience réussie en encadrement. vos savoir-faire techniques : - automatisation & orchestration : maîtrise éprouvée de power automate. la connaissance de n8n est un véritable atout. - environnement data & ia : solides compétences sur les llm / prompt engineering, les api d'ia (azure ai, claude) et l'écosystème microsoft / azure. - développement & intégration : maîtrise de python, sql (bigquery) et conception d'api rest. des notions en front-end (js, html/css) sont appréciées pour la création d'interfaces simples. vos qualités humaines : - pragmatisme & sensus du roi : vous savez concilier vision prospective et réalités opérationnelles. - pédagogie & leadership : vous aimez guider une équipe et rendre des utilisateurs métiers autonomes sur des sujets complexes. - rigueur & culture produit : attentif(ve) à la qualité du code, à la documentation et à la sécurité des données. avantages les avantages du poste - rémunération : 55 000 € à 75 000 € bruts/an (selon expérience). - projet d'entreprise : une création de poste clé avec un fort soutien de la direction et une réelle autonomie de décision. - environnement client final : stabilité, vision long terme et impact direct de vos développements sur le quotidien des équipes. localisation & rythme de travail : sur site : poste basé à paris. en télétravail (reste de la france) : rythme hybride incluant une semaine sur site à périgueux toutes les 3 à 4 semaines. à noter : une présence continue sur site à périgueux sera nécessaire pendant les premières semaines d'intégration afin d'immerger pleinement le/la candidat(e) et rencontrer l'équipe.",M1423,Chief Data Officer,CDI
+7557422,Ingénieur(e) Développeur(euse) C embarqué - Industrie - Lyon H/F,"Nous recrutons un(e) Ingénieur(e) développeur(euse) C embarqué pour rejoindre notre Business Unit Industrie au sein de l'agence Systèmes Industriels Embarqués & Cybersécurisés. Elle contribue au développement de systèmes embarqués et industriels à fortes contraintes temps réel et de sûreté de fonctionnement ainsi qu'à leur mise en œuvre opérationnelle intégrant les concepts de sécurité.
+Vos missions : 
+Intégré dans notre pôle Informatique Industrielle, votre rôle sera de réaliser les tâches suivantes :
+Développement ou correction de code C embarqué
+Mise en place de tests unitaires
+Écriture d'oracle de résultats de test en langage python, C
+Génération de code C embarqué à destination de différents processeurs notamment des technologies anciennes
+Rédaction de documentations
+Validation des fonctions logicielles sur le banc de test
+Rédaction de scénarios de tests et de documents de validation
+L'environnement technique : 
+Normes des logiciels critiques dans les domaines du transport, de l'aéronautique ou du nucléaire
+OS Windows, Linux, Solaris, .
+VectorCAST, Compilateur gcc pour les logiciels en C
+Serena Dimensions, Jira, Doors, .","ingénieur(e) développeur(euse) c embarqué - industrie - lyon h/f nous recrutons un(e) ingénieur(e) développeur(euse) c embarqué pour rejoindre notre business unit industrie au sein de l'agence systèmes industriels embarqués & cybersécurisés. elle contribue au développement de systèmes embarqués et industriels à fortes contraintes temps réel et de sûreté de fonctionnement ainsi qu'à leur mise en œuvre opérationnelle intégrant les concepts de sécurité. vos missions : intégré dans notre pôle informatique industrielle, votre rôle sera de réaliser les tâches suivantes : développement ou correction de code c embarqué mise en place de tests unitaires écriture d'oracle de résultats de test en langage python, c génération de code c embarqué à destination de différents processeurs notamment des technologies anciennes rédaction de documentations validation des fonctions logicielles sur le banc de test rédaction de scénarios de tests et de documents de validation l'environnement technique : normes des logiciels critiques dans les domaines du transport, de l'aéronautique ou du nucléaire os windows, linux, solaris, . vectorcast, compilateur gcc pour les logiciels en c serena dimensions, jira, doors, .",M1873,Spécialiste IA embarquée,CDI
+213PYVN,Chargé(e) d'Approvisionnement & Data Analyst (H/F),"Chez Bistrot Joli Coq, on cuisine tous les jours, pour de vrai !.
+
+Ça sent bon le plat qui mijote, la purée maison, la sauce qui réduit doucement. 
+Notre ADN, c'est la cuisine de bistrot : généreuse, authentique, simple et pleine de goût. 
+Notre cuisine centrale en région parisienne approvisionne chaque jour nos 100 points de vente - et on n'a pas l'intention de s'arrêter là. 
+Joli Coq grandit vite, et pour suivre la cadence, on cherche quelqu'un de rigoureux, réactif, pas frileux à l'idée de jongler avec les chiffres et les petits détails qui changent tout.
+
+Ton rôle chez nous :
+
+Tu es aux manettes de nos commandes quotidiennes. Ton job : faire en sorte que chaque point de vente reçoive la bonne quantité, du bon produit, au bon moment. Tu es un maillon clé entre nos cuisines, la logistique et les ventes.
+
+Approvisionnement & pilotage opérationnel
+
+- Tu crées chaque jour les commandes pour nos points de vente, en t'appuyant sur les historiques de vente, les stocks, les dates de péremption et tout ce qui peut influencer la demande (météo, jours fériés, promos.)
+- Tu garantis la disponibilité produit tout en limitant les pertes et ruptures - une erreur ici, c'est une vente en moins ou un produit à jeter demain
+- Tu travailles main dans la main avec les cuisines, les livreurs et les équipes terrain pour t'assurer que tout roule
+- Tu remontes les anomalies - erreurs de stock, écarts d'inventaire - et tu aides à les corriger
+
+Analyse de données & amélioration continue
+
+- Tu collectes, consolides et fiabilises les données liées aux ventes, stocks, production et approvisionnements
+- Tu produis des tableaux de bord et KPI supply chain pour le pilotage au quotidien
+- Tu identifies des leviers d'optimisation : prévisions, casse, surstocks, performance produits
+- Tu contribues à l'automatisation des reportings et à l'amélioration continue des processus - avec une approche data-driven
+
+
+Ce qu'on cherche chez toi :
+
+- Formation & expérience :
+Bac +3 à Bac +5 en Supply Chain, Data Analyse, Statistiques, Gestion, Logistique ou équivalent.
+Une première expérience en approvisionnement, logistique, retail ou environnement opérationnel à forte volumétrie - c'est un vrai plus !
+
+- Compétences & qualités :
+Tu as déjà bossé dans un environnement où les chiffres, les stocks, les délais et la réactivité sont clés (restauration, logistique, retail.).
+Tu es à l'aise avec Excel, Google Sheets, Power BI, Looker Studio, SQL. Les tableaux de chiffres ne te font pas peur.
+Tu es rigoureux-se, organisé-e, et tu gardes ton sang-froid quand ça chauffe un peu.
+Tu as un esprit analytique et une forte capacité d'adaptation.
+Tu communiques bien, tu poses les bonnes questions et tu sais quand il faut alerter - tu as le sens du détail et la vision d'ensemble.
+
+Ce qu'on te propose :
+
+Un poste clé dans le quotidien de Joli Coq, avec un vrai impact sur les résultats de l'entreprise.
+Une boîte en pleine croissance, qui bouge vite mais toujours avec bon sens et esprit d'équipe.
+Une super ambiance, une équipe impliquée, et des cuisines pleines de vie.
+Des horaires fixes du lundi au vendredi, avec de la flexibilité possible.","chargé(e) d'approvisionnement & data analyst (h/f) chez bistrot joli coq, on cuisine tous les jours, pour de vrai !. ça sent bon le plat qui mijote, la purée maison, la sauce qui réduit doucement. notre adn, c'est la cuisine de bistrot : généreuse, authentique, simple et pleine de goût. notre cuisine centrale en région parisienne approvisionne chaque jour nos 100 points de vente - et on n'a pas l'intention de s'arrêter là. joli coq grandit vite, et pour suivre la cadence, on cherche quelqu'un de rigoureux, réactif, pas frileux à l'idée de jongler avec les chiffres et les petits détails qui changent tout. ton rôle chez nous : tu es aux manettes de nos commandes quotidiennes. ton job : faire en sorte que chaque point de vente reçoive la bonne quantité, du bon produit, au bon moment. tu es un maillon clé entre nos cuisines, la logistique et les ventes. approvisionnement & pilotage opérationnel - tu crées chaque jour les commandes pour nos points de vente, en t'appuyant sur les historiques de vente, les stocks, les dates de péremption et tout ce qui peut influencer la demande (météo, jours fériés, promos.) - tu garantis la disponibilité produit tout en limitant les pertes et ruptures - une erreur ici, c'est une vente en moins ou un produit à jeter demain - tu travailles main dans la main avec les cuisines, les livreurs et les équipes terrain pour t'assurer que tout roule - tu remontes les anomalies - erreurs de stock, écarts d'inventaire - et tu aides à les corriger analyse de données & amélioration continue - tu collectes, consolides et fiabilises les données liées aux ventes, stocks, production et approvisionnements - tu produis des tableaux de bord et kpi supply chain pour le pilotage au quotidien - tu identifies des leviers d'optimisation : prévisions, casse, surstocks, performance produits - tu contribues à l'automatisation des reportings et à l'amélioration continue des processus - avec une approche data-driven ce qu'on cherche chez toi : - formation & expérience : bac +3 à bac +5 en supply chain, data analyse, statistiques, gestion, logistique ou équivalent. une première expérience en approvisionnement, logistique, retail ou environnement opérationnel à forte volumétrie - c'est un vrai plus ! - compétences & qualités : tu as déjà bossé dans un environnement où les chiffres, les stocks, les délais et la réactivité sont clés (restauration, logistique, retail.). tu es à l'aise avec excel, google sheets, power bi, looker studio, sql. les tableaux de chiffres ne te font pas peur. tu es rigoureux-se, organisé-e, et tu gardes ton sang-froid quand ça chauffe un peu. tu as un esprit analytique et une forte capacité d'adaptation. tu communiques bien, tu poses les bonnes questions et tu sais quand il faut alerter - tu as le sens du détail et la vision d'ensemble. ce qu'on te propose : un poste clé dans le quotidien de joli coq, avec un vrai impact sur les résultats de l'entreprise. une boîte en pleine croissance, qui bouge vite mais toujours avec bon sens et esprit d'équipe. une super ambiance, une équipe impliquée, et des cuisines pleines de vie. des horaires fixes du lundi au vendredi, avec de la flexibilité possible.",M1102,Directeur / Directrice des achats,CDI
+215FDWN,"Data Scientist- Génomique, Single Cell & Transcriptomique Spatial (H/F)","Pourquoi nous rejoindre :
+
+Rejoindre l'IHU ICAN, c'est mettre son expertise au service d'un enjeu de santé publique majeur, aux côtés d'équipes scientifiques et cliniques de premier plan.
+
+- Un poste à fort impact : contribuer directement à la lutte contre la première cause évitable de maladies cardiovasculaires.
+- Un environnement d'excellence : un institut de référence européen, au sein de l'hôpital de la Pitié-Salpêtrière.
+
+Le poste
+Dans le cadre du développement de ses projets Single-Cell et Transcriptomique Spatiale, la plateforme ICAN I/O Data Science recrute un(e) ingénieur(e) ou chercheur(euse) pour renforcer ses activités d'analyse de données à haute résolution cellulaire et spatiale, et génomique humaine.
+Sous la responsabilité directe du responsable de la plateforme, le poste s'inscrit dans des projets à forte composante biologique et clinique, en interaction étroite avec des équipes expérimentales et cliniques.
+
+Vos missions
+1. Single-Cell Transcriptomiques
+- Analyse de données scRNA-seq / snRNA-seq
+- Pré-traitement, contrôle qualité, normalisation
+- Annotation cellulaire, identification de sous-populations
+- Analyses de trajectoires, états cellulaires et plasticité
+- Analyses de communication intercellulaire et régulation transcriptionnelle
+2. Transcriptomiques spatiales
+- Analyse de données de spatial transcriptomics (10x Visium, Xenium, CosMx, MERFISH ou équivalents)
+- Cartographie spatiale des populations et états cellulaires
+- Intégration spatial / single-cell
+- Interaction avec données histologiques
+3. Génomique (secondaire)
+- Analyses de données WGS / WES / ciblées
+- Mapping / alignement des reads (BWA, Bowtie2, etc.)
+- Variant calling : SNPs, indels (GATK, bcftools, FreeBayes)
+- Annotation fonctionnelle des variants (VEP, ANNOVAR)
+- Analyses d'association GWAS
+- Contribution à l'interprétation biologique des variants
+4. Data Science et analyses statistiques
+- Analyses statistiques classiques pour les études cliniques et omiques (statistiques descriptives, tests d'hypothèses, modèles de régression)
+- Méthodes avancées de machine learning pour la prédiction et la stratification (forêts aléatoires, gradient boosting, SVM, réseaux de neurones, etc.)
+- Sélection de variables, évaluation et validation des modèles
+- Développement de workflows analytiques reproductibles
+5. Valorisation scientifique
+- Participation à la rédaction de publications scientifiques
+- Contribution aux projets institutionnels, nationaux et européens
+- Présentation des résultats en réunions scientifiques et congrès
+- Interaction continue avec biologistes, data-scientistes et cliniciens
+ 
+Profil recherché
+Formation et expérience
+Doctorat (PhD) avec une forte expérience en bio-informatiques et analyse de données OMICS ;
+Formation en bio-informatique, biologie computationnelle, génomique ou dans un domaine connexe ;
+Expérience en analyse de données génomiques et transcriptomiques, idéalement en single-cell RNA-seq et/ou transcriptomique spatiale ;
+Solides compétences en analyse, intégration et interprétation de données biologiques complexes ;
+Fort intérêt pour l'exploitation conjointe de données biologiques, omiques et cliniques et leur interprétation dans un contexte de recherche biomédicale ;
+Capacité à interagir avec des équipes pluridisciplinaires associant biologistes, cliniciens, bio-informaticiens et data scientists.
+
+
+Compétences et qualités
+- Excellente maîtrise de R et/ou Python.
+- Expertise en Single-Cell : 
+Seurat, Scanpy, SingleCellExperiment
+Monocle, Slingshot, CellChat (ou équivalents)
+- Expérience en Spatial Transcriptomics.
+- Connaissances solides en pipelines génomiques :
+BWA, GATK, bcftools, PLINK
+- Expérience en statistiques et machine learning.
+- Environnements Linux / HPC appréciés
+
+Autonomie, rigueur scientifique, esprit collaboratif et maîtrise courante de l'anglais scientifique.","data scientist- génomique, single cell & transcriptomique spatial (h/f) pourquoi nous rejoindre : rejoindre l'ihu ican, c'est mettre son expertise au service d'un enjeu de santé publique majeur, aux côtés d'équipes scientifiques et cliniques de premier plan. - un poste à fort impact : contribuer directement à la lutte contre la première cause évitable de maladies cardiovasculaires. - un environnement d'excellence : un institut de référence européen, au sein de l'hôpital de la pitié-salpêtrière. le poste dans le cadre du développement de ses projets single-cell et transcriptomique spatiale, la plateforme ican i/o data science recrute un(e) ingénieur(e) ou chercheur(euse) pour renforcer ses activités d'analyse de données à haute résolution cellulaire et spatiale, et génomique humaine. sous la responsabilité directe du responsable de la plateforme, le poste s'inscrit dans des projets à forte composante biologique et clinique, en interaction étroite avec des équipes expérimentales et cliniques. vos missions 1. single-cell transcriptomiques - analyse de données scrna-seq / snrna-seq - pré-traitement, contrôle qualité, normalisation - annotation cellulaire, identification de sous-populations - analyses de trajectoires, états cellulaires et plasticité - analyses de communication intercellulaire et régulation transcriptionnelle 2. transcriptomiques spatiales - analyse de données de spatial transcriptomics (10x visium, xenium, cosmx, merfish ou équivalents) - cartographie spatiale des populations et états cellulaires - intégration spatial / single-cell - interaction avec données histologiques 3. génomique (secondaire) - analyses de données wgs / wes / ciblées - mapping / alignement des reads (bwa, bowtie2, etc.) - variant calling : snps, indels (gatk, bcftools, freebayes) - annotation fonctionnelle des variants (vep, annovar) - analyses d'association gwas - contribution à l'interprétation biologique des variants 4. data science et analyses statistiques - analyses statistiques classiques pour les études cliniques et omiques (statistiques descriptives, tests d'hypothèses, modèles de régression) - méthodes avancées de machine learning pour la prédiction et la stratification (forêts aléatoires, gradient boosting, svm, réseaux de neurones, etc.) - sélection de variables, évaluation et validation des modèles - développement de workflows analytiques reproductibles 5. valorisation scientifique - participation à la rédaction de publications scientifiques - contribution aux projets institutionnels, nationaux et européens - présentation des résultats en réunions scientifiques et congrès - interaction continue avec biologistes, data-scientistes et cliniciens profil recherché formation et expérience doctorat (phd) avec une forte expérience en bio-informatiques et analyse de données omics ; formation en bio-informatique, biologie computationnelle, génomique ou dans un domaine connexe ; expérience en analyse de données génomiques et transcriptomiques, idéalement en single-cell rna-seq et/ou transcriptomique spatiale ; solides compétences en analyse, intégration et interprétation de données biologiques complexes ; fort intérêt pour l'exploitation conjointe de données biologiques, omiques et cliniques et leur interprétation dans un contexte de recherche biomédicale ; capacité à interagir avec des équipes pluridisciplinaires associant biologistes, cliniciens, bio-informaticiens et data scientists. compétences et qualités - excellente maîtrise de r et/ou python. - expertise en single-cell : seurat, scanpy, singlecellexperiment monocle, slingshot, cellchat (ou équivalents) - expérience en spatial transcriptomics. - connaissances solides en pipelines génomiques : bwa, gatk, bcftools, plink - expérience en statistiques et machine learning. - environnements linux / hpc appréciés autonomie, rigueur scientifique, esprit collaboratif et maîtrise courante de l'anglais scientifique.",K1740,Expert / Experte en opérations spatiales militaires,CDI
+4635079,Data scientist - recherche operationnelle  f/h (H/F),"Lieu : CortAIx Factory Issy, France
+
+Construisons ensemble un avenir de confiance
+Thales est un leader mondial des hautes technologies spécialisé dans trois secteurs d'activité : Défense & Sécurité, Aéronautique & Spatial, et Cyber & Digital. Il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l'environnement et plus inclusif. Le Groupe investit près de 4,5 milliards d'euros par an en Recherche & Développement, notamment dans des domaines clés de l'innovation tels que l'IA, la cybersécurité, le quantique, les technologies du cloud et la 6G. Thales compte près de 85 000 collaborateurs dans 65 pays. 
+
+
+
+
+
+
+Nos engagements, vos avantages- Une réussite portée par notre excellence technologique, votre expérience et notre ambition partagée
+
+- Un package de rémunération attractif
+
+- Un développement des compétences en continu : parcours de formation, académies et communautés internes
+
+- Un environnement inclusif, bienveillant et respectant l'équilibre des collaborateurs
+
+- Un engagement sociétal et environnemental reconnu
+
+
+
+
+
+Votre quotidien
+
+CortAIx : cortAIx est la nouvelle entité du groupe dédiée à l'innovation en IA de défense. Elle se compose de 3 piliers cortAIx Labs concentre ses efforts sur la recherche, cortAIx Sensors vise à l'intégration de l'IA dans les capteurs, et enfin cortAIx Factory qui vise à industrialiser des solutions d'IA avancées dans les systèmes des forces armées, des avionneurs, et des aéroports. Cette initiative reflète l'ambition de Thales d'améliorer significativement l'analyse de données et la prise de décision dans des contextes critiques, en répondant à des exigences élevées de cybersécurité, d'embarquabilité et de frugalité. CortAIx s'appuie sur l'expertise de plus de 600 spécialistes en IA et engage annuellement une centaine de doctorants, témoignant de l'importance accordée à la recherche et à l'innovation. Avec un réseau étendu de partenaires industriels, de start-ups, et d'institutions académiques, Thales s'impose comme un leader de l'IA dans les systèmes critiques, en tête des dépôts de brevets dans ce domaine en Europe. Cette démarche s'inscrit dans la vision à long terme de Thales pour une IA transparente, explicable, et éthique, affirmant son rôle de pionnier dans le développement de solutions embarquables et sécurisées répondant aux enjeux de souveraineté et de sécurité de ses clients.
+
+Poste basé à Ollioules.
+
+Votre profil : 
+- Vous êtes titulaire d'un Master 2 (BAC +5) d'une école d'Ingénieur ou d'un parcours universitaire et vous avez un minimum de 5 à 7 ans d'expérience pratique en IA, avec une solide expérience dans le déploiement de solutions Machine Learning
+
+- Vous faites preuve de motivation, d'autonomie et d'initiative 
+
+- Vous avez une expérience de mise en place de solutions embarquant du Machine Learning, depuis la collecte de la donnée jusqu'à la mise en production de la solution par des utilisateurs 
+
+- Vous faites preuve d'une grande disponibilité et d'une très forte réactivité
+
+- Vous êtes reconnu pour votre esprit d'équipe et aimez le travail collaboratif
+
+- Une expérience dans des environnements de projet agiles et dynamiques est un plus
+
+- Une expérience dans la conduite d'ateliers clients et de réunions face aux clients
+
+
+Vos compétences : 
+- Vous comprenez les enjeux business autours de l'exploitation des données et le déploiement des solutions de Machine Learning (ML) et/ou de Deep Learning (DL), ainsi que les problématiques inhérentes à la mise en production de telles solutions innovantes
+
+- Vous maitrisez les statistiques, le ML et/ou le DL
+
+- Vous avez une écoute développée et une communication fluide et claire, ainsi, vous êtes à l'aise pour vous exprimer et convaincre sur les objectifs, la rentabilité et les étapes de résolution de problèmes associés à vos modèles, permettant de convaincre un interlocuteur peu au fait des techniques ML, DL
+
+- Maîtrise des principaux frameworks (TensorFlow, PyTorch)
+
+- Solide connaissance de Python (Java, Spark, Scala sont un plus)
+
+- Expérience dans 
+
+","data scientist - recherche operationnelle f/h (h/f) lieu : cortaix factory issy, france construisons ensemble un avenir de confiance thales est un leader mondial des hautes technologies spécialisé dans trois secteurs d'activité : défense & sécurité, aéronautique & spatial, et cyber & digital. il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l'environnement et plus inclusif. le groupe investit près de 4,5 milliards d'euros par an en recherche & développement, notamment dans des domaines clés de l'innovation tels que l'ia, la cybersécurité, le quantique, les technologies du cloud et la 6g. thales compte près de 85 000 collaborateurs dans 65 pays. nos engagements, vos avantages- une réussite portée par notre excellence technologique, votre expérience et notre ambition partagée - un package de rémunération attractif - un développement des compétences en continu : parcours de formation, académies et communautés internes - un environnement inclusif, bienveillant et respectant l'équilibre des collaborateurs - un engagement sociétal et environnemental reconnu votre quotidien cortaix : cortaix est la nouvelle entité du groupe dédiée à l'innovation en ia de défense. elle se compose de 3 piliers cortaix labs concentre ses efforts sur la recherche, cortaix sensors vise à l'intégration de l'ia dans les capteurs, et enfin cortaix factory qui vise à industrialiser des solutions d'ia avancées dans les systèmes des forces armées, des avionneurs, et des aéroports. cette initiative reflète l'ambition de thales d'améliorer significativement l'analyse de données et la prise de décision dans des contextes critiques, en répondant à des exigences élevées de cybersécurité, d'embarquabilité et de frugalité. cortaix s'appuie sur l'expertise de plus de 600 spécialistes en ia et engage annuellement une centaine de doctorants, témoignant de l'importance accordée à la recherche et à l'innovation. avec un réseau étendu de partenaires industriels, de start-ups, et d'institutions académiques, thales s'impose comme un leader de l'ia dans les systèmes critiques, en tête des dépôts de brevets dans ce domaine en europe. cette démarche s'inscrit dans la vision à long terme de thales pour une ia transparente, explicable, et éthique, affirmant son rôle de pionnier dans le développement de solutions embarquables et sécurisées répondant aux enjeux de souveraineté et de sécurité de ses clients. poste basé à ollioules. votre profil : - vous êtes titulaire d'un master 2 (bac +5) d'une école d'ingénieur ou d'un parcours universitaire et vous avez un minimum de 5 à 7 ans d'expérience pratique en ia, avec une solide expérience dans le déploiement de solutions machine learning - vous faites preuve de motivation, d'autonomie et d'initiative - vous avez une expérience de mise en place de solutions embarquant du machine learning, depuis la collecte de la donnée jusqu'à la mise en production de la solution par des utilisateurs - vous faites preuve d'une grande disponibilité et d'une très forte réactivité - vous êtes reconnu pour votre esprit d'équipe et aimez le travail collaboratif - une expérience dans des environnements de projet agiles et dynamiques est un plus - une expérience dans la conduite d'ateliers clients et de réunions face aux clients vos compétences : - vous comprenez les enjeux business autours de l'exploitation des données et le déploiement des solutions de machine learning (ml) et/ou de deep learning (dl), ainsi que les problématiques inhérentes à la mise en production de telles solutions innovantes - vous maitrisez les statistiques, le ml et/ou le dl - vous avez une écoute développée et une communication fluide et claire, ainsi, vous êtes à l'aise pour vous exprimer et convaincre sur les objectifs, la rentabilité et les étapes de résolution de problèmes associés à vos modèles, permettant de convaincre un interlocuteur peu au fait des techniques ml, dl - maîtrise des principaux frameworks (tensorflow, pytorch) - solide connaissance de python (java, spark, scala sont un plus) - expérience dans",K1703,Responsable de l'emploi des forces armées,CDI
+4635166,Principal data scientist h/f (H/F),"Lieu : Rungis, France
+
+Construisons ensemble un avenir de confiance
+Thales est un leader mondial des hautes technologies spécialisé dans trois secteurs d'activité : Défense & Sécurité, Aéronautique & Spatial, et Cyber & Digital. Il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l'environnement et plus inclusif. Le Groupe investit près de 4,5 milliards d'euros par an en Recherche & Développement, notamment dans des domaines clés de l'innovation tels que l'IA, la cybersécurité, le quantique, les technologies du cloud et la 6G. Thales compte près de 85 000 collaborateurs dans 65 pays. 
+
+
+
+
+
+
+Nos engagements, vos avantages- Une réussite portée par notre excellence technologique, votre expérience et notre ambition partagée
+
+- Un package de rémunération attractif
+
+- Un développement des compétences en continu : parcours de formation, académies et communautés internes
+
+- Un environnement inclusif, bienveillant et respectant l'équilibre des collaborateurs
+
+- Un engagement sociétal et environnemental reconnu
+
+
+
+
+
+Votre quotidienNous fournissons et soutenons des systèmes pour la gestion et la protection de l'espace aérien. Nous travaillons avec passion dans un cadre architectural moderne, et s'efforce de repousser les limites de la technologie dans nos secteurs clés. Au sud de Paris, notre site est facilement accessible en transport en commun.
+
+La Direction Innovation de Thales Airspace Mobility Solutions recrute un Principal Data Scientist.
+
+Notre Business Line est à un moment charnière de l'adoption de l'IA dans ses produits et services, et cherche un profil capable de contribuer à la structuration et à la mise à jour régulière de la stratégie IA au sein de notre environnement.
+
+Vos missions : 
+En tant que Principal Data Scientist, vous avez pour missions principales de :
+Contribuer à la structuration et à la mise à jour régulière de la stratégie IA d'Airspace Mobility Solutions,
+Explorer des cas d'usage innovants de bout en bout, en lien avec les équipes Produits, les Utilisateurs et l'Ingénierie,
+Préparer et accompagner l'intégration de ces cas d'usage dans les produits et services,
+Tutorer et orienter des data scientists plus juniors, y compris en thèse ou post-doc.
+Représenter l'expertise IA d'Airspace Mobility Solutions auprès des parties prenantes internes et externes.
+
+Votre Profil : 
+Vous avez environ 10 ans d'expérience professionnelle en data science et IA
+Vous avez un bac+5 dans ce domaine (mathématiques appliquées, data science ou IA) 
+Un ""PhD"" serait un plus.
+Vous avez idéalement une expérience significative en gestion du trafic aérien (ATM), à défaut en aéronautique ou dans des environnements à systèmes critiques/embarqués.
+Vous avez démontré votre capacité à tutorer et orienter des data scientists plus juniors (y compris en thèse ou post-doc).
+Compétences techniques : 
+Vous avez l'habitude d'explorer des cas d'usage innovants de bout en bout.
+Vous savez interagir avec des équipes produits, des utilisateurs et l'ingénierie.
+Vous maîtrisez les techniques de machine learning et deep learning, ainsi que les outils data science courants (Python, frameworks ML).
+Vous savez concevoir et déployer des modèles en environnement de production (MLOps).
+Compétences comportementales attendues :
+Vous avez le potentiel pour évoluer vers un rôle de Chief Data Scientist au sein de notre Business Line,
+Vous avez un excellent relationnel et savez convaincre des interlocuteurs variés (Produit, Ingénierie, Direction),
+Vous savez faire preuve de leadership technique et fédérer autour d'une vision IA.
+Vous êtes autonome et force de proposition.
+
+Le mot du Manager : 
+""Vous rejoignez une Direction Innovation à un tournant stratégique pour l'IA chez Airspace Mobility Solutions, avec l'ambition de faire de vous, à terme, la pierre
+angulaire technique de notre stratégie IA"".
+
+
+
+Thales, entreprise Handi-Engagée, reconnait tous les talents. La diversité est notre meilleur atout. Postulez et rejoi","principal data scientist h/f (h/f) lieu : rungis, france construisons ensemble un avenir de confiance thales est un leader mondial des hautes technologies spécialisé dans trois secteurs d'activité : défense & sécurité, aéronautique & spatial, et cyber & digital. il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l'environnement et plus inclusif. le groupe investit près de 4,5 milliards d'euros par an en recherche & développement, notamment dans des domaines clés de l'innovation tels que l'ia, la cybersécurité, le quantique, les technologies du cloud et la 6g. thales compte près de 85 000 collaborateurs dans 65 pays. nos engagements, vos avantages- une réussite portée par notre excellence technologique, votre expérience et notre ambition partagée - un package de rémunération attractif - un développement des compétences en continu : parcours de formation, académies et communautés internes - un environnement inclusif, bienveillant et respectant l'équilibre des collaborateurs - un engagement sociétal et environnemental reconnu votre quotidiennous fournissons et soutenons des systèmes pour la gestion et la protection de l'espace aérien. nous travaillons avec passion dans un cadre architectural moderne, et s'efforce de repousser les limites de la technologie dans nos secteurs clés. au sud de paris, notre site est facilement accessible en transport en commun. la direction innovation de thales airspace mobility solutions recrute un principal data scientist. notre business line est à un moment charnière de l'adoption de l'ia dans ses produits et services, et cherche un profil capable de contribuer à la structuration et à la mise à jour régulière de la stratégie ia au sein de notre environnement. vos missions : en tant que principal data scientist, vous avez pour missions principales de : contribuer à la structuration et à la mise à jour régulière de la stratégie ia d'airspace mobility solutions, explorer des cas d'usage innovants de bout en bout, en lien avec les équipes produits, les utilisateurs et l'ingénierie, préparer et accompagner l'intégration de ces cas d'usage dans les produits et services, tutorer et orienter des data scientists plus juniors, y compris en thèse ou post-doc. représenter l'expertise ia d'airspace mobility solutions auprès des parties prenantes internes et externes. votre profil : vous avez environ 10 ans d'expérience professionnelle en data science et ia vous avez un bac+5 dans ce domaine (mathématiques appliquées, data science ou ia) un ""phd"" serait un plus. vous avez idéalement une expérience significative en gestion du trafic aérien (atm), à défaut en aéronautique ou dans des environnements à systèmes critiques/embarqués. vous avez démontré votre capacité à tutorer et orienter des data scientists plus juniors (y compris en thèse ou post-doc). compétences techniques : vous avez l'habitude d'explorer des cas d'usage innovants de bout en bout. vous savez interagir avec des équipes produits, des utilisateurs et l'ingénierie. vous maîtrisez les techniques de machine learning et deep learning, ainsi que les outils data science courants (python, frameworks ml). vous savez concevoir et déployer des modèles en environnement de production (mlops). compétences comportementales attendues : vous avez le potentiel pour évoluer vers un rôle de chief data scientist au sein de notre business line, vous avez un excellent relationnel et savez convaincre des interlocuteurs variés (produit, ingénierie, direction), vous savez faire preuve de leadership technique et fédérer autour d'une vision ia. vous êtes autonome et force de proposition. le mot du manager : ""vous rejoignez une direction innovation à un tournant stratégique pour l'ia chez airspace mobility solutions, avec l'ambition de faire de vous, à terme, la pierre angulaire technique de notre stratégie ia"". thales, entreprise handi-engagée, reconnait tous les talents. la diversité est notre meilleur atout. postulez et rejoi",K1501,Agent / Agente d'administration principal(e) des douanes,CDI
+6907642,CARSAT Hauts de France - Data engineer (H/F),"La Carsat Hauts-de-France est un organisme de Sécurité Sociale qui remplit 3 grandes missions de service public : la préparation et le paiement de la retraite, la prévention et la tarification des risques professionnels, l'aide et l'accompagnement des assurés en difficultés. 3 missions au service d'une grand idée : la solidarité.
+La Carsat Hauts-de-France est animée par les valeurs de la Sécurité sociale : Universalité, solidarité, équité, respect. Y travailler, c'est être chargé(e) d'une mission de service public. Tous nos collaborateurs(-trices) sont donc soumis à la charte de la laïcité dans les services publics : https://www.laicite.gouv.fr/sinformer/charte-de-laicite-dans-services-publics
+Vous souhaitez rejoindre une entreprise privée qui a à cœur de passer un cap dans la constitution de son Centre d'Excellence Data avec un sens et un impact à échelle humaine, exercer une mission qui a du sens, au sein de la Sécurité Sociale ?
+La DSI de La CNAV gère l'une des plus grandes bases de données françaises avec plus de 75 millions de comptes carrière. Ses collaborateurs de la DSI de la CNAV contribuent à l'adaptation, l'intégration et à l'évolution du système d'information pour répondre aux enjeux suivants :
+
+Offrir et développer une offre de service de qualité grâce à des applications de plus en plus performantes et des services en ligne pensés pour l'assuré disponibles sur le site www.lassuranceretraite.fr ;
+Faire preuve de réactivité face aux évolutions réglementaires en préconisant et en développant des solutions techniques et organisationnelles ;
+Développer la coordination informatique et simplifier les échanges entre régimes de retraite de la sphère sociale.
+
+A ce titre la DSI s'est engagée dans une démarche de transformation Data.
+Au sein de la DSI, la Direction de la Gestion de la Donnée (DGD) prend en charge deux missions principales autour de la donnée : la qualité et la valorisation de la donnée. La qualité de la donnée est portée par le pôle « Data Qualité » à travers la gestion des normes d'alimentation des référentiels, la gouvernance de la donnée et l'administration des référentiels et des nomenclatures. La valorisation de la donnée est portée par le pôle « Data Factory » à travers la MOA, la MOE (Build de cas d'usages à valeur ajoutée & expertise socle).
+Le Centre Data Factory de Lille rattaché à la Direction des Ressources Partagées recherche un Tech Lead Data/Expert technique du développement H/F
+Le poste est une mission déléguée par la DSI de La CNAV.
+Au sein du Centre Data de Lille, nous recherchons avant tout des personnalités uniques qui au travers de leurs expériences et de leurs individualités nous permettrons d'atteindre l'excellence, dans nos missions actuelles et futures.
+Vos principales missions seront de :
+
+Concevoir l'architecture des solutions Data avec une vision de bout en bout (depuis la récupération des données en amont jusqu'à la Restitution/Exposition).
+Être le relai des référents techniques du centre à l'échelle du projet / du produit en matière de normes et de bonnes pratiques techniques (revues de code, qualification technique à l'échelle, optimisation .) et le relai en termes d'exigences non fonctionnelles : sécurité, performance, Règlementation
+Concevoir et réaliser des solutions d'analyse et de visualisation de données.
+Accompagner les développeurs de l'équipe pour poursuivre la montée en compétences.
+Être le garant en matière d'application des normes et de bonnes pratiques du projet (revues de code, tests, .) en accompagnement d'équipe dans ce sens
+Intégrer les fonctionnalités développées par les membres de l'équipe.
+Contribuer à l'enrichissement des normes et bonnes pratiques.
+Contribuer à l'avancée des travaux du socle technique (Framework, outillage de restitution ou d'analyse de données : DataViz & Data Science, CI/CD).
+Identifier les risques techniques et proposer des plans de remédiation.
+Participer à l'estimation des charges et à la définition des trajectoires techniques.
+Assurer le support de niveau expert sur les sujets complexes.
+
+Idéalement de formation supérieure (Bac +5), vous disposez des savoir-faire suivants :
+
+Expériences significatives dans la Data : BI et/ou Big Data et/ou Data science
+Bonne capacité de compréhension des sujets et problématiques techniques Data.
+Solides notions d'architecture applicative Data.
+Optimisation des performances et de la qualité des données.
+Maîtrise des bases de données relation elles : SMP (PostgreSQL) et MPP (Massivement parallèles type Teradata).
+Maîtrise des outils ETL / ELT : Talend, DBT, .
+Maîtrise des outils DataViz : Power BI, SAP BO
+Expertise en langage SQL
+Maîtrise de la programmation orientée objet (POO) et connaissance du langage Python
+Maîtrise des outils de versioning : GIT
+Connaissance d'outils d'intégration et le déploiement continu (CI/CD) : JenKins, Gitlab, Bash.
+Maîtrise des modélisations de données (Merise / Etoile / Flocon / Dénormalisation).
+La connaissance des techniques et algorithmes...","carsat hauts de france - data engineer (h/f) la carsat hauts-de-france est un organisme de sécurité sociale qui remplit 3 grandes missions de service public : la préparation et le paiement de la retraite, la prévention et la tarification des risques professionnels, l'aide et l'accompagnement des assurés en difficultés. 3 missions au service d'une grand idée : la solidarité. la carsat hauts-de-france est animée par les valeurs de la sécurité sociale : universalité, solidarité, équité, respect. y travailler, c'est être chargé(e) d'une mission de service public. tous nos collaborateurs(-trices) sont donc soumis à la charte de la laïcité dans les services publics : https://www.laicite.gouv.fr/sinformer/charte-de-laicite-dans-services-publics vous souhaitez rejoindre une entreprise privée qui a à cœur de passer un cap dans la constitution de son centre d'excellence data avec un sens et un impact à échelle humaine, exercer une mission qui a du sens, au sein de la sécurité sociale ? la dsi de la cnav gère l'une des plus grandes bases de données françaises avec plus de 75 millions de comptes carrière. ses collaborateurs de la dsi de la cnav contribuent à l'adaptation, l'intégration et à l'évolution du système d'information pour répondre aux enjeux suivants : offrir et développer une offre de service de qualité grâce à des applications de plus en plus performantes et des services en ligne pensés pour l'assuré disponibles sur le site www.lassuranceretraite.fr ; faire preuve de réactivité face aux évolutions réglementaires en préconisant et en développant des solutions techniques et organisationnelles ; développer la coordination informatique et simplifier les échanges entre régimes de retraite de la sphère sociale. a ce titre la dsi s'est engagée dans une démarche de transformation data. au sein de la dsi, la direction de la gestion de la donnée (dgd) prend en charge deux missions principales autour de la donnée : la qualité et la valorisation de la donnée. la qualité de la donnée est portée par le pôle « data qualité » à travers la gestion des normes d'alimentation des référentiels, la gouvernance de la donnée et l'administration des référentiels et des nomenclatures. la valorisation de la donnée est portée par le pôle « data factory » à travers la moa, la moe (build de cas d'usages à valeur ajoutée & expertise socle). le centre data factory de lille rattaché à la direction des ressources partagées recherche un tech lead data/expert technique du développement h/f le poste est une mission déléguée par la dsi de la cnav. au sein du centre data de lille, nous recherchons avant tout des personnalités uniques qui au travers de leurs expériences et de leurs individualités nous permettrons d'atteindre l'excellence, dans nos missions actuelles et futures. vos principales missions seront de : concevoir l'architecture des solutions data avec une vision de bout en bout (depuis la récupération des données en amont jusqu'à la restitution/exposition). être le relai des référents techniques du centre à l'échelle du projet / du produit en matière de normes et de bonnes pratiques techniques (revues de code, qualification technique à l'échelle, optimisation .) et le relai en termes d'exigences non fonctionnelles : sécurité, performance, règlementation concevoir et réaliser des solutions d'analyse et de visualisation de données. accompagner les développeurs de l'équipe pour poursuivre la montée en compétences. être le garant en matière d'application des normes et de bonnes pratiques du projet (revues de code, tests, .) en accompagnement d'équipe dans ce sens intégrer les fonctionnalités développées par les membres de l'équipe. contribuer à l'enrichissement des normes et bonnes pratiques. contribuer à l'avancée des travaux du socle technique (framework, outillage de restitution ou d'analyse de données : dataviz & data science, ci/cd). identifier les risques techniques et proposer des plans de remédiation. participer à l'estimation des charges et à la définition des trajectoires techniques. assurer le support de niveau expert sur les sujets complexes. idéalement de formation supérieure (bac +5), vous disposez des savoir-faire suivants : expériences significatives dans la data : bi et/ou big data et/ou data science bonne capacité de compréhension des sujets et problématiques techniques data. solides notions d'architecture applicative data. optimisation des performances et de la qualité des données. maîtrise des bases de données relation elles : smp (postgresql) et mpp (massivement parallèles type teradata). maîtrise des outils etl / elt : talend, dbt, . maîtrise des outils dataviz : power bi, sap bo expertise en langage sql maîtrise de la programmation orientée objet (poo) et connaissance du langage python maîtrise des outils de versioning : git connaissance d'outils d'intégration et le déploiement continu (ci/cd) : jenkins, gitlab, bash. maîtrise des modélisations de données (merise / etoile / flocon / dénormalisation). la connaissance des techniques et algorithmes...",I1403,Technicien / Technicienne Datacenter,CDI

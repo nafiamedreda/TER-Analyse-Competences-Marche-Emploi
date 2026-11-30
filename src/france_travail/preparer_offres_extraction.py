@@ -1,8 +1,8 @@
 """Prépare les textes France Travail sans matching ni modification de la source.
 
 Les 21 colonnes sources sont conservées, dont description intégralement.
-L'échantillon déterministe privilégie les codes ROME, puis les contrats et
-intitulés ROME encore peu représentés. Il sert aux tests, pas à l'inférence.
+L'échantillon commun de 25 offres est lu et validé sans être réécrit.
+Il sert aux tests, pas à l'inférence.
 """
 
 import csv
@@ -32,28 +32,23 @@ def normaliser_texte(texte):
     return re.sub(r"\s+", " ", texte.lower()).strip()
 
 
-def choisir_echantillon(offres, taille=25):
-    """Sélection reproductible, équilibrée par ROME puis contrat et métier.
-
-    Le code ROME le moins représenté dans la sélection est prioritaire.
-    Les ex aequo privilégient les codes les plus fréquents dans le corpus,
-    puis les contrats et intitulés peu représentés, enfin job_id.
-    Toutes les offres restent éligibles, drapeaux compris.
-    """
-    candidats = sorted(offres, key=lambda offre: offre["job_id"])
-    codes, contrats, metiers = Counter(), Counter(), Counter()
-    frequences = Counter(o["code_rome"] for o in offres)
-    selection = []
-    while candidats and len(selection) < taille:
-        offre = min(candidats, key=lambda o: (
-            codes[o["code_rome"]], -frequences[o["code_rome"]], contrats[o["type_contrat"]],
-            metiers[o["intitule_rome"]], o["job_id"],
-        ))
-        candidats.remove(offre)
-        selection.append(offre)
-        codes[offre["code_rome"]] += 1
-        contrats[offre["type_contrat"]] += 1
-        metiers[offre["intitule_rome"]] += 1
+def verifier_echantillon(offres):
+    """Vérifie les 25 offres communes sans sélectionner ni écrire de fichier."""
+    with ECHANTILLON.open(encoding="utf-8-sig", newline="") as fichier:
+        lecteur = csv.DictReader(fichier)
+        if tuple(lecteur.fieldnames or []) != COLONNES_ECHANTILLON:
+            raise ValueError("Colonnes inattendues dans l'échantillon commun.")
+        selection = list(lecteur)
+    ids = [o.get("job_id") for o in selection]
+    if len(selection) != 25 or len(set(ids)) != 25:
+        raise ValueError("25 offres communes distinctes sont attendues.")
+    index = {o["job_id"]: o for o in offres}
+    absents = [identifiant for identifiant in ids if identifiant not in index]
+    if absents:
+        raise ValueError(f"Offres communes absentes du corpus : {absents}")
+    if any(o != {c: index[o["job_id"]][c] for c in COLONNES_ECHANTILLON}
+           for o in selection):
+        raise ValueError("Le contenu d'une offre commune diffère du corpus préparé.")
     return selection
 
 
@@ -72,8 +67,8 @@ def main():
     absentes = set(COLONNES_REQUISES) - set(colonnes)
     if absentes:
         raise ValueError(f"Colonnes requises absentes : {sorted(absentes)}")
-    if len(offres) != 577:
-        raise ValueError(f"577 offres attendues, {len(offres)} présentes.")
+    if len(offres) != 552:
+        raise ValueError(f"552 offres attendues, {len(offres)} présentes.")
     if len(set(colonnes)) != len(colonnes) or any(
         None in offre or any(v is None for v in offre.values()) for offre in offres
     ):
@@ -92,10 +87,9 @@ def main():
         preparees.append(copie)
     if any(not o["texte_normalise"] for o in preparees):
         raise ValueError("Un texte normalisé est vide.")
-    selection = choisir_echantillon(preparees)
+    selection = verifier_echantillon(preparees)
     colonnes_sortie = [c for c in colonnes if c not in ("texte_complet", "texte_normalise")]
     ecrire_csv(SORTIE, colonnes_sortie + ["texte_complet", "texte_normalise"], preparees)
-    ecrire_csv(ECHANTILLON, COLONNES_ECHANTILLON, selection)
 
     # Contrôle après sérialisation : chaque valeur source doit être inchangée.
     with SORTIE.open(encoding="utf-8-sig", newline="") as fichier:
@@ -116,7 +110,8 @@ def main():
     print(f"Échantillon : {len(selection)} offres, {len({o['code_rome'] for o in selection})} codes ROME")
     print("Contrats dans l'échantillon :", dict(Counter(o["type_contrat"] for o in selection)))
     print("Données originales conservées à l'identique.")
-    print("Fichiers créés :", SORTIE.relative_to(RACINE), ECHANTILLON.relative_to(RACINE))
+    print("Fichier régénéré :", SORTIE.relative_to(RACINE))
+    print("Échantillon commun inchangé :", ECHANTILLON.relative_to(RACINE))
 
 
 if __name__ == "__main__":

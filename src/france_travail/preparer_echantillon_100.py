@@ -1,4 +1,4 @@
-"""Étend les 25 offres communes à 100 offres pour le futur gold standard.
+"""Prépare ou corrige un échantillon de 100 offres sans textes exacts répétés.
 
 Aucune annotation, aucun matching et aucune modification des fichiers sources.
 Toutes les valeurs initiales restent exactes ; les colonnes supplémentaires
@@ -10,6 +10,14 @@ de la région, du mois de création, puis du titre. Les égalités sont départa
 par une permutation pseudo-aléatoire fixe (graine 42), appliquée aux candidates
 triées par job_id. Les compteurs sont actualisés après chaque ajout.
 
+Si le CSV final existe, il n'est pas retiré intégralement : seuls les six
+identifiants expressément autorisés dans REMPLACEMENTS sont remplacés, à leur
+position actuelle. Le choix privilégie les catégories de la ligne remplacée
+(ROME, intitulé ROME, contrat, région, mois), puis la diversité et la graine 42.
+Les nouvelles candidates doivent être non suspectes et sans description ni
+texte_normalise identiques à une offre conservée. Toute paire non autorisée
+bloque la correction. Une deuxième exécution conserve les 100 lignes validées.
+
 Il s'agit d'un équilibrage marginal hiérarchique, sans quotas croisés rigides
 ni allocation proportionnelle. La priorité ROME peut limiter l'équilibrage des
 dimensions suivantes. Les petites catégories peuvent être épuisées ; aucune
@@ -19,6 +27,7 @@ et ne permet pas une estimation représentative de tout le marché.
 """
 
 import csv
+import json
 import hashlib
 import random
 from collections import Counter
@@ -38,8 +47,14 @@ SORTIE = DOSSIER / "echantillon_100_offres.csv"
 COLONNES_REQUISES = (
     "job_id", "date_creation", "titre", "description", "texte_complet",
     "texte_normalise", "code_rome", "intitule_rome", "entreprise",
-    "type_contrat", "experience", "departement", "region", "alternance",
+    "type_contrat", "experience", "departement", "region", "alternance", "doublon_suspect",
 )
+# Retraits explicitement autorisés ; les valeurs sont les références à conserver.
+REMPLACEMENTS = {
+    "6900265": "6899741", "215PDJS": "215MPSB",
+    "7734970": "7734810", "7734872": "7734810", "7734873": "7734810",
+    "8158457": "8158477",  # Paire supplémentaire, autorisée après signalement.
+}
 DIMENSIONS = ("code_rome", "intitule_rome", "type_contrat", "region", "mois", "titre")
 
 
@@ -93,7 +108,9 @@ def selectionner(source, initial, colonnes_initiales):
             raise ValueError(f"Offre initiale modifiée dans le corpus : {offre['job_id']}")
         selection.append(dict(originale))
 
-    candidats = sorted((o for o in source if o["job_id"] not in set(ids_initiaux)),
+    verifier_textes_uniques(selection)
+    candidats = sorted((o for o in source if o["job_id"] not in set(ids_initiaux)
+                        and non_suspect(o) and o["job_id"] not in REMPLACEMENTS),
                        key=lambda o: o["job_id"])
     generateur = random.Random(RANDOM_STATE)
     generateur.shuffle(candidats)
@@ -110,6 +127,9 @@ def selectionner(source, initial, colonnes_initiales):
     while len(selection) < TAILLE_FINALE:
         if not candidats:
             raise ValueError("Pas assez de candidates distinctes.")
+        candidats = [o for o in candidats if texte_distinct(o, selection)]
+        if not candidats:
+            raise ValueError("Pas assez de candidates sans duplication exacte de texte.")
         choisie = min(candidats, key=lambda o: (
             *(compteur[cle] for compteur, cle in zip(compteurs, cles[o["job_id"]])),
             priorites[o["job_id"]],
@@ -133,7 +153,110 @@ def selectionner(source, initial, colonnes_initiales):
     assert not {o["job_id"] for o in nouveaux} & set(ids_initiaux)
     assert all(o[c].strip() for o in nouveaux
                for c in ("job_id", "titre", "description", "texte_normalise"))
+    verifier_textes_uniques(selection)
     return selection
+
+
+def non_suspect(offre):
+    """Seules les valeurs explicitement fausses sont admises en candidature."""
+    return offre["doublon_suspect"].strip().lower() in {"false", "0", "faux", "non"}
+
+
+def texte_distinct(offre, selection):
+    return all(offre[c] != autre[c] for autre in selection
+               for c in ("description", "texte_normalise"))
+
+
+def groupes_doublons(offres):
+    resultat = {}
+    for champ in ("description", "texte_normalise"):
+        groupes = {}
+        for offre in offres:
+            groupes.setdefault(offre[champ], []).append(offre["job_id"])
+        resultat[champ] = [ids for ids in groupes.values() if len(ids) > 1]
+    return resultat
+
+
+def verifier_textes_uniques(offres):
+    groupes = groupes_doublons(offres)
+    if any(groupes.values()):
+        raise ValueError("Doublons de texte à examiner, aucun retrait automatique : "
+                         + json.dumps(groupes, ensure_ascii=False))
+
+
+def corriger_existant(source, initial, colonnes_initiales, existant, colonnes_source):
+    """Remplace seulement les six lignes autorisées ; conserve les autres valeurs."""
+    if len(source) != TAILLE_SOURCE:
+        raise ValueError(f"{TAILLE_SOURCE} offres sources attendues.")
+    index = {o["job_id"]: o for o in source}
+    ids = {o["job_id"] for o in existant}
+    if len(existant) != 100 or len(ids) != 100 or len(index) != len(source):
+        raise ValueError("Corpus ou échantillon incohérent : taille/identifiants.")
+    initiaux = {o["job_id"]: o for o in initial}
+    if len(initial) != 25 or len(initiaux) != 25 or not initiaux.keys() <= ids:
+        raise ValueError("Les 25 offres historiques doivent être présentes.")
+    if initiaux.keys() & REMPLACEMENTS.keys():
+        raise ValueError("Un retrait toucherait une offre historique : accord requis.")
+    for position, offre in enumerate(existant, 1):
+        if offre["job_id"] not in index or any(
+            offre[c] != index[offre["job_id"]][c] for c in colonnes_source
+        ):
+            raise ValueError("Une offre existante diffère du corpus source.")
+        if offre["ordre_echantillon"] != str(position):
+            raise ValueError("Ordre de l'échantillon incohérent.")
+        if offre["job_id"] in initiaux and any(
+            offre[c] != initiaux[offre["job_id"]][c] for c in colonnes_initiales
+        ):
+            raise ValueError("Une offre historique a été modifiée.")
+    for retrait, reference in REMPLACEMENTS.items():
+        if reference not in ids:
+            raise ValueError(f"Référence obligatoire absente : {reference}")
+        if retrait in ids and not any(index[retrait][c] == index[reference][c]
+                                      for c in ("description", "texte_normalise")):
+            raise ValueError(f"Le doublon autorisé n'est plus confirmé : {retrait}")
+    selection = [dict(o) for o in existant if o["job_id"] not in REMPLACEMENTS]
+    # Toute autre paire bloque AVANT l'écriture et doit être signalée au groupe.
+    verifier_textes_uniques(selection)
+    candidats = sorted((o for o in source if o["job_id"] not in ids
+                        and o["job_id"] not in REMPLACEMENTS and non_suspect(o)
+                        and all(o[c].strip() for c in
+                                ("job_id", "titre", "description", "texte_normalise"))),
+                       key=lambda o: o["job_id"])
+    random.Random(RANDOM_STATE).shuffle(candidats)
+    priorites = {o["job_id"]: i for i, o in enumerate(candidats)}
+    resultat = [dict(o) for o in existant]
+    changements = []
+    for position, ancienne in enumerate(existant):
+        if ancienne["job_id"] not in REMPLACEMENTS:
+            continue
+        possibles = [o for o in candidats if texte_distinct(o, selection)]
+        if not possibles:
+            raise ValueError("Pas de remplacement admissible sans texte répété.")
+        compteurs = [Counter(categories(o)[i] for o in selection) for i in range(len(DIMENSIONS))]
+        cible = categories(ancienne)
+        def score(offre):
+            cles = categories(offre)
+            return (*(int(a != b) for a, b in zip(cles[:5], cible[:5])),
+                    *(compteur[cle] for compteur, cle in zip(compteurs, cles)),
+                    priorites[offre["job_id"]])
+        choisie = min(possibles, key=score)
+        nouvelle = dict(choisie)
+        nouvelle["origine_echantillon"] = ancienne["origine_echantillon"]
+        nouvelle["ordre_echantillon"] = ancienne["ordre_echantillon"]
+        resultat[position] = nouvelle
+        selection.append(nouvelle)
+        candidats.remove(choisie)
+        changements.append((ancienne["job_id"], nouvelle))
+    verifier_textes_uniques(resultat)
+    assert len(resultat) == len({o["job_id"] for o in resultat}) == 100
+    assert not {o["job_id"] for o in resultat} & REMPLACEMENTS.keys()
+    assert all(resultat[i] == o for i, o in enumerate(existant)
+               if o["job_id"] not in REMPLACEMENTS)
+    print(f"Avant : {len(existant)} offres ; {len(changements)} remplacements autorisés nécessaires.")
+    for ancien_id, offre in changements:
+        print("Remplacement :", ancien_id, "->", json.dumps({c: offre[c] for c in (
+            "job_id", "titre", "code_rome", "intitule_rome", "type_contrat", "region")}, ensure_ascii=False))
+    return resultat
 
 
 def afficher_repartitions(offres):
@@ -163,7 +286,16 @@ def main():
     print(f"Égalités départagées par une permutation fixe ; RANDOM_STATE = {RANDOM_STATE}.")
     print("Les 25 offres initiales participent aux compteurs et sont conservées en tête.")
     print("Aucun quota rigide ; les petites catégories ne sont jamais complétées par duplication.")
-    final = selectionner(source, initial, colonnes_initiales)
+    if SORTIE.exists():
+        colonnes_existantes, existant = lire_csv(SORTIE)
+        if colonnes_existantes != colonnes + ["origine_echantillon", "ordre_echantillon"]:
+            raise ValueError("Colonnes de l'échantillon existant inattendues.")
+        print("Mode correction ciblée : seules les six lignes autorisées peuvent être remplacées.")
+        final = corriger_existant(source, initial, colonnes_initiales, existant, colonnes)
+    else:
+        print("Mode création : nouvelles offres non suspectes, descriptions et textes normalisés distincts.")
+        final = selectionner(source, initial, colonnes_initiales)
+    verifier_textes_uniques(final)
     colonnes_sortie = colonnes + ["origine_echantillon", "ordre_echantillon"]
     with SORTIE.open("w", encoding="utf-8-sig", newline="") as fichier:
         writer = csv.DictWriter(fichier, fieldnames=colonnes_sortie)
@@ -177,6 +309,7 @@ def main():
     print(f"Offres initiales : {len(initial)} ; candidates restantes : {len(source)-len(initial)}")
     print(f"Nouvelles offres ajoutées : {len(final)-len(initial)}")
     print(f"Total final : {len(final)} ; job_id uniques : {len({o['job_id'] for o in final})}")
+    print("Doublons exacts de description / texte_normalise : 0 / 0")
     afficher_repartitions(final)
     print(f"\nCodes ROME distincts : {len({o['code_rome'] for o in final})}")
     print(f"Régions renseignées distinctes : {len({o['region'] for o in final if o['region'].strip()})}")

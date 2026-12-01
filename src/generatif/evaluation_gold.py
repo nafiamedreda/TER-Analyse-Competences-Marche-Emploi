@@ -36,7 +36,11 @@ from alignement_esco import FICHIER_ALIGNEMENT, FICHIER_ESCO
 from extraction_llm import DOSSIER
 
 DOSSIER_GOLD = DOSSIER / "data" / "annotation" / "gold_annotes"
-FICHIER_LEXICAL = DOSSIER / "data" / "processed" / "alignements_lexicaux_v2_25.csv"
+# Résultats sur les 100 offres du gold standard ; à défaut, sur les 25 offres communes.
+FICHIER_LEXICAL = DOSSIER / "data" / "processed" / "alignements_lexicaux_v2_100.csv"
+FICHIER_LEXICAL_25 = DOSSIER / "data" / "processed" / "alignements_lexicaux_v2_25.csv"
+# Méthode sémantique : 25 offres communes + 75 offres ajoutées.
+FICHIER_ALIGNEMENT_75 = DOSSIER / "data" / "processed" / "alignement_llm_esco_75.csv"
 FICHIER_RESULTATS = DOSSIER / "data" / "annotation" / "resultats_gold.csv"
 FICHIER_ERREURS = DOSSIER / "data" / "annotation" / "erreurs_gold.csv"
 
@@ -89,10 +93,17 @@ def lire_gold(esco):
 def resultats_methodes(offres):
     """Pour chaque méthode : une ligne par compétence extraite, avec le
     concept retenu (ou vide) et, pour la méthode sémantique, les candidats."""
-    alignement = pd.read_csv(FICHIER_ALIGNEMENT, dtype=str)
+    fichiers = [f for f in (FICHIER_ALIGNEMENT, FICHIER_ALIGNEMENT_75) if f.exists()]
+    alignement = pd.concat(pd.read_csv(f, dtype=str) for f in fichiers)
     alignement = alignement[alignement["job_id"].isin(offres)]
-    lexical = pd.read_csv(FICHIER_LEXICAL, dtype=str, encoding="utf-8-sig")
+    fichier_lexical = FICHIER_LEXICAL if FICHIER_LEXICAL.exists() else FICHIER_LEXICAL_25
+    lexical = pd.read_csv(fichier_lexical, dtype=str, encoding="utf-8-sig")
     lexical = lexical[lexical["job_id"].isin(offres)]
+    # Les offres sans résultat d'une méthode faussent la comparaison : on le signale.
+    for nom, sortie in [("sémantique", alignement), (f"lexicale ({fichier_lexical.name})", lexical)]:
+        manquantes = set(offres) - set(sortie["job_id"])
+        if manquantes:
+            print(f"Attention : méthode {nom} sans résultat pour {len(manquantes)} offres du gold")
     base = alignement[["job_id", "competence_extraite", "candidats"]].rename(columns={"competence_extraite": "extrait"})
     return {
         "lexicale": pd.DataFrame({"job_id": lexical["job_id"], "extrait": lexical["expression_detectee"],
@@ -184,6 +195,14 @@ def main():
     libelle_par_uri = dict(zip(esco["skillUri"], esco["competence"]))
     gold = lire_gold(esco)
     methodes = resultats_methodes(set(gold["offre"]))
+    # Comparaison juste : seulement les offres pour lesquelles toutes les méthodes ont tourné.
+    communes = set(gold["offre"])
+    for sortie in methodes.values():
+        communes &= set(sortie["job_id"])
+    if len(communes) < gold["offre"].nunique():
+        print(f"Évaluation restreinte aux {len(communes)} offres couvertes par toutes les méthodes")
+        gold = gold[gold["offre"].isin(communes)].reset_index(drop=True)
+        methodes = {nom: s[s["job_id"].isin(communes)] for nom, s in methodes.items()}
 
     erreurs, lignes = [], []
     for nom, sortie in methodes.items():

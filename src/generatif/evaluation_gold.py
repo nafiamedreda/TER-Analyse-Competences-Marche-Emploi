@@ -80,7 +80,7 @@ def lire_gold(esco):
     if not fichiers:
         raise SystemExit(f"Aucun fichier gold dans {DOSSIER_GOLD.relative_to(DOSSIER)}")
     gold = pd.concat(pd.read_excel(f, sheet_name="gold", dtype=str) for f in fichiers)
-    gold = gold[gold["competence"].notna()].drop_duplicates(["offre", "competence", "span"]).copy()
+    gold = gold[gold["competence"].notna()].drop_duplicates(["offre", "competence", "span"]).reset_index(drop=True)
     gold["span"] = gold["span"].fillna("")
 
     # Certains libellés ESCO contiennent des espaces insécables : on compare

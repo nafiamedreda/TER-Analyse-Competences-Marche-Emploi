@@ -23,11 +23,19 @@ qualitative.
 Prérequis : les fichiers gold remplis (.xlsx, onglet « gold ») dans
 data/annotation/gold_annotes/, et les résultats des méthodes.
 
+Option --sans-faible : les concepts annotés en confiance « faible » (rapprochements
+discutables) sont retirés de l'évaluation des concepts ; une méthode qui les propose
+n'est ni récompensée ni pénalisée. L'extraction n'est pas concernée (la compétence
+est bien dans le texte). Comparer les deux versions vérifie que les conclusions ne
+dépendent pas des annotations incertaines.
+
 Utilisation (depuis la racine du dépôt) :
     python src/generatif/evaluation_gold.py
+    python src/generatif/evaluation_gold.py --sans-faible
 """
 
 import re
+import sys
 import unicodedata
 
 import pandas as pd
@@ -117,7 +125,7 @@ def f1(p, r):
     return round(2 * p * r / (p + r), 3) if p and r else 0.0
 
 
-def evaluer(nom, sortie, gold, uri_par_libelle, erreurs):
+def evaluer(nom, sortie, gold, uri_par_libelle, erreurs, sans_faible=False):
     """Indicateurs d'une méthode, et ajout de ses erreurs à la liste."""
     ligne = {"methode": NOMS.get(nom, nom)}
     sortie = sortie.drop_duplicates(["job_id", "extrait", "uri"]).reset_index(drop=True)
@@ -159,6 +167,11 @@ def evaluer(nom, sortie, gold, uri_par_libelle, erreurs):
     # 3. Alignement final : concepts par offre
     predits = {(j, u) for j, u in zip(sortie["job_id"], sortie["uri"]) if isinstance(u, str) and u}
     attendus = {(o, u) for o, u in zip(gold["offre"], gold["uri_esco"]) if isinstance(u, str)}
+    faibles = gold["confiance"].eq("faible") if sans_faible else pd.Series(False, index=gold.index)
+    if sans_faible:
+        incertains = {(o, u) for o, u, k in zip(gold["offre"], gold["uri_esco"], faibles) if k and isinstance(u, str)}
+        attendus -= incertains
+        predits -= incertains
     vp = len(predits & attendus)
     p_ali = vp / len(predits) if predits else 0
     r_ali = vp / len(attendus) if attendus else 0
@@ -167,7 +180,8 @@ def evaluer(nom, sortie, gold, uri_par_libelle, erreurs):
 
     # Exactitude du rapprochement, sur les compétences bien extraites
     bons = 0
-    for j, indices in trouve.items():
+    trouve_sur = {j: i for j, i in trouve.items() if not faibles[j]}
+    for j, indices in trouve_sur.items():
         cible = gold.at[j, "uri_esco"]
         choisis = {sortie.at[i, "uri"] for i in indices if isinstance(sortie.at[i, "uri"], str) and sortie.at[i, "uri"]}
         juste = (cible in choisis) if isinstance(cible, str) else not choisis
@@ -177,7 +191,7 @@ def evaluer(nom, sortie, gold, uri_par_libelle, erreurs):
                             "offre": gold.at[j, "offre"], "competence": gold.at[j, "competence"],
                             "span": gold.at[j, "span"], "concept_attendu": gold.at[j, "libelle_esco"],
                             "concept_propose": " ; ".join(sorted(choisis)) or "aucun"})
-    ligne["exactitude_rapprochement"] = round(bons / len(trouve), 3) if trouve else None
+    ligne["exactitude_rapprochement"] = round(bons / len(trouve_sur), 3) if trouve_sur else None
 
     for j in gold.index.difference(list(trouve)):
         erreurs.append({"methode": ligne["methode"], "type": "oubli (extraction)", "offre": gold.at[j, "offre"],
@@ -190,6 +204,11 @@ def evaluer(nom, sortie, gold, uri_par_libelle, erreurs):
 
 
 def main():
+    sans_faible = "--sans-faible" in sys.argv
+    fichier_resultats, fichier_erreurs = FICHIER_RESULTATS, FICHIER_ERREURS
+    if sans_faible:
+        fichier_resultats = FICHIER_RESULTATS.with_name("resultats_gold_sans_faible.csv")
+        fichier_erreurs = FICHIER_ERREURS.with_name("erreurs_gold_sans_faible.csv")
     esco = pd.read_csv(FICHIER_ESCO, dtype=str, encoding="utf-8-sig")
     uri_par_libelle = dict(zip(esco["competence"], esco["skillUri"]))
     libelle_par_uri = dict(zip(esco["skillUri"], esco["competence"]))
@@ -209,23 +228,23 @@ def main():
 
     erreurs, lignes = [], []
     for nom, sortie in methodes.items():
-        lignes.append(evaluer(nom, sortie, gold, uri_par_libelle, erreurs))
+        lignes.append(evaluer(nom, sortie, gold, uri_par_libelle, erreurs, sans_faible))
     # Hybride : la méthode lexicale complétée par la méthode sémantique.
     hybride = pd.concat([methodes["lexicale"].assign(candidats=None), methodes["embeddings_llm"]])
     lignes.append(evaluer("hybride : lexicale OU embeddings + LLM", hybride.assign(candidats=None),
-                          gold, uri_par_libelle, erreurs))
+                          gold, uri_par_libelle, erreurs, sans_faible))
 
     resultats = pd.DataFrame(lignes)
-    resultats.to_csv(FICHIER_RESULTATS, index=False)
+    resultats.to_csv(fichier_resultats, index=False)
     erreurs = pd.DataFrame(erreurs)
     erreurs["concept_propose"] = erreurs["concept_propose"].map(
         lambda t: " ; ".join(libelle_par_uri.get(u, u) for u in t.split(" ; ")) if t else t)
-    erreurs.to_csv(FICHIER_ERREURS, index=False)
+    erreurs.to_csv(fichier_erreurs, index=False)
 
     print()
     print(resultats.set_index("methode").T.to_string())
     print(f"\nErreurs par type :\n{erreurs.groupby(['methode', 'type']).size().unstack(fill_value=0).to_string()}")
-    print(f"\n→ {FICHIER_RESULTATS.relative_to(DOSSIER)} et {FICHIER_ERREURS.relative_to(DOSSIER)}")
+    print(f"\n→ {fichier_resultats.relative_to(DOSSIER)} et {fichier_erreurs.relative_to(DOSSIER)}")
 
 
 if __name__ == "__main__":

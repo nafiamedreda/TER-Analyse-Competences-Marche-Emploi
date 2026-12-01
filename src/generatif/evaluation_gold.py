@@ -196,9 +196,12 @@ def main():
     gold = lire_gold(esco)
     methodes = resultats_methodes(set(gold["offre"]))
     # Comparaison juste : seulement les offres pour lesquelles toutes les méthodes ont tourné.
+    # Une offre où une méthode a tourné sans rien trouver compte comme un échec, pas
+    # comme une offre manquante : le fichier lexical sur 100 offres couvre tout le gold.
     communes = set(gold["offre"])
-    for sortie in methodes.values():
-        communes &= set(sortie["job_id"])
+    for nom, sortie in methodes.items():
+        if not (nom == "lexicale" and FICHIER_LEXICAL.exists()):
+            communes &= set(sortie["job_id"])
     if len(communes) < gold["offre"].nunique():
         print(f"Évaluation restreinte aux {len(communes)} offres couvertes par toutes les méthodes")
         gold = gold[gold["offre"].isin(communes)].reset_index(drop=True)

@@ -1,0 +1,618 @@
+﻿job_id,titre,description
+8410370,Data engineer (H/F),"Vos tâches      Vous êtes Data Engineer et souhaitez évoluer sur une plateforme data stratégique au cœur de l'écosystème aéronautique ? Nous proposons une opportunité basée à Toulouse, dans un environnement technique exigeant et stimulant, centré sur Skywise (Palantir Foundry). Vous interviendrez sur des projets data à forte valeur ajoutée, où la qualité des données, la robustesse des pipelines et la performance des traitements sont essentielles. Vous travaillerez en collaboration étroite avec des équipes métier et techniques, dans un contexte industriel et international.  Compétences techniques recherchées :  Expérience en Data Engineering sur des plateformes analytiques industrielles, idéalement Skywise / Palantir Foundry Conception, développement et maintenance de pipelines de données (ingestion, transformation, mise à disposition) Solides compétences en Python pour le traitement et l'automatisation des flux data Bonne maîtrise des concepts de modélisation des données, qualité, traçabilité et gouvernance Capacité à travailler sur des volumes de données importants dans des environnements complexes Compréhension des enjeux métier et capacité à collaborer avec des profils non techniques Anglais professionnel requis pour évoluer dans un contexte international      Votre profil        Diplôme Bac+5 en informatique, data engineering ou équivalent Expérience confirmée en environnement cloud et data Autonomie, rigueur et capacité à travailler en équipe Curiosité technique et sens de l'innovation            3 raisons de nous rejoindre   Qualité de vie au travail : accord de télétravail en France et à l'international, accord sur l'égalité professionnelle, la parentalité, l'équilibre des temps et la mobilité durable.  Apprentissage en continu : certifications et formations en libre accès, accompagnement sur mesure avec votre career manager, parcours d'intégration sur 9 mois.  Avantages groupe & CSE : plan actionnariat, activités à tarifs préférentiels, remboursement partiel vacances, remboursement de votre abonnement sportif ou culturel      Nos engagements et priorités   Le groupe Capgemini encourage une culture inclusive dans un cadre multiculturel et handi-accueillant. En nous rejoignant, vous intégrez un collectif qui valorise la diversité, développe le potentiel de ses talents, s'engage dans des initiatives solidaires avec ses partenaires, et se mobilise pour réduire son impact environnemental sur tous ses sites et auprès de ses clients. #LI-UC1"
+8373073,Data Governance Manager en Secteur Bancaire (H/F),"Description du poste :
+
+Data Management Officer (DMO) SQL // H/F
+
+Votre rôle
+
+Vous rejoignez le Crédit Agricole d'Île-de-France dans un contexte clé : la création du Data Management Office (DMO Ici, tout est à construire.
+
+L'objectif est clair : unifier, structurer et fiabiliser la donnée pour en faire un socle commun utilisé par l'ensemble des métiers de la Caisse Régionale.
+
+Votre rôle est central. Vous n'êtes pas là que pour produire de la donnée au sens technique, mais pour définir la manière dont elle doit exister, être organisée et utilisée .
+
+Vous intervenez au croisement de la gouvernance, des métiers et de la data, dans un environnement bancaire exigeant, notamment au regard des enjeux réglementaires ( BCBS 239 Vous contribuez directement à faire de la donnée un actif stratégique, fiable et piloté.
+
+Vos missions
+
+Votre quotidien s'articule autour de plusieurs dimensions complémentaires :
+
+Gouvernance de la donnée
+Vous définissez et structurez les règles de gestion de la donnée. Vous posez un cadre clair sur les méthodes de calcul, les référentiels et les usages afin de garantir une cohérence globale à l'échelle de l'organisation.
+
+Qualité & fiabilité des données
+Vous analysez les données existantes, identifiez les écarts et mettez en place des règles de contrôle. Vous pilotez des indicateurs de qualité et inscrivez la donnée dans une logique d'amélioration continue.
+
+Structuration & modélisation
+À partir de données brutes, vous êtes capable de recréer des tables pertinentes
+* redéfinir des logiques de calcul
+* organiser et ordonnancer les flux
+* construire des référentiels métiers fiables
+
+Vous travaillez dans des environnements SQL , avec une logique de structuration et non de développement pur.
+
+La compétence en développement SQL est impérative pour votre réussite en poste
+
+Pilotage de projets data
+Vous intervenez comme un véritable chef de projet sur les sujets data compréhension des besoins métiers
+* cadrage des usages
+* priorisation des sujets
+* coordination avec les équipes techniques
+
+Vous assurez la bonne mise en œuvre des évolutions dans une logique de time to market.
+
+Interaction métiers & accompagnement
+Vous êtes l'interlocuteur privilégié des métiers sur les sujets data. Vous les accompagnez dans la compréhension, l'utilisation et l'appropriation des données mises à disposition.
+
+Conformité & réglementation
+
+Vous intégrez les contraintes réglementaires dans vos travaux, notamment BCBS 239
+* exigences de traçabilité
+* qualité et auditabilité des données
+
+Description du profil :
+
+Votre profil
+
+Vous disposez d'une formation supérieure en data, informatique ou équivalent, et d'une expérience significative dans des environnements data structurants.
+
+Vous maîtrisez les enjeux de gouvernance de la donnée, qualité et référentiels .
+
+Vous êtes un développeur SQL senior et vous souhaitez donner un coup d'accélérateur à votre carrière.
+
+Vous comprenez les enjeux réglementaires liés à la data, notamment en environnement bancaire.
+
+Vous savez faire le lien entre des enjeux métiers concrets et des problématiques de structuration de la donnée.
+
+Votre posture
+
+Ce poste s'adresse à une personne qui aime structurer, clarifier et construire.
+
+Vous êtes rigoureux, capable de poser un cadre là où il n'existe pas encore, tout en avançant dans un environnement en construction.
+
+Vous avez une vraie capacité à prendre du recul, à analyser des situations complexes et à proposer des solutions concrètes.
+
+Vous êtes à l'aise dans la collaboration transverse et savez embarquer des interlocuteurs variés.
+
+Vous aimez les environnements exigeants, où l'impact est réel et visible.
+
+Pourquoi rejoindre ce projet
+
+Vous participez à l'expansion d'un Data Management Office , avec un rôle structurant et visible.
+
+Vous intervenez sur des sujets à fort enjeu stratégique pour la banque.
+
+Vous contribuez directement à transformer la manière dont la donnée est utilisée, pilotée et valorisée.
+
+C'est un terrain de jeu rare pour quelqu'un qui veut construire, structurer et avoir un impact durable ."
+7890020,Consultant Senior en Stratégie Data et IA (H/F),"Vos missions :
+En tant que consultant(e) senior, vous serez impliqué(e) dans toutes les dimensions de nos projets :
+Accompagner les Directions Générales et les Chief Data Officers sur des missions stratégiques : définition de schémas directeurs, développement de nouvelles offres, optimisation des processus métiers, change management, acculturation
+Participer à la commercialisation de nos offres : avant-vente, élaboration de propositions commerciales, capitalisation de notre expertise interne
+Contribuer à l'innovation et au développement d'AI Builders via des analyses stratégiques, des benchmarks, des formations et des initiatives de développement interne"
+8419026,Spécialiste en Conception et Déploiement de Solutions IA (H/F) - Alternance,"Le poste de Spécialiste en Conception et Déploiement de Solutions IA (H/F) - Alternance
+Bienvenue chez REDSUPQui sommes-nous ?
+REDSUP est une école de formation en cybersécurité et réseaux informatiques, située à Clichy (92). Créée par Redopus, une entreprise française reconnue pour son expertise technologique, REDSUP se consacre à former des talents capables de répondre aux défis de la sécurité numérique et des infrastructures réseau.
+Notre mission et nos valeurs
+Garantir l'excellence : Offrir des formations pratiques et certifiantes pour répondre aux besoins des entreprises.
+Soutenir l'innovation : Encourager la curiosité et l'adaptabilité face aux évolutions technologiques.
+Une école reconnue et certifiée par les organismes certificateurs
+Gage de sérieux et de qualités, l'école REDSUP délivre des formations diplômantes reconnues par l'Etat, enregistrées aux RNCP.
+Nous sommes également certifiés QUALIOPI, action de formation par apprentissage.
+Le profil recherché
+Profil recherché
+Vous souhaitez préparer la formation Spécialisé en Conception et Déploiement de Solutions IA en alternance.
+Vous avez un intérêt marqué pour l'Intelligence Artificielle, la Data et le développement informatique.
+Des connaissances en Python, SQL ou dans un framework d'IA (TensorFlow, PyTorch, Scikit-learn...) sont appréciées.
+Vous êtes curieux(se), autonome, rigoureux(se) et appréciez le travail en équipe.
+Contrat
+Contrat d'apprentissage ou de professionnalisation.
+Alternance.
+Prise de poste : prochaine rentrée.
+L'entreprise
+Découvrez l'entreprise REDSUP"
+8207151,Alternance Data Analyst Client - Paris (F/H),"Rattaché au pôle informatique et data analyse, vos missions seront de :Collecter les données clients,Contacter les clients par téléphone, e-mail et ponctuellement lors de visites pour compléter les informations,Renseigner et mettre à jour les données dans le nouvel outil métier,Vérifier la fiabilité et la qualité des informations saisies,Assurer le suivi des dossiers incomplets et effectuer les relances nécessaires,Participer ponctuellement à la planification et à la coordination de certaines interventions."
+214XXXM,Alternance Développement Cloud / IA / DevOps (H/F),"Rejoignez Etap, une société du groupe Schneider Electric, et venez contribuer au développement d'une solution d'ingénierie électrique pour le monde de demain.
+
+Etap est un acteur de référence du marché Français avec sa suite Caneco qui offre une forte valeur métier centrée sur le calcul des installations électriques pour les bâtiments.
+
+Au coeur des problématiques du monde électrotechnique, vous participerez au développement et au déploiement d'outils « cloud » et « IA » en lien avec les thématiques actuelles : énergies renouvelables, décarbonation et efficacité énergétique.
+
+Nous recherchons un(e) alternant(e) qui intégrera une équipe agile de notre organisation R&D. Selon les besoins et les missions, vous pourrez intervenir successivement dans plusieurs équipes au cours de votre alternance, ce qui vous donnera une vision plus complète de la chaîne de développement.
+
+À titre d'exemple, vos contributions pourront porter sur :
+
+ le développement de nouvelles fonctionnalités pour notre produit Caneco Electrical ;
+
+ la conception et le développement de services cloud pour notre moteur de calcul ;
+
+ l'expérimentation et l'intégration de briques d'intelligence artificielle au service du métier ;
+
+ la mise en place et l'amélioration de pipelines DevOps (CI/CD, automatisation des tests, industrialisation des déploiements).
+
+Vous serez accompagné(e) tout au long de votre alternance par un tuteur dédié, ainsi que par l'équipe technique et des experts métiers.
+
+ Profil / Formation :
+
+ École d'ingénieur ou master en informatique ou électrotechnique.
+
+ Recherche d'une alternance d'un ou deux ans.
+
+ Compétences requises :
+
+ Une véritable appétence pour le développement informatique et l'envie de monter en compétence.
+
+ Pratique de Python ou d'un autre langage de développement.
+
+ Un bon niveau d'anglais est nécessaire (écrit et parlé - B1+ ou supérieur).
+
+ Une première expérience en développement logiciel est un plus.
+
+ Qualités requises :
+
+ Autonomie, adaptabilité, aisance relationnelle, capacité à apprendre.
+
+ Goût du travail en équipe et curiosité pour notre domaine technique."
+7833442,Directeur de Projets - Data centers (H/F),"Notre client est une société d'ingénierie reconnue. Vous intégrerez la branche Ingénierie, un bureau d'études techniques d'environ 100 collaborateurs qui conçoit et suit la réalisation de tous les corps d'état techniques : structure, façade, CVC, plomberie, SSI, CFO, CFA, Smart Building, sûreté. Il intervient sur des opérations complexes (IGH, bureaux, hôtels, centres commerciaux, data centers), en marchés publics et privés, en neuf comme en réhabilitation, pour des montants de 10 à 500 Meuros TCE, du concours à l'AOR.
+
+
+Le poste : 
+
+Pour accompagner le développement de son Département Data Center, notre client recrute un Directeur de Projets. Vous pilotez des projets d'envergure, coordonnez les études TCE et encadrez l'équipe projet. Des échanges réguliers en anglais sont à prévoir.
+Vos missions :
+
+- Pilotage stratégique : définir et ajuster la stratégie du projet, anticiper les risques, garantir l'alignement technique, financier et contractuel, coordonner les corps d'état.
+ - Relation client : être le référent privilégié, animer les réunions d'avancement, présenter les décisions clés et veiller à la satisfaction du client.
+ - Gestion contractuelle et financière : gérer le contrat (périmètre, avenants, risques), suivre budgets, marges et engagements fournisseurs.
+ - Management et coordination : planifier la production des études, mobiliser les spécialistes internes, assurer un reporting clair.
+ - Développement commercial : contribuer aux appels d'offres (stratégie, chiffrage, planning, soutenances), participer à l'avant-vente et apporter votre vision du marché Data Center.
+ 
+
+
+Profil recherché : 
+
+Diplômé d'une école d'ingénieur ou équivalent Bac+5, vous justifiez d'au moins 8 ans d'expérience en direction de projets Data Center, complétée par une expérience en ingénierie CVC ou électricité en bureau d'études techniques.
+
+- Bonne maîtrise de l'environnement Data Center, y compris des méthodologies anglo-saxonnes (RIBA) - Excellent niveau d'anglais, à l'oral comme à l'écrit - Pack Office ; connaissance de Revit appréciée - Certifications et normes : Uptime Institute Tier, TIA 942 - Autonomie, leadership, capacité de décision, rigueur, sens de l'anticipation - Aisance relationnelle, vision stratégique, qualités rédactionnelles et esprit de synthèse 
+"
+215NGRL,Data Analyst confirmé (H/F),"Notre agence GESER-BEST Lille recherche pour son client, un.e Data Analyst confirmé.e H/F pour intervenir en renfort d'une équipe Data Platform dans un contexte international, sur des activités projet et Run.
+
+Missions :
+- Participation aux routines, animation d'ateliers,
+- Développement et maintenance de pipelines et modèles de données,
+- Tests et déploiements CI/CD,
+- Documentation technique et fonctionnelle,
+- Contribution au Run et à l'amélioration continue.
+
+
+Compétences requises
+- Vous justifiez d'au moins 5 années d'expérience sur un sujet similaire,
+- Must have : Snowflake, DBT, Airflow, Azure Data Factory (ADF), Azure Data Lake / Blob Storage, Data Modeling, Git, CI/CD,
+- Compléments appréciés : Data Governance, OpenMetadata, Astronomer et compréhension des environnements SAP,
+- Intervention de bout en bout sur des sujets Data Platform, avec proximité métier.
+
+
+Nos avantages
+- Gestion à taille humaine,
+- Suivi de mission régulier,
+- Accompagnement pour une montée en compétence rapide,
+- Mobilité géographique possible,
+- Evènements afterwork / teambuilding /caritatifs,
+- Politique de cooptation,
+- Offres CSE,
+- Process d'intégration,
+ -Formation continue."
+8017050,Data Engineer Snowflake - Services Financiers - Lille H/F,"En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.
+L'entreprise Sopra Steria recherche actuellement des profils :
+Description de l'entreprise
+Sopra Steria, acteur majeur de la Tech en Europe, avec collaborateurs dans près de 30 pays, est reconnu pour ses activités de conseil, de services et solutions numériques. Il aide ses clients à mener leur transformation digitale et à obtenir des bénéfices concrets et durables. Le Groupe apporte une réponse globale aux enjeux de compétitivité des grandes entreprises et organisations, en combinant une connaissance approfondie des secteurs d'activité et des technologies à une approche collaborative.
+Sopra Steria place l'humain au cœur de son action et s'engage auprès de ses clients à tirer le meilleur parti du numérique pour construire un avenir positif. En , le Groupe a réalisé un chiffre d'affaires de 5,6 milliards d'euros.
+Description du poste
+La division « Services Financiers » de Sopra Steria se concentre sur la banque de détail, la banque privée et les services financiers spécialisés. Nous participons à la révolution digitale grâce à notre expertise en automatisation des processus, Big Data, IA et Cloud. Nous accompagnons la transformation de nos clients dans les domaines des Crédits, Risques/Conformité et Moyens de Paiement.
+Composée d'environ 100 Data Ingénieurs, vous y rencontrerez des experts en Plateforme de Données, Data Architectes et autres spécialistes de la valorisation de la donnée.
+Vous serez accompagné(e) dans le développement de vos connaissances à travers divers parcours Data : ingestion, construction de flow de data transformation et data valorisation. Vous aurez également la possibilité de compléter vos compétences auprès de nos partenaires hyper scaler AWS, GCP, Azure.
+Rejoindre Sopra Steria, c'est intégrer une communauté de Data Ingénieurs fiers de partager leur savoir et ouverts aux nouvelles expériences et expérimentations de la donnée.
+Votre rôle et vos missions :
+Dans le cadre du renforcement de nos équipes chez nos clients bancaires, vous interviendrez sur des projets autour de la solution Snowflake. Vos missions seront :
+La compréhension des besoins métiers ou technique et leur traduction en solution de data ingénierie et ou de data analyse ;
+Le développement de traitement d'ingestion et de mise en qualité des données ;
+L'apport de l'expertise dans le développement des nodes et flow data sous Snowflake;
+La structuration de bonnes pratiques en lien avec l'utilisation de Snowflake ;
+La mise en place de la chaine CI/CD et de sa supervision ;
+Environnement technique : Snowflake, Python, PySpark, HDFS, HIVE, SQL, Gitlab CI, XLDeploy, .
+Qualifications
+Votre profil :
+Vous accordez une importance particulière au développement de vos compétences et celui de vos pairs. Vous êtes reconnus pour votre aisance à transmettre votre savoir et votre pédagogie.
+Diplômé(e) d'une école d'Ingénieurs ou formation équivalente, vous avez une expérience de minimum 3 ans sur la solution Snowflake. Une certification dans ce domaine est fortement appréciée.
+Vous êtes soucieux(se) de l'apport de valeur pour vos clients.
+Alors, n'attendez-plus, ce poste est fait pour vous !
+Informations supplémentaires
+Un accord télétravail pour télétravailler jusqu'à 2 jours par semaine selon vos missions. 
+Un package avantages intéressant : une mutuelle, un CSE, des titres restaurants, un accord d'intéressement, des primes vacances et cooptation.
+Des opportunités de carrières multiples : plus de 30 familles de métiers, autant de passerelles à imaginer ensemble.
+Plusieurs centaines de formations accessibles en toute autonomie avec Sopra Steria Academy.
+La possibilité de s'engager auprès d'une association grâce à notre plateforme d'engagement citoyen.
+L'opportunité de rejoindre le collectif Tech'Me UP (formations, conférences, veille, et bien plus encore.).
+Employeur inclusif et engagé, notre société œuvre chaque jour pour lutter contre toute forme de discrimination et favoriser un environnement de travail respectueux. C'est pourquoi, attachés à la mixité et à la diversité, nous encourageons toutes les candidatures et tous les profils.
+https://www.soprasteria.fr/nous-connaitre/nos-engagements"
+7734810,Data Analyst H/F,"Dans le cadre de notre développement, nous recherchons un(e) Data Analyst pour renforcer notre équipe et nous accompagner dans l'analyse, la valorisation et l'exploitation de nos données. Vos missionsRattaché(e) à (la Direction / l'équipe Data / la Direction Marketing), vous aurez pour principales missions : Collecter, structurer et analyser les données provenant de différentes sources ; Identifier les tendances, anomalies et opportunités à partir des données ; Concevoir et maintenir des tableaux de bord et reportings ; Produire des analyses permettant d'accompagner la prise de décision ; Définir et suivre les indicateurs clés de performance (KPI) ; Automatiser et optimiser les processus de traitement et de reporting ; Collaborer avec les équipes métiers, marketing, commerciales et informatiques ; Garantir la qualité, la fiabilité et la cohérence des données analysées ; Présenter vos analyses et recommandations aux différents interlocuteurs.
+
+Vous êtes rigoureux(se), analytique, curieux(se) et vous aimez transformer des données complexes en informations simples et exploitables. Vous disposez d'une formation en Data, statistiques, informatique, mathématiques, économie, marketing ou domaine similaire. Vous maîtrisez idéalement : Excel et les outils de traitement de données ; SQL ; Un outil de visualisation tel que Power BI, Tableau ou Looker Studio ; La manipulation et l'analyse de données. La connaissance de Python ou R constitue un plus. Vous possédez également de bonnes capacités de communication et savez présenter vos analyses de manière claire auprès d'interlocuteurs techniques et non techniques."
+7871613,Data Engineer H/F,"Au sein d'une équipe experte de la donnée, vous participez au développement et à l'évolution d'une plateforme data stratégique :
+
+
+
+- Assurer la publication et la validation des données consolidées
+- Développer ou piloter le développement d'outils de contrôle qualité des données
+- Concevoir des requêtes SQL, traitements Python et R
+- Produire des tableaux de bord et outils de suivi
+- Animer les démarches d'amélioration continue de la qualité des données
+- Participer à l'évolution des bases de données et des projets SI
+- Piloter des prestataires externes de développement
+- Contribuer aux publications institutionnelles, réglementaires et sectorielles
+
+
+
+L'entreprise développe une politique active en matière d'inclusion et veille à offrir à chaque collaborateur un environnement de travail adapté à ses besoins.
+
+Localité :
+Nanterre
+
+
+- Formation Ingénieur, Master Data ou équivalent
+- Maîtrise de SQL, Python et R
+- Bonne connaissance de RShiny
+- Utilisation des outils de versionning Git
+- Expérience en Data Visualisation
+- Connaissances des architectures de données, Data Lake ou plateformes data
+- Maîtrise des outils de reporting et d'analyse
+- Anglais écrit professionnel
+
+Contrat :
+CDI
+Salaire :
+43000 à 53000 EUR"
+8434169,Data Engineer / Tech Lead Dataviz F/H,"Détail de l'offre
+
+Informations générales
+
+Entité de rattachement
+
+Avec le premier réseau long-courrier au départ de l'Europe, le groupe Air France /KLM est un acteur majeur du transport aérien mondial. 
+
+Ses principaux métiers sont le transport aérien de passagers, de fret et la maintenance aéronautique. 
+
+Référence
+
+2026-25739 
+
+Pourquoi nous rejoindre ?
+
+Avantages
+
+Un Collectif de travail humain et dynamique en constante recherche d'innovation
+Une prime variable individuelle en fonction de votre performance jusqu'à 4% de votre salaire fixe annuel brut
+Une prime d'intéressement et de participation en fonction des résultats de l'entreprise
+Pour vous rendre sur votre lieu de travail : le remboursement de votre abonnement de transports en commun urbain ou bien le versement d'indemnités kilométriques
+L'accès aux restaurants d'entreprise
+Une flexibilité d'organisation avec la possibilité d'exercer du télétravail en fonction de l'organisation de l'équipe
+Un droit à 25 jours ouvrés de congés payés plus 3 jours de congés supplémentaires pour une année complète. Ces jours de congés peuvent être pris dès la première année
+Une organisation de votre temps de travail (RTT, CJT, ...) pouvant déclencher des jours de repos supplémentaires
+Un accès aux activités sociales et culturelles du CSE
+Dès 6 mois d'ancienneté, l'accès à des tarifs préférentiels sur les vols de la Compagnie dans le cadre autorisé par la règlementation
+La Mutuelle d'entreprise Air France
+La possibilité d'alimenter un Plan Epargne Entreprise et des Plans Epargne retraite dans des conditions fiscales avantageuses
+Un dispositif de retraite supplémentaire souscrit et financé par Air France pour ses cadres en plus des régimes de retraites obligatoires 
+Plus d'informations sur 
+Air France Corporate
+Rejoignez-nous.
+
+Description du poste
+
+Intitulé du poste
+
+Data Engineer / Tech Lead Dataviz F/H
+
+Métier
+
+Systèmes d'informations - Développement
+
+Catégorie socio-professionnelle
+
+Cadre
+
+Présentation du contexte
+
+Vous avez peut-être déjà voyagé avec nous, mais que connaissez-vous de nos métiers et de la richesse des données qu'ils génèrent au quotidien ? Comment le traitement et l'exploitation de ces données peuvent contribuer à notre stratégie de Revenue Management, ou aux multiples opérations à réaliser pour permettre à un vol de partir à l'heure ?
+Air France-KLM fait rêver 104 millions de passagers par an, en les emmenant vers 250 destinations, grâce à une flotte de plus de 500 appareils. Le Groupe emploie 80 000 collaborateurs partout dans le monde : les opportunités sont vastes pour mettre à profit ses compétences, apprendre et se développer !
+Département DATA, OR & AI
+Le département DATA, OR & AI d'Air France, au sein de la direction des Systèmes d'Information, intervient dans toute la chaîne de captation et de traitement des données du groupe pour délivrer à nos métiers des solutions applicatives clé en main.
+Data & AI Platform
+Au sein de DATA, RO & AI, la plateforme Data & AI regroupe plusieurs équipes-produits qui fournissent des produits et services pour soutenir les ingénieurs data et business au cours de leur parcours data à Air France et KLM.
+Chacune des 8 équipes de la plateforme cible une audience ou un ensemble de technologies spécifiques. Ces équipes fournissent des outillages ainsi que des feuilles de route, des lignes directrices, des formations et du support ; elles assurent la continuité et l'innovation pour toutes les technologies de la plateforme.
+
+Description de la mission
+
+Vous intégrez l'équipe de Data Viz, une des équipes de la Data & AI Platform.
+
+1/ Vous êtes le référent technique et fonctionnel d'un des outils stratégiques de Dataviz du Groupe Air France-KLM. À ce titre, vous pilotez son évolution, garantissez sa qualité de service et accompagnez les équipes dans son adoption.
+2/ Vous accompagnez les développeurs et les utilisateurs métiers dans l'usage de cet outil. (Formation , accompagnement , expertise , audit). Vous accompagnez les métiers dans l'expression de leurs besoins, challengez les solutions proposées et veillez à la mise en œuvre des bonnes pratiques de Dataviz et de gouvernance.
+3/ Vous contribuez à l'harmonisation des outils de Dataviz du Groupe Air France-KLM et participez à la définition des orientations, études et axes d'amélioration de la Dataviz du Groupe.
+
+Profil recherché
+
+Au cours de vos expériences professionnelles, vous avez travaillé sur plusieurs solutions de Dataviz et avez ainsi acquis une expertise sur le sujet tant sur la partie administration que sur la partie développement de rapports et d'applications.
+Vous avez l'habitude d'interagir avec des interlocuteurs variés, aussi bien côté IT (architectes, chefs de projet et développeurs) que côté métier (Data Officers, Key Users).
+Vous possédez une expertise reconnue sur Power BI (minimum 5 ans d'expérience), tant sur les aspects développement que sur l'administration et la gouvernance de la plateforme.
+Vous évoluez dans un environnement Cloud Google (G..."
+6967084,CDI - Performance and pricing analyst H/F,"Rejoignez une équipe au cœur des décisions business
+Vous êtes passionné(e) par la donnée, l'analyse business et
+les nouvelles technologies ? Vous souhaitez contribuer directement à la
+performance d'un réseau de plusieurs centaines de restaurants tout en
+participant à la transformation de nos méthodes grâce à la Data et à
+l'Intelligence Artificielle ?
+Au sein de la direction Insights, Pricing &
+Performance Opérationnelle, vous jouerez un rôle central dans le pilotage
+de la performance du réseau, l'amélioration de l'expérience client et
+l'optimisation de notre stratégie prix.
+À la croisée des enjeux opérationnels, marketing, financiers
+et digitaux, vous contribuerez à transformer les données en décisions et les
+analyses en actions concrètes :
+- Performance
+Opérationnelle & Transformation Data
+Vous accompagnez les équipes dans le pilotage de la
+performance du réseau et participez activement à la modernisation des outils et
+des méthodes de pilotage :
+Analyser
+ les principaux indicateurs de performance du réseau (satisfaction client,
+ temps de service, exactitude des commandes, performance
+ opérationnelle...).
+ Produire
+ les analyses et reportings destinés aux instances de pilotage (CODIR,
+ comités opérationnels, directions métiers).
+ Évaluer
+ l'efficacité des projets stratégiques et formuler des recommandations
+ actionnables.
+ Identifier
+ les leviers d'amélioration de la performance et accompagner les équipes
+ dans le suivi des plans d'actions.
+ Développer
+ et automatiser les outils de reporting et d'aide à la décision en
+ collaboration avec la DSI.
+ Mettre
+ en œuvre de nouvelles solutions fondées sur la Data et l'Intelligence
+ Artificielle pour gagner en efficacité et améliorer l'exploitation des
+ données.
+ Contribuer
+ à l'acculturation des équipes aux usages de l'IA et aux nouvelles
+ pratiques de pilotage.
+
+- Satisfaction Client
+& Customer Insights
+Vous êtes la voix du client au sein de l'organisation et
+transformez les retours clients en leviers de progrès pour le réseau :
+Piloter
+ et développer l'utilisation de notre plateforme de management de
+ l'expérience client.
+ Animer
+ la culture satisfaction client auprès du réseau.
+ Identifier
+ les principaux moteurs de satisfaction et d'insatisfaction.
+ Exploiter
+ les technologies d'Intelligence Artificielle pour analyser plusieurs
+ milliers de verbatims clients, détecter les signaux faibles et anticiper
+ les irritants émergents.
+ Développer
+ de nouvelles approches d'écoute client combinant données quantitatives,
+ analyses avancées et IA.
+ Produire
+ des synthèses et recommandations permettant d'améliorer durablement
+ l'expérience client.
+
+- Pricing, Analytics
+& Intelligence Artificielle
+En collaboration étroite avec notre cabinet de conseil
+spécialisé, vous participez au développement et à l'optimisation de la
+stratégie prix du réseau :
+Suivre
+ la performance économique des produits et menus.
+ Analyser
+ les marges et identifier les opportunités d'amélioration de la
+ rentabilité.
+ Accompagner
+ le déploiement des recommandations prix auprès du réseau.
+ Produire
+ les analyses permettant d'éclairer les décisions stratégiques liées au
+ pricing.
+ Participer
+ au développement de modèles prédictifs et d'outils d'aide à la décision
+ basés sur l'IA.
+ Réaliser
+ des analyses ad hoc mêlant données commerciales, comportements clients et
+ enjeux de rentabilité."
+8319658,Data manager (H/F),"Description du poste :
+
+Au sein de l'équipe Data/IT, vous jouerez un rôle central dans la circulation, la transformation et la fiabilisation de nos données. Nous évoluons dans un environnement technique riche combinant des outils d'intégration robustes (Talend, Camel) et des solutions modernes d'orchestration et d'indexation (Airflow, Elasticsearch). Vous interviendrez sur l'ensemble du cycle de vie de la donnée, de son extraction à son exposition.
+
+
+Vos Missions Conception et Développement des flux (ETL & ESB) : Concevoir et développer des jobs d'intégration de données complexes avec Talend.
+
+
+Mettre en place des routes d'intégration et de médiation avec Apache Camel déployées sur Karaf. Développer des scripts de traitement de données et d'automatisation en Python Orchestration et Stockage : Orchestrer et planifier les pipelines de données via Apache Airflow. Gérer l'indexation des données et optimiser les recherches dans Elasticsearch. Assurer la modélisation et le requêtage performant sur nos bases SQL Monitoring et Maintenance (Run): Assurer le maintien en condition opérationnelle (MCO) des flux. Configurer et suivre les alertes de supervision via Nagios. Diagnostiquer et corriger les incidents de production.
+
+Description du profil :
+
+De formation ingénieur informatique, vous justifiez d'une expérience de 5 années minimum en tant que data ingénieur. Vous disposez des compétences suivantes : Expérience significative sur un outil d'ETL (idéalement Talend). Bonne maîtrise de Python et du SQL. Connaissance des principes d'architecture orientée messages ou services (ESB, API). La connaissance de l'écosystème Java/OSGi (Karaf) est un atout majeur.
+
+
+Bon niveau anglais requis."
+7165131,Alternance Data Analyst H/F - Plestan (F/H),"Data Engineering & Architecture Temps RéelFlux temps réel : Tu conçois le cahier des charges (CDC) et mets en place une architecture Maître / Esclave pour répliquer en temps réel les données de notre système automatisé Savoye.Pipelines de données : Tu prends le relais sur Dataiku DSS pour nettoyer, transformer et structurer les données collectées (ETL).Business Intelligence & Reporting New GenOutil de reporting global : Tu participes au déploiement de notre tout nouvel outil de reporting stratégique (projet opérationnel début ).Tableaux de bord & KPI : Tu crées des dashboards visuels et percutants pour piloter les flux complexes du site (cadences des robots GTP, productivité de la PTS, optimisation du picking manuel colis, remplissage)."
+8368869,Project Manager DATA / IA  F/H h/f,"Project Manager DATA / IA F/H
+
+Description de poste
+
+Vous rejoignez CGI, leader mondial du conseil et des services numériques à Lyon et accompagnez nos clients.
+
+Au sein de nos équipes, vous intervenez auprès d'acteurs majeurs des secteurs pharmaceutique, de la chimie et de l'industrie. De l'expression du besoin jusqu'au déploiement des solutions, nous accompagnons nos clients dans leurs projets de transformation, d'industrialisation, d'amélioration de la performance et de modernisation de leurs outils et processus. Nos interventions couvrent notamment les environnements réglementés, les activités de production, la qualité et la supply chain, avec un objectif constant d'excellence opérationnelle et d'innovation.
+
+Fonctions et responsabilités
+
+En tant que Project Manager , vous interviendrez dans les domaines suivants :
+
+Delivery :
+
+- Pilotage de plusieurs projets Build, de la signature du contrat jusqu'à la fin des travaux, incluant la gestion financière et organisationnelle, le respect des délais et de la qualité, ainsi que le pilotage des ressources.
+
+- Promouvoir la visibilité de l'expertise Data & IA de CGI auprès des clients.
+
+- Garantir un niveau élevé de satisfaction client.
+
+- Animer les instances de gouvernance.
+
+Management :
+
+- Selon les opportunités et votre appétence, possibilité d'encadrer une équipe de 12 à 15 ingénieurs.
+
+- Partager et développer les compétences des membres de la communauté Data & IA.
+
+Ambassadeur de notre savoir-faire :
+
+- Promouvoir le savoir-faire de CGI auprès de nos clients et partenaires.
+
+- Participer au pilotage des actions d'avant-vente et aux réponses aux appels d'offres.
+
+- Proposer des démarches d'innovation et contribuer à la valorisation des expertises CGI.
+
+- Développer et maintenir un haut niveau d'expertise dans le domaine de la Data & IA et jouer un rôle de conseil auprès du management sur ces sujets.
+
+Nous recherchons un leader capable de partager la vision de CGI auprès de nos clients, de nos équipes et de nos partenaires.
+
+Vous porterez une vision stratégique et ambitieuse auprès de nos équipes et de nos clients.
+
+En nous rejoignant, vous bénéficiez notamment des avantages suivants :
+
+- Offre complète de formations : techniques, métiers, développement personnel
+
+- Qualité de vie au travail : 27 jours de congés payés, RTT, congés ancienneté et enfant malade, accord de télétravail, programme santé & bien-être
+
+- Avantages sociaux : régime d'achats d'actions, participation, PEE, Compte Épargne Temps
+
+Qualités requises pour réussir dans ce rôle
+
+De formation supérieure (Bac+5) en école d'ingénieur, informatique, data science, intelligence artificielle, mathématiques appliquées ou équivalent, vous justifiez d'une expérience significative dans le pilotage de projets Data et/ou IA. Vous disposez notamment d'au moins 3 ans d'expérience sur un poste similaire, avec la responsabilité de projets d'envergure, de la phase de cadrage jusqu'au déploiement des solutions, dans des environnements complexes impliquant de multiples parties prenantes.
+
+Vous avez :
+
+- Une connaissance du monde des services IT, avec au moins 3 ans d'expérience sur un poste similaire.
+
+- Une expérience de pilotage de projets Build en mode Agile ou Waterfall en tant que Directeur de projet.
+
+- Une expertise technique dans le domaine de la Data & IA sur les principales technologies du marché.
+
+- Un excellent sens du relationnel. Diplomate et à l'écoute, vous savez fédérer vos interlocuteurs.
+
+- Une réelle posture de leader. Intègre, vous êtes doté(e) d'une forte fibre managériale.
+
+- Le sens des responsabilités ; sérieux(se), rigoureux(se) et organisé(e), vous êtes attaché(e) à la qualité de vos réalisations.
+
+- Un niveau d'anglais C1/C2.
+
+Une mobilité ponctuelle pourra être requise en fonction des besoins des projets et des clients.
+
+Chez CGI, nous cultivons un environnement de travail respectueux, où chacun peut trouver sa place et développer son potentiel.
+
+Nous sommes engagés en faveur d'un recrutement inclusif, fondé sur l'égalité des chances et la non-discrimination. Cet engagement est reconnu par le Label Recrutement Inclusif, décerné par JobinLive.
+
+Ensemble, en tant que propriétaires, mettons notre savoir-faire à l'œuvre.
+
+La vie chez CGI est ancrée dans l'actionnariat, le travail d'équipe, le respect et un sentiment d'appartenance. Chez nous, vous pourrez exploiter votre plein potentiel parce que.
+
+Nous vous invitons à devenir propriétaire dès le jour 1 alors que nous travaillons ensemble à faire de notre rêve une réalité. C'est pourquoi nous nous désignons comme associés de CGI, plutôt que comme employés. Nous tirons profit des retombées de notre succès collectif et contribuons activement à l'orientation et à la stratégie de notre entreprise.
+
+Votre travail crée de la valeur. Vous élaborerez des solutions novatrices et développerez des relations durables avec vos collègues et clients, tout en ayant accès à des capacités mondiales pour concrétiser vos idées, saisir de nouvelles opport..."
+215KJZW,Ingénieur de données senior / Senior Data Engineer - #SEB26 (H/F),"Le système informatique centralisé et homogène au niveau mondial de DACHSER est l'un des facteurs essentiels de réussite de notre Groupe.
+
+Composées de 700 experts métiers à travers le monde, nos équipes couvrent l'ensemble des métiers de l'IT dans un environnement de haute disponibilité. Elles prennent en charge les besoins des clients pour y répondre le plus efficacement possible et les accompagnent dans la gestion de projets d'envergure.
+
+ Au cœur de notre IT Hub de Chanverrie, vous évoluerez au sein d'une équipe IT en pleine expansion, impliquée dans des projets internationaux au service de l'innovation logistique chez DACHSER. 
+
+Au sein de l'équipe IT Data Management, vous participez au développement et à l'évolution des plateformes et solutions Data du Groupe dans un contexte international.
+
+Dans le cadre du renforcement de notre activité Data Management, nous recherchons un(e) Ingénieur de données senior / Senior Data Engineer (H/F) pour rejoindre notre équipe internationale.
+
+ 
+Vos missions:
+
+- Concevoir, développer et maintenir des flux de données robustes et évolutifs.
+- Mettre en œuvre des processus d'intégration de données à l'aide de NiFi, Airflow, Apache Kafka et Universal Messaging.
+- Garantir la qualité, l'intégrité et la sécurité des données tout au long de leur cycle de vie.
+- Participer à la veille technologique et à l'évaluation de nouvelles solutions.
+- Collaborer étroitement avec les équipes BI, Data Scientists et Cloud Engineers
+
+Vous êtes issu(e) d'une formation supérieure en informatique, data, systèmes d'information ou équivalent (Bac+5), vous disposez d'une expérience significative dans le domaine de la gestion et de l'exploitation des données.
+
+ Les connaissances supplémentaires demandées:
+
+- Maîtrise de SQL et solide expérience en développement Python appliqué aux données.
+- Bonne connaissance des environnements Cloud Azure ainsi que des plateformes de données telles que Teradata, Cloudera ou Databricks.
+- Bonne maîtrise des bases de données modernes.
+- Expérience des outils de gestion et d'automatisation tels que Jira, Git et Terraform.
+- Excellentes capacités d'analyse et de résolution de problèmes.
+- Curiosité technique et intérêt pour les nouvelles technologies.
+ 
+
+À l'aise dans des environnements collaboratifs, vous êtes reconnu(e) pour votre capacité d'analyse, votre rigueur et votre aptitude à travailler efficacement avec des interlocuteurs variés dans un contexte multiculturel.
+
+Notre organisation IT évoluant dans un contexte international, vous avez un bon niveau d'anglais (minimum B2) ainsi que de bonnes capacités de communication à l'écrit et à l'oral.
+
+ Plus qu'un diplôme, nous recherchons une personnalité, une réelle motivation et pourquoi pas une passion.
+
+ Jusqu'à 10 jours de télétravail par mois sur ce poste.
+
+ Laissez-vous transporter vers de nouveaux horizons et rejoignez DACHSER :
+
+ Une entreprise internationale familiale aux valeurs fortes : Esprit entrepreneurial, courage d'innover, durabilité économique, écologique et sociale, sens de l'engagement, ouverture sur le monde et respect, .
+
+ - Une diversité de métiers qui offre des challenges professionnels motivants et variés.
+ - Un environnement de travail international, moderne et en constante évolution.
+- Des collaborateurs engagés, professionnels et ouverts d'esprit.
+- Des avantages sociaux intéressants : 13ème mois, participation, chèques déjeuner, CSE, mutuelle, prévoyance, .
+
+Venez nous rencontrer sur le Salon de l'Emploi du Bocage aux Herbiers le 5 novembre 2026
+
+Retrouvez toutes nos opportunités de carrière : https://fr.dachser-career.com/
+
+Suivez l'actualité de notre groupe sur LinkedIn : https://www.linkedin.com/company/dachser/?originalSubdomain=fr"
+8231258,REGULATORY REPORTING IT ANALYST WKFS (H/F),"Regulatory Reporting IT Analyst WKFS Contexte : Notre client, une banque luxembourgeoise, recherche 2 profils disposant de compétences principalement techniques, assorties de connaissances fonctionnelles nécessaires à l'exécution de leurs missions de « Regulatory Reporting IT Analyst ». Ces personnes seront affectées à l'équipe « Pilotage & Support » du département Informatique et intègreront : L'équipe projet de migration de l'application RegPro (WKFS) vers RRH (Regnology) L'équipe de maintenance et de support sur les applications RegPro et RiskPro principalement ainsi que sur d'autres applications réglementaires Les profils recherchés doivent impérativement être orientés IT avec de bonnes connaissances sur les process et outils de reporting réglementaires RegPro (WKFS) et/ou RRH (Regnology). Informations sur la mission : Durée : 6 mois renouvelables Taux d'occupation : temps plein Lieu : Leudelange Démarrage souhaité : // Votre Mission : Travaux d'interfaçage des outils RegPro ou RRH (analyse des besoins, analyse des systèmes sources, élaboration et mise en place de solutions d'interfaçage) Rédaction de spécifications technico-fonctionnelles à destination des développeurs Tests, scenarii de tests Alimentation des rapports en amont de leur construction Analyse de données systèmes tiers, recherche de données Lecture / Compréhension de dossiers d'architecture IT Collaboration avec les équipes techniques et fonctionnelles Communication avec les fournisseurs Votre profil : Bonnes connaissances des interfaces de l'outil de reporting RegPro (WKFS) ou RRH (Regnology) Bonne maîtrise des requêtes SQL obligatoire La connaissance de T est un avantage important Expérience de minimum 3 ans dans un poste similaire, dans le secteur bancaire et dans le domaine du reporting réglementaire Bonnes compétences de communication et de rédaction Capacité à collaborer avec les différentes parties prenant/antes Autonomie, rigueur, esprit analytique, esprit d'équipe et force de proposition Maîtrise des langues : excellente maîtrise du français et maîtrise de l'anglais Envoyez votre candidature comprenant une lettre de motivation et un C.V. détaillé à  ou contactez-nous directement au +   pour plus de renseignements. Votre candidature sera traitée en toute confidentialité. "
+215VCCQ,Data engineer,"AU SEIN D'UNE BANQUE D'INVESTISSEMENT, NOUS RECHERCHONS UN(E) DATA ENGINEER POUR INTERVENIR SUR UN PROJET STRATEGIQUE.
+L'OBJECTIF DE CE PROJET EST DE DEVELOPPER UNE PLATEFORME DE DONNEES ROBUSTE ET EVOLUTIVE, CAPABLE DE GERER UN VOLUME CONSEQUENT D'INFORMATIONS A L'ECHELLE MULTI-PAYS. 
+L'ENVIRONNEMENT TECHNIQUE EST EN PYSPARK ET DATABRICKS.
+VOUS JUSTIFIEZ D'UNE EXPÉRIENCE DE 5 ANS MINIMUM EN TANT QUE DATA ENGINEER."
+8196549,Concepteur Développeur IA F/H/X,"Au sein de la DSI de GPJ, nous recherchons un-e Concepteur Développeur IA pour imaginer, construire et faire évoluer des chaînes de développement agentiques : des environnements dans lesquels plusieurs agents IA collaborent pour contribuer à la conception, au développement, aux tests et à l'amélioration de nos solutions.
+À la croisée du développement logiciel, de l'IA générative et de l'architecture, vous aurez un rôle clé : transformer les possibilités offertes par l'IA en solutions concrètes, fiables et performantes.
+1. Concevoir et orchestrer des systèmes multi-agents
+Imaginer l'architecture de chaînes de développement reposant sur plusieurs agents IA
+Définir le rôle, les responsabilités et les interactions de chaque agent
+Concevoir les workflows et orchestrer les échanges entre agents
+Formaliser et documenter les bonnes pratiques et patterns d'architecture agentique
+2. Transformer les besoins en instructions exploitables par l'IA
+Concevoir et optimiser des prompts et instructions complexes
+Traduire les besoins métiers et techniques en spécifications exploitables par les agents
+Définir les règles, contraintes et critères permettant de sécuriser la qualité des résultats
+Développer des templates et patterns réutilisables
+3. Construire le contexte et l'environnement des agents
+Connecter les agents aux ressources nécessaires : API, dépôts de code, bases de données, documentation et connaissances métier
+Intégrer les standards de développement, frameworks et conventions du projet
+Concevoir et maintenir les contextes nécessaires au fonctionnement des agents
+Exploiter des approches RAG et bases de connaissances pour améliorer la pertinence des résultats
+4. Mesurer et fiabiliser les productions IA
+Évaluer la qualité du code et des résultats générés
+Mettre en place des critères d'évaluation : compilation, tests, qualité et réussite des déploiements
+Identifier les erreurs, incohérences et hallucinations
+Analyser les résultats afin de renforcer progressivement la robustesse de la chaîne
+5. Expérimenter et améliorer en continu
+Tester de nouveaux modèles, outils et architectures agentiques
+Faire évoluer les prompts et workflows à partir des résultats obtenus
+Optimiser les interactions entre agents
+Augmenter progressivement le niveau d'autonomie des systèmes tout en maintenant leur maîtrise et leur qualité"

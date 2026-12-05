@@ -1,0 +1,869 @@
+﻿job_id,titre,competence_detectee,skillUri,preferredLabel,evidence,methode,champ_source,expression_detectee,libelle_original,type_libelle,origine,statut_detection,position_debut,position_fin,nb_occurrences
+214RZRX,Développeur DevOps & Intégration IA (H/F),DevOps,http://data.europa.eu/esco/skill/f0de4973-0a70-4644-8fd4-3a97080476f4,DevOps,Développeur DevOps & Intégration IA (H/F),baseline_lexicale_v2,titre,devops,DevOps,preferredLabel,ESCO,candidat_lexical,12,18,1
+6928205,DATA ENGINEER (SPARK/SCALA/JAVA) (H/F),SPARK,http://data.europa.eu/esco/skill/af7ae54f-4649-4c16-87c7-59ba41d4d57f,SPARK,DATA ENGINEER (SPARK/SCALA/JAVA) (H/F),baseline_lexicale_v2,titre,spark,SPARK,preferredLabel,ESCO,candidat_lexical,15,20,1
+215FDWN,"Data Scientist- Génomique, Single Cell & Transcriptomique Spatial (H/F)",Génomique,http://data.europa.eu/esco/skill/50431cf0-3b03-40fe-82aa-0b3a55ff7f9b,génomique,"Data Scientist- Génomique, Single Cell & Transcriptomique Spatial (H/F)",baseline_lexicale_v2,titre,genomique,génomique,preferredLabel,ESCO,candidat_lexical,16,25,1
+4635079,Data scientist - recherche operationnelle  f/h (H/F),recherche operationnelle,http://data.europa.eu/esco/skill/726abd5a-d23c-44b9-abb0-f22bbe95f1d3,recherche opérationnelle,Data scientist - recherche operationnelle  f/h (H/F),baseline_lexicale_v2,titre,recherche operationnelle,recherche opérationnelle,preferredLabel,ESCO,candidat_lexical,17,41,1
+4635079,Data scientist - recherche operationnelle  f/h (H/F),recherche operationnelle,http://data.europa.eu/esco/skill/3ce1fe19-7f9e-4070-941d-651673a5693b,systèmes d’aide à la décision,Data scientist - recherche operationnelle  f/h (H/F),baseline_lexicale_v2,titre,recherche operationnelle,recherche opérationnelle,alternativeLabel,ESCO,candidat_lexical,17,41,1
+6928205,DATA ENGINEER (SPARK/SCALA/JAVA) (H/F),SCALA,http://data.europa.eu/esco/skill/ffddfc7c-a9dd-449f-9e96-882dc447c8b6,Scala,DATA ENGINEER (SPARK/SCALA/JAVA) (H/F),baseline_lexicale_v2,titre,scala,Scala,preferredLabel,ESCO,candidat_lexical,21,26,1
+7734947,Senior Data Engineer : SQL Server et Analytics - CDI (H/F),SQL,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,Senior Data Engineer : SQL Server et Analytics - CDI (H/F),baseline_lexicale_v2,titre,sql,SQL,preferredLabel,ESCO,candidat_lexical,23,26,1
+7734947,Senior Data Engineer : SQL Server et Analytics - CDI (H/F),SQL Server,http://data.europa.eu/esco/skill/c062bab3-3ea0-4291-9220-a2d8fef4bead,SQL Server,Senior Data Engineer : SQL Server et Analytics - CDI (H/F),baseline_lexicale_v2,titre,sql server,SQL Server,preferredLabel,ESCO,candidat_lexical,23,33,1
+214RZRX,Développeur DevOps & Intégration IA (H/F),DevOps,http://data.europa.eu/esco/skill/f0de4973-0a70-4644-8fd4-3a97080476f4,DevOps,"Eureka Education recherche un Développeur DevOps & Intégration IA pour rejoindre sa DSI.
+Au sein de l'équipe technique, vous participerez au dévelo",baseline_lexicale_v2,description,devops,DevOps,preferredLabel,ESCO,candidat_lexical,42,48,1
+7835577,"Alternance Data Analyst, Dashboards & Pilotage - Paris (F/H)",Paris,http://data.europa.eu/esco/skill/2cc75284-f385-42d6-9b70-8262bc6c603a,paris,"Alternance Data Analyst, Dashboards & Pilotage - Paris (F/H)",baseline_lexicale_v2,titre,paris,paris,preferredLabel,ESCO,candidat_lexical,49,54,1
+215FJMX,Chargé de traitement des données et Référent UNESS (H/F),études médicales,http://data.europa.eu/esco/skill/53d45a18-6c15-4c50-821c-d116ae0611ec,études de médecine,"La faculté de santé Sorbonne Université assure l'enseignement des études médicales : du PASS au 3e cycle incluant DES, DESC et la thèse d'exercice et près de 300 DU et DIU. Elle form",baseline_lexicale_v2,description,etudes medicales,études médicales,alternativeLabel,ESCO,candidat_lexical,66,82,1
+7748340,Tech Lead IA Junior (H/F),informatique,http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787,informatique,"Fed IT, cabinet entièrement dédié aux recrutements spécialisés sur les métiers de l'informatique (Infra, Data, Développement, MOA, MOE, Management), recherche pour un de ses clients dans le secteu",baseline_lexicale_v2,description,informatique,informatique,preferredLabel,ESCO,candidat_lexical,84,96,3
+7748340,Tech Lead IA Junior (H/F),informatique,http://data.europa.eu/esco/skill/ddc3119d-1d6e-4324-9125-a3380d299ac5,technologie informatique,"Fed IT, cabinet entièrement dédié aux recrutements spécialisés sur les métiers de l'informatique (Infra, Data, Développement, MOA, MOE, Management), recherche pour un de ses clients dans le secteu",baseline_lexicale_v2,description,informatique,informatique,alternativeLabel,ESCO,candidat_lexical,84,96,3
+215FDWN,"Data Scientist- Génomique, Single Cell & Transcriptomique Spatial (H/F)",santé publique,http://data.europa.eu/esco/skill/9570e84e-6699-4c9f-9a12-7bc82d53a231,santé publique,"rquoi nous rejoindre :
+
+Rejoindre l'IHU ICAN, c'est mettre son expertise au service d'un enjeu de santé publique majeur, aux côtés d'équipes scientifiques et cliniques de premier plan.
+
+- Un poste à fort impact",baseline_lexicale_v2,description,sante publique,santé publique,preferredLabel,ESCO,candidat_lexical,103,117,1
+6928205,DATA ENGINEER (SPARK/SCALA/JAVA) (H/F),Angular,http://data.europa.eu/esco/skill/1ffac4ac-fda7-407d-8ed1-ca8f4a8dc146,Angular,"une ESN en croissance : 40 collaborateurs, +10 ans d'expérience, et une expertise reconnue en Java, Angular, Cloud, Data et Modern Work.
+
+ Historiquement implantés à Lyon, nous accompagnons aujourd'hui nos",baseline_lexicale_v2,description,angular,Angular,preferredLabel,ESCO,candidat_lexical,111,118,1
+7557422,Ingénieur(e) Développeur(euse) C embarqué - Industrie - Lyon H/F,systèmes embarqués,http://data.europa.eu/esco/skill/2180bd8c-86de-4889-8165-adac902eee9d,systèmes embarqués,ein de l'agence Systèmes Industriels Embarqués & Cybersécurisés. Elle contribue au développement de systèmes embarqués et industriels à fortes contraintes temps réel et de sûreté de fonctionnement ainsi qu'à leur mise ,baseline_lexicale_v2,description,systemes embarques,systèmes embarqués,preferredLabel,ESCO,candidat_lexical,212,230,1
+7748340,Tech Lead IA Junior (H/F),Paris,http://data.europa.eu/esco/skill/2cc75284-f385-42d6-9b70-8262bc6c603a,paris,"ppement, MOA, MOE, Management), recherche pour un de ses clients dans le secteur de la santé basé à Paris, un ou une : Tech Lead IA Junior (H/F). Le poste est à pourvoir dans le cadre d'un CDI chez le clie",baseline_lexicale_v2,description,paris,paris,preferredLabel,ESCO,candidat_lexical,217,222,2
+215KQXC,Ingénieur Fullstack et IA (H/F),développement logiciel,http://data.europa.eu/esco/skill/925463a7-d51f-4d5b-9f79-4d28cf30acde,environnement de développement intégré,"s à l'usage de l'IA en entreprise, de l'audit ainsi que du conseil en stratégie numérique et IA, du développement logiciel et installation sur mesure d'outils d'IA. Nous portons des valeurs fortes sur l'éthique, la souvera",baseline_lexicale_v2,description,developpement logiciel,développement logiciel,alternativeLabel,ESCO,candidat_lexical,226,248,1
+8423962,Contrôleur Financier(e) & Data Analyst (H/F),états financiers,http://data.europa.eu/esco/skill/4a460161-eaea-4fe2-bd0e-164ccc635be1,états financiers,"u contrôle de gestion sur toutes les charges de la marge brute au résultat net et la production des états financiers consolidés.
+
+Dans un environnement dynamique marqué par l'utilisation d'outils modernes et la bas",baseline_lexicale_v2,description,etats financiers,états financiers,preferredLabel,ESCO,candidat_lexical,239,255,1
+6928205,DATA ENGINEER (SPARK/SCALA/JAVA) (H/F),Paris,http://data.europa.eu/esco/skill/2cc75284-f385-42d6-9b70-8262bc6c603a,paris," Work.
+
+ Historiquement implantés à Lyon, nous accompagnons aujourd'hui nos clients multi-sites à Paris, Rennes et Aix-en-Provence pour renforcer proximité et réactivité.
+
+ Notre taille humaine favoris",baseline_lexicale_v2,description,paris,paris,preferredLabel,ESCO,candidat_lexical,241,246,1
+215FJMX,Chargé de traitement des données et Référent UNESS (H/F),orthophonie,http://data.europa.eu/esco/skill/6a04e6da-93e2-40cb-b4ee-d42864cce6fa,orthophonie,"e et près de 300 DU et DIU. Elle forme les sages-femmes mais aussi des formations paramédicales : l'orthophonie, la psychomotricité et l'orthoptie.
+Elle prend une part majeure dans le processus d'universitarisa",baseline_lexicale_v2,description,orthophonie,orthophonie,preferredLabel,ESCO,candidat_lexical,245,256,1
+214YWWX,Alternance - Assistant(e) IA / BI (H/F),structurer les données,http://data.europa.eu/esco/skill/cc9b4fbb-65f1-4c92-9229-1392d03b6e20,structurer l’information,"ste est clé pour créer, déployer et 
+maintenir des agents IA, automatiser les flux inter-systèmes, structurer les données et 
+industrialiser les dashboards Power BI. Vous collaborerez au quotidien avec les équipes Supply",baseline_lexicale_v2,description,structurer les donnees,structurer les données,alternativeLabel,ESCO,candidat_lexical,256,278,2
+7734947,Senior Data Engineer : SQL Server et Analytics - CDI (H/F),bases de données,http://data.europa.eu/esco/skill/43ae58b9-5e56-4524-b45a-b422777a0576,base de données,"delta sync), et garantir des requêtes performantes pour tous les utilisateurs, sur des centaines de bases de données clients.
+
+Compétences indispensables (Must have)
+
+ * 
+
+   Expertise SQL Server et T-SQL : opt",baseline_lexicale_v2,description,bases de donnees,bases de données,alternativeLabel,ESCO,candidat_lexical,271,287,1
+7835577,"Alternance Data Analyst, Dashboards & Pilotage - Paris (F/H)",machine learning,http://data.europa.eu/esco/skill/3a2d5b45-56e4-4f5a-a55a-4a4a65afdc43,apprentissage automatique,"titutions synthétiques pour le pilotage de l'activitéContribuer à des travaux de modélisation et de machine learning, de la préparation des données à l'interprétation des résultatsTravailler avec les équipes data, pr",baseline_lexicale_v2,description,machine learning,machine learning,alias_complementaire,enrichissement_TER,candidat_lexical,317,333,1
+215KQXC,Ingénieur Fullstack et IA (H/F),éthique,http://data.europa.eu/esco/skill/cef5c0f8-1e40-4c09-b6a7-aa7811849e5d,éthique,"eloppement logiciel et installation sur mesure d'outils d'IA. Nous portons des valeurs fortes sur l'éthique, la souveraineté et l'écoresponsabilité.
+
+Description du poste
+Nous recherchons un(e) ingénieur(",baseline_lexicale_v2,description,ethique,éthique,preferredLabel,ESCO,candidat_lexical,329,336,1
+6236514,AI Lead Engineer @ ETI française - Remote - F/H,Paris,http://data.europa.eu/esco/skill/2cc75284-f385-42d6-9b70-8262bc6c603a,paris,"abinet Externatic recherche un AI Lead (H/F) dans le cadre d'une création de poste.
+Localisation : Paris / Périgueux
+Rattaché(e) directement à la Direction Générale Déléguée (Support & Transformation) et",baseline_lexicale_v2,description,paris,paris,preferredLabel,ESCO,candidat_lexical,339,344,2
+7734947,Senior Data Engineer : SQL Server et Analytics - CDI (H/F),SQL,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,"aines de bases de données clients.
+
+Compétences indispensables (Must have)
+
+ * 
+
+   Expertise SQL Server et T-SQL : optimisation des performances (performance tuning), indexation, partitionnement, ",baseline_lexicale_v2,description,sql,SQL,preferredLabel,ESCO,candidat_lexical,362,365,2
+7734947,Senior Data Engineer : SQL Server et Analytics - CDI (H/F),SQL Server,http://data.europa.eu/esco/skill/c062bab3-3ea0-4291-9220-a2d8fef4bead,SQL Server,"aines de bases de données clients.
+
+Compétences indispensables (Must have)
+
+ * 
+
+   Expertise SQL Server et T-SQL : optimisation des performances (performance tuning), indexation, partitionnement, analyse",baseline_lexicale_v2,description,sql server,SQL Server,preferredLabel,ESCO,candidat_lexical,362,372,1
+215FJMX,Chargé de traitement des données et Référent UNESS (H/F),podologie,http://data.europa.eu/esco/skill/3cc36ca3-61fd-48e4-87ee-cbe384bdf617,podologie,"rend une part majeure dans le processus d'universitarisation en accueillant des étudiants des IFSI, podologie et ergothérapie.
+La direction des Formations en Santé de Sorbonne Université, a en charge la coord",baseline_lexicale_v2,description,podologie,podologie,preferredLabel,ESCO,candidat_lexical,400,409,1
+7557422,Ingénieur(e) Développeur(euse) C embarqué - Industrie - Lyon H/F,Informatique,http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787,informatique," œuvre opérationnelle intégrant les concepts de sécurité.
+Vos missions : 
+Intégré dans notre pôle Informatique Industrielle, votre rôle sera de réaliser les tâches suivantes :
+Développement ou correction de co",baseline_lexicale_v2,description,informatique,informatique,preferredLabel,ESCO,candidat_lexical,432,444,1
+7557422,Ingénieur(e) Développeur(euse) C embarqué - Industrie - Lyon H/F,Informatique,http://data.europa.eu/esco/skill/ddc3119d-1d6e-4324-9125-a3380d299ac5,technologie informatique," œuvre opérationnelle intégrant les concepts de sécurité.
+Vos missions : 
+Intégré dans notre pôle Informatique Industrielle, votre rôle sera de réaliser les tâches suivantes :
+Développement ou correction de co",baseline_lexicale_v2,description,informatique,informatique,alternativeLabel,ESCO,candidat_lexical,432,444,1
+215KQXC,Ingénieur Fullstack et IA (H/F),informatique,http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787,informatique,"esponsabilité.
+
+Description du poste
+Nous recherchons un(e) ingénieur(e) ou équivalent bac +5 en informatique avec une dominante principale en intelligence artificielle pour rejoindre notre équipe. 
+Sous la s",baseline_lexicale_v2,description,informatique,informatique,preferredLabel,ESCO,candidat_lexical,463,475,1
+215KQXC,Ingénieur Fullstack et IA (H/F),informatique,http://data.europa.eu/esco/skill/ddc3119d-1d6e-4324-9125-a3380d299ac5,technologie informatique,"esponsabilité.
+
+Description du poste
+Nous recherchons un(e) ingénieur(e) ou équivalent bac +5 en informatique avec une dominante principale en intelligence artificielle pour rejoindre notre équipe. 
+Sous la s",baseline_lexicale_v2,description,informatique,informatique,alternativeLabel,ESCO,candidat_lexical,463,475,1
+4635166,Principal data scientist h/f (H/F),cybersécurité,http://data.europa.eu/esco/skill/8088750d-8388-4170-a76f-48354c469c44,cybersécurité,"an en Recherche & Développement, notamment dans des domaines clés de l'innovation tels que l'IA, la cybersécurité, le quantique, les technologies du cloud et la 6G. Thales compte près de 85 000 collaborateurs dans",baseline_lexicale_v2,description,cybersecurite,cybersécurité,preferredLabel,ESCO,candidat_lexical,515,528,1
+214RZRX,Développeur DevOps & Intégration IA (H/F),bases de données,http://data.europa.eu/esco/skill/43ae58b9-5e56-4524-b45a-b422777a0576,base de données,"fférents systèmes
+- Automatiser des processus et des flux de données
+- Concevoir et exploiter des bases de données SQL / PostgreSQL
+- Participer au déploiement et à l'industrialisation des solutions : Docker, CI/C",baseline_lexicale_v2,description,bases de donnees,bases de données,alternativeLabel,ESCO,candidat_lexical,520,536,1
+5133836,Compensation hr data analyst - f/h (H/F),cybersécurité,http://data.europa.eu/esco/skill/8088750d-8388-4170-a76f-48354c469c44,cybersécurité,"an en Recherche & Développement, notamment dans des domaines clés de l'innovation tels que l'IA, la cybersécurité, le quantique, les technologies du cloud et la 6G. Thales compte près de 85 000 collaborateurs dans",baseline_lexicale_v2,description,cybersecurite,cybersécurité,preferredLabel,ESCO,candidat_lexical,528,541,1
+4635452,Sw engineer senior / tech lead - ia défense f/h (H/F),cybersécurité,http://data.europa.eu/esco/skill/8088750d-8388-4170-a76f-48354c469c44,cybersécurité,"an en Recherche & Développement, notamment dans des domaines clés de l'innovation tels que l'IA, la cybersécurité, le quantique, les technologies du cloud et la 6G. Thales compte près de 85 000 collaborateurs dans",baseline_lexicale_v2,description,cybersecurite,cybersécurité,preferredLabel,ESCO,candidat_lexical,529,542,4
+4635079,Data scientist - recherche operationnelle  f/h (H/F),cybersécurité,http://data.europa.eu/esco/skill/8088750d-8388-4170-a76f-48354c469c44,cybersécurité,"an en Recherche & Développement, notamment dans des domaines clés de l'innovation tels que l'IA, la cybersécurité, le quantique, les technologies du cloud et la 6G. Thales compte près de 85 000 collaborateurs dans",baseline_lexicale_v2,description,cybersecurite,cybersécurité,preferredLabel,ESCO,candidat_lexical,529,542,2
+214RZRX,Développeur DevOps & Intégration IA (H/F),SQL,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,"
+- Automatiser des processus et des flux de données
+- Concevoir et exploiter des bases de données SQL / PostgreSQL
+- Participer au déploiement et à l'industrialisation des solutions : Docker, CI/CD, C",baseline_lexicale_v2,description,sql,SQL,preferredLabel,ESCO,candidat_lexical,537,540,2
+214RZRX,Développeur DevOps & Intégration IA (H/F),PostgreSQL,http://data.europa.eu/esco/skill/a8d07b5a-c1a1-42c6-9d53-db9c7a2ca996,PostgreSQL,"tomatiser des processus et des flux de données
+- Concevoir et exploiter des bases de données SQL / PostgreSQL
+- Participer au déploiement et à l'industrialisation des solutions : Docker, CI/CD, Cloud
+- Assur",baseline_lexicale_v2,description,postgresql,PostgreSQL,preferredLabel,ESCO,candidat_lexical,543,553,2
+7557422,Ingénieur(e) Développeur(euse) C embarqué - Industrie - Lyon H/F,oracle,http://data.europa.eu/esco/skill/ab1e97ed-2319-4293-a8b7-072d2648822f,systèmes de gestion de base de données,"tes :
+Développement ou correction de code C embarqué
+Mise en place de tests unitaires
+Écriture d'oracle de résultats de test en langage python, C
+Génération de code C embarqué à destination de différent",baseline_lexicale_v2,description,oracle,Oracle,alternativeLabel,ESCO,candidat_lexical,604,610,1
+7734947,Senior Data Engineer : SQL Server et Analytics - CDI (H/F),gestion des opérations,http://data.europa.eu/esco/skill/2d140a3a-45a6-4248-80dd-b3760ebc9cc6,gestion des opérations,"   Pipelines de données incrémentaux : utilisation de Change Tracking ou CDC (Change Data Capture), gestion des opérations MERGE et upsert, conception de pipelines idempotents et capables de redémarrer proprement après un ",baseline_lexicale_v2,description,gestion des operations,gestion des opérations,preferredLabel,ESCO,candidat_lexical,620,642,1
+214RZRX,Développeur DevOps & Intégration IA (H/F),CI,http://data.europa.eu/esco/skill/2b9f4584-da2e-44e2-a2fb-4dd4fc64c1a2,circuits intégrés,"nées SQL / PostgreSQL
+- Participer au déploiement et à l'industrialisation des solutions : Docker, CI/CD, Cloud
+- Assurer le monitoring et le maintien en conditions opérationnelles
+- Intégrer progres",baseline_lexicale_v2,description,CI,CI,alternativeLabel,ESCO,a_valider,632,634,2
+7557422,Ingénieur(e) Développeur(euse) C embarqué - Industrie - Lyon H/F,python,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (programmation informatique),"ode C embarqué
+Mise en place de tests unitaires
+Écriture d'oracle de résultats de test en langage python, C
+Génération de code C embarqué à destination de différents processeurs notamment des technologie",baseline_lexicale_v2,description,python,Python,alias_complementaire,enrichissement_TER,candidat_lexical,643,649,1
+215FDWN,"Data Scientist- Génomique, Single Cell & Transcriptomique Spatial (H/F)",analyse de données,http://data.europa.eu/esco/skill/97bd1c21-66b2-4b7e-ad0f-e3cda590e378,analyse de données," ICAN I/O Data Science recrute un(e) ingénieur(e) ou chercheur(euse) pour renforcer ses activités d'analyse de données à haute résolution cellulaire et spatiale, et génomique humaine.
+Sous la responsabilité directe du",baseline_lexicale_v2,description,analyse de donnees,analyse de données,preferredLabel,ESCO,candidat_lexical,649,667,5
+215FDWN,"Data Scientist- Génomique, Single Cell & Transcriptomique Spatial (H/F)",génomique,http://data.europa.eu/esco/skill/50431cf0-3b03-40fe-82aa-0b3a55ff7f9b,génomique,"se) pour renforcer ses activités d'analyse de données à haute résolution cellulaire et spatiale, et génomique humaine.
+Sous la responsabilité directe du responsable de la plateforme, le poste s'inscrit dans d",baseline_lexicale_v2,description,genomique,génomique,preferredLabel,ESCO,candidat_lexical,714,723,3
+8423962,Contrôleur Financier(e) & Data Analyst (H/F),bases de données,http://data.europa.eu/esco/skill/43ae58b9-5e56-4524-b45a-b422777a0576,base de données,"I & Transformation Finance
+
+- Modélisation et Structuration : Créer, contrôler et administrer les bases de données comptabilité et gestion. Concevoir et maintenir les tables de fait et modèles sous Power Query/Powe",baseline_lexicale_v2,description,bases de donnees,bases de données,alternativeLabel,ESCO,candidat_lexical,746,762,2
+6492720,Senior data engineer - aws (h/f) (H/F),électriques,http://data.europa.eu/esco/skill/c8ac1986-38fa-43b2-89dc-50a4beeb420e,électricité," du classement « World's Best Companies 2025 » du magazine TIME.
+
+
+
+Leader mondial des systèmes électriques aéronautiques, Safran Electrical & Power est un acteur dans l'électrification des équipements et de",baseline_lexicale_v2,description,electriques,électriques,alternativeLabel,ESCO,candidat_lexical,749,760,1
+8423962,Contrôleur Financier(e) & Data Analyst (H/F),comptabilité,http://data.europa.eu/esco/skill/ecc18804-a466-40d9-98b4-fba5cd67dd4b,comptabilité,"n Finance
+
+- Modélisation et Structuration : Créer, contrôler et administrer les bases de données comptabilité et gestion. Concevoir et maintenir les tables de fait et modèles sous Power Query/Power BI.
+
+- Au",baseline_lexicale_v2,description,comptabilite,comptabilité,preferredLabel,ESCO,candidat_lexical,763,775,4
+213PYVN,Chargé(e) d'Approvisionnement & Data Analyst (H/F),logistique,http://data.europa.eu/esco/skill/e843973c-23dd-416a-8a9c-9e89512542fb,logistique,"çoive la bonne quantité, du bon produit, au bon moment. Tu es un maillon clé entre nos cuisines, la logistique et les ventes.
+
+Approvisionnement & pilotage opérationnel
+
+- Tu crées chaque jour les commandes",baseline_lexicale_v2,description,logistique,logistique,preferredLabel,ESCO,candidat_lexical,800,810,4
+7734947,Senior Data Engineer : SQL Server et Analytics - CDI (H/F),sémantique,http://data.europa.eu/esco/skill/e6ee5bb8-12b9-4e60-8baf-102d0c4f1da5,sémantique,"prement après un échec (restartable design).
+
+ * 
+
+   Expérience pratique d'au moins une couche sémantique ou d'un modèle OLAP : SSAS (Tabular ou Multidimensional), modèles Power BI / DAX, LookML, dbt Metri",baseline_lexicale_v2,description,semantique,sémantique,preferredLabel,ESCO,candidat_lexical,825,835,1
+215FNTV,Développeur Full Stack E-commerce - Spécialisation IA (H/F),bases de données,http://data.europa.eu/esco/skill/43ae58b9-5e56-4524-b45a-b422777a0576,base de données,"ppement Front-End et Back-End.
+- Concevoir de nouvelles fonctionnalités commerciales.
+- Gérer les bases de données, les API et les intégrations avec les outils métiers (ERP, CRM, logistique, paiement).
+- Optimiser",baseline_lexicale_v2,description,bases de donnees,bases de données,alternativeLabel,ESCO,candidat_lexical,830,846,2
+215MFVN,Business data analyst CDD (H/F),politique,http://data.europa.eu/esco/skill/3cbe8b8d-69ba-4faa-9a7c-4cb95769df88,politique,"es, offrant ainsi une valeur ajoutée unique à nos prestations de service.
+
+Dans le cadre de notre politique RSE, 100% de notre linge est recyclé vers d'autres industries et nous poursuivons nos engagements s",baseline_lexicale_v2,description,politique,politique,preferredLabel,ESCO,candidat_lexical,864,873,1
+215MFVN,Business data analyst CDD (H/F),RSE,http://data.europa.eu/esco/skill/66db424f-2abe-420d-8e5b-186607266b61,responsabilité sociale des entreprises,"t ainsi une valeur ajoutée unique à nos prestations de service.
+
+Dans le cadre de notre politique RSE, 100% de notre linge est recyclé vers d'autres industries et nous poursuivons nos engagements sur l",baseline_lexicale_v2,description,rse,RSE,alternativeLabel,ESCO,candidat_lexical,874,877,1
+6492720,Senior data engineer - aws (h/f) (H/F),électrique,http://data.europa.eu/esco/skill/c8ac1986-38fa-43b2-89dc-50a4beeb420e,électricité," Safran Electrical & Power est un acteur dans l'électrification des équipements et de la propulsion électrique et hybride. Maîtrisant la chaîne énergétique embarquée, l'entreprise conçoit et fournit des archite",baseline_lexicale_v2,description,electrique,électrique,alternativeLabel,ESCO,candidat_lexical,875,885,1
+215FJMX,Chargé de traitement des données et Référent UNESS (H/F),Paris,http://data.europa.eu/esco/skill/2cc75284-f385-42d6-9b70-8262bc6c603a,paris,"es étapes administratives des différents cycles des études.
+Localisation : 27, rue Chaligny, 75012 Paris
+
+Fonctions : Chargé de traitement des données et Référent UNESS de la faculté de santé
+Catégorie",baseline_lexicale_v2,description,paris,paris,preferredLabel,ESCO,candidat_lexical,887,892,1
+215FNTV,Développeur Full Stack E-commerce - Spécialisation IA (H/F),logistique,http://data.europa.eu/esco/skill/e843973c-23dd-416a-8a9c-9e89512542fb,logistique,"ales.
+- Gérer les bases de données, les API et les intégrations avec les outils métiers (ERP, CRM, logistique, paiement).
+- Optimiser la vitesse, la sécurité et les performances du site.
+- Garantir une expér",baseline_lexicale_v2,description,logistique,logistique,preferredLabel,ESCO,candidat_lexical,911,921,1
+215KQXC,Ingénieur Fullstack et IA (H/F),Recherche et développement,http://data.europa.eu/esco/skill/ec6df9cb-be92-4027-80fa-83b70aabce58,recherche et développement industriels,"ets novateurs, au plus proche des dernières technologies disponibles.
+
+Missions principales :
+1. Recherche et développement :
+- Développer ou intégrer des modèles d'intelligence artificielle, en traitement de texte, d'imag",baseline_lexicale_v2,description,recherche et developpement,recherche et développement,alternativeLabel,ESCO,candidat_lexical,951,977,1
+6928205,DATA ENGINEER (SPARK/SCALA/JAVA) (H/F),Spark,http://data.europa.eu/esco/skill/af7ae54f-4649-4c16-87c7-59ba41d4d57f,SPARK,"intervenir sur des projets à forte volumétrie et enjeux de production.
+
+Compétences obligatoires
+Spark
+Java
+PL/SQL
+Forte culture du RUN (gestion de production, supervision, traitement des incidents, ",baseline_lexicale_v2,description,spark,SPARK,preferredLabel,ESCO,candidat_lexical,962,967,1
+214RZRX,Développeur DevOps & Intégration IA (H/F),informatique,http://data.europa.eu/esco/skill/ddc3119d-1d6e-4324-9125-a3380d299ac5,technologie informatique,"re leurs besoins et proposer les solutions adaptées
+
+Profil recherché
+De formation supérieure en informatique, développement, Data ou IA, idéalement Bac+5, vous disposez d'une première expérience significative",baseline_lexicale_v2,description,informatique,informatique,alternativeLabel,ESCO,candidat_lexical,964,976,1
+214RZRX,Développeur DevOps & Intégration IA (H/F),informatique,http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787,informatique,"re leurs besoins et proposer les solutions adaptées
+
+Profil recherché
+De formation supérieure en informatique, développement, Data ou IA, idéalement Bac+5, vous disposez d'une première expérience significative",baseline_lexicale_v2,description,informatique,informatique,preferredLabel,ESCO,candidat_lexical,964,976,1
+6928205,DATA ENGINEER (SPARK/SCALA/JAVA) (H/F),SQL,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,"es projets à forte volumétrie et enjeux de production.
+
+Compétences obligatoires
+Spark
+Java
+PL/SQL
+Forte culture du RUN (gestion de production, supervision, traitement des incidents, optimisation e",baseline_lexicale_v2,description,sql,SQL,preferredLabel,ESCO,candidat_lexical,978,981,1
+6907642,CARSAT Hauts de France - Data engineer (H/F),bases de données,http://data.europa.eu/esco/skill/43ae58b9-5e56-4524-b45a-b422777a0576,base de données,"sion qui a du sens, au sein de la Sécurité Sociale ?
+La DSI de La CNAV gère l'une des plus grandes bases de données françaises avec plus de 75 millions de comptes carrière. Ses collaborateurs de la DSI de la CNAV co",baseline_lexicale_v2,description,bases de donnees,bases de données,alternativeLabel,ESCO,candidat_lexical,995,1011,2
+215MPSB,DATA ANALYST - TEMPS PLEIN H/F,base de données,http://data.europa.eu/esco/skill/43ae58b9-5e56-4524-b45a-b422777a0576,base de données,"stantes et rechercher des écarts de données
+Modéliser et assurer les mises à jour régulières de la base de données
+Analyser et vulgariser les données pour restituer les résultats aux non-spécialistes de la data
+",baseline_lexicale_v2,description,base de donnees,base de données,preferredLabel,ESCO,candidat_lexical,1010,1025,1
+6899741,Chef(fe) de projets data & data analyst confirmé(e) H/F,sécurité informatique,http://data.europa.eu/esco/skill/8088750d-8388-4170-a76f-48354c469c44,cybersécurité,"projets sur les sujets SI (hébergement / gestion de l'infrastructure, architecture et urbanisation, sécurité informatique)- Préparer et animer la comitologie projet : comités de projet, go/no go, comités techniquesEffectu",baseline_lexicale_v2,description,securite informatique,sécurité informatique,alternativeLabel,ESCO,candidat_lexical,1064,1085,1
+6899741,Chef(fe) de projets data & data analyst confirmé(e) H/F,informatique,http://data.europa.eu/esco/skill/ddc3119d-1d6e-4324-9125-a3380d299ac5,technologie informatique,"ur les sujets SI (hébergement / gestion de l'infrastructure, architecture et urbanisation, sécurité informatique)- Préparer et animer la comitologie projet : comités de projet, go/no go, comités techniquesEffectu",baseline_lexicale_v2,description,informatique,informatique,alternativeLabel,ESCO,candidat_lexical,1073,1085,1
+6899741,Chef(fe) de projets data & data analyst confirmé(e) H/F,informatique,http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787,informatique,"ur les sujets SI (hébergement / gestion de l'infrastructure, architecture et urbanisation, sécurité informatique)- Préparer et animer la comitologie projet : comités de projet, go/no go, comités techniquesEffectu",baseline_lexicale_v2,description,informatique,informatique,preferredLabel,ESCO,candidat_lexical,1073,1085,1
+214RZRX,Développeur DevOps & Intégration IA (H/F),Python,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (programmation informatique),"ère expérience significative en développement et maîtrisez plusieurs des environnements suivants :
+Python - JavaScript / Node.js - SQL / PostgreSQL - API REST - Git - CI/CD - Docker - Cloud
+Une expérience",baseline_lexicale_v2,description,python,Python,alias_complementaire,enrichissement_TER,candidat_lexical,1148,1154,1
+214RZRX,Développeur DevOps & Intégration IA (H/F),JavaScript,http://data.europa.eu/esco/skill/3cd569a2-4f88-4c1e-9995-8dce8c5e51a7,JavaScript,"ience significative en développement et maîtrisez plusieurs des environnements suivants :
+Python - JavaScript / Node.js - SQL / PostgreSQL - API REST - Git - CI/CD - Docker - Cloud
+Une expérience en intégrati",baseline_lexicale_v2,description,javascript,JavaScript,preferredLabel,ESCO,candidat_lexical,1157,1167,1
+215MPSB,DATA ANALYST - TEMPS PLEIN H/F,SQL,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,"ées pour restituer les résultats aux non-spécialistes de la data
+
+Votre profil :
+
+
+Maîtrise de SQL et Excel
+Maîtrise les techniques statistiques et de datamining
+Bonne connaissance du fonctionneme",baseline_lexicale_v2,description,sql,SQL,preferredLabel,ESCO,candidat_lexical,1158,1161,1
+215MPSB,DATA ANALYST - TEMPS PLEIN H/F,statistiques,http://data.europa.eu/esco/skill/7ee4c2ea-b349-4bd2-81a3-ec31475d4833,statistiques,"on-spécialistes de la data
+
+Votre profil :
+
+
+Maîtrise de SQL et Excel
+Maîtrise les techniques statistiques et de datamining
+Bonne connaissance du fonctionnement d'un ERP
+Niveau d'anglais et de français co",baseline_lexicale_v2,description,statistiques,statistiques,preferredLabel,ESCO,candidat_lexical,1196,1208,1
+214RZRX,Développeur DevOps & Intégration IA (H/F),Git,http://data.europa.eu/esco/skill/9d2e926f-53d9-41f5-98f3-19dfaa687f3f,outils de gestion de configuration logicielle,"sieurs des environnements suivants :
+Python - JavaScript / Node.js - SQL / PostgreSQL - API REST - Git - CI/CD - Docker - Cloud
+Une expérience en intégration SI, automatisation, Data ou IA générative e",baseline_lexicale_v2,description,git,GIT,alternativeLabel,ESCO,candidat_lexical,1210,1213,1
+7734947,Senior Data Engineer : SQL Server et Analytics - CDI (H/F),TypeScript,http://data.europa.eu/esco/skill/867137fb-ff1b-4ca3-99f3-cb6969aa2c68,TypeScript,"ncières : hiérarchies, consolidation, P&L (compte de résultat).
+
+ * 
+
+   Scripting en Node.js / TypeScript ou Python.
+
+LE PROFIL RECHERCHÉ
+
+Compétences appréciées (Nice to have)
+
+ * 
+
+   Cube
+
+ * ",baseline_lexicale_v2,description,typescript,TypeScript,preferredLabel,ESCO,candidat_lexical,1226,1236,1
+215FDWN,"Data Scientist- Génomique, Single Cell & Transcriptomique Spatial (H/F)",communication,http://data.europa.eu/esco/skill/15d76317-c71a-4fa2-aadc-2ecc34e627b7,communication,"ion de sous-populations
+- Analyses de trajectoires, états cellulaires et plasticité
+- Analyses de communication intercellulaire et régulation transcriptionnelle
+2. Transcriptomiques spatiales
+- Analyse de donn",baseline_lexicale_v2,description,communication,communication,preferredLabel,ESCO,candidat_lexical,1228,1241,1
+7734947,Senior Data Engineer : SQL Server et Analytics - CDI (H/F),Python,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (programmation informatique),"archies, consolidation, P&L (compte de résultat).
+
+ * 
+
+   Scripting en Node.js / TypeScript ou Python.
+
+LE PROFIL RECHERCHÉ
+
+Compétences appréciées (Nice to have)
+
+ * 
+
+   Cube
+
+ * 
+
+   Pla",baseline_lexicale_v2,description,python,Python,alias_complementaire,enrichissement_TER,candidat_lexical,1240,1246,1
+5133836,Compensation hr data analyst - f/h (H/F),Paris,http://data.europa.eu/esco/skill/2cc75284-f385-42d6-9b70-8262bc6c603a,paris," Vélizy qui héberge une grande diversité d'activités Thales, aéro, défense, civile,... A l'ouest de Paris, ce site offre un environnement de travail équipé des dernières innovations technologiques et propo",baseline_lexicale_v2,description,paris,paris,preferredLabel,ESCO,candidat_lexical,1246,1251,1
+8016677,Data Engineer PySpark - Data Factory - Services Financiers - Ile de France H/F,Paris,http://data.europa.eu/esco/skill/2cc75284-f385-42d6-9b70-8262bc6c603a,paris,"
+Vous êtes passionné(e) par la valorisation de la donnée, rejoignez notre Data Factory localisée à Paris ! Vous y rencontrerez des experts de la mise en œuvre de Plateformes de Données, des Data Architect",baseline_lexicale_v2,description,paris,paris,preferredLabel,ESCO,candidat_lexical,1277,1282,1
+215MPSB,DATA ANALYST - TEMPS PLEIN H/F,anglais,http://data.europa.eu/esco/skill/6d3edede-8951-4621-a835-e04323300fa0,anglais,"s techniques statistiques et de datamining
+Bonne connaissance du fonctionnement d'un ERP
+Niveau d'anglais et de français courant exigé (parlé et écrit)
+Savoir apporter des solutions logiques
+Faire les ch",baseline_lexicale_v2,description,anglais,anglais,preferredLabel,ESCO,candidat_lexical,1283,1290,1
+215MPSB,DATA ANALYST - TEMPS PLEIN H/F,français,http://data.europa.eu/esco/skill/e747e77e-0ea1-4001-8b07-1d11946b5f1b,Français,"tatistiques et de datamining
+Bonne connaissance du fonctionnement d'un ERP
+Niveau d'anglais et de français courant exigé (parlé et écrit)
+Savoir apporter des solutions logiques
+Faire les choses jusqu'au b",baseline_lexicale_v2,description,francais,Français,preferredLabel,ESCO,candidat_lexical,1297,1305,1
+4635079,Data scientist - recherche operationnelle  f/h (H/F),capteurs,http://data.europa.eu/esco/skill/70a7b3b3-31ef-4b29-a30f-bb7299dff39b,capteurs," Labs concentre ses efforts sur la recherche, cortAIx Sensors vise à l'intégration de l'IA dans les capteurs, et enfin cortAIx Factory qui vise à industrialiser des solutions d'IA avancées dans les systèmes d",baseline_lexicale_v2,description,capteurs,capteurs,preferredLabel,ESCO,candidat_lexical,1350,1358,1
+4635166,Principal data scientist h/f (H/F),Paris,http://data.europa.eu/esco/skill/2cc75284-f385-42d6-9b70-8262bc6c603a,paris," moderne, et s'efforce de repousser les limites de la technologie dans nos secteurs clés. Au sud de Paris, notre site est facilement accessible en transport en commun.
+
+La Direction Innovation de Thales ",baseline_lexicale_v2,description,paris,paris,preferredLabel,ESCO,candidat_lexical,1358,1363,1
+209VCCG,Data Engineer (H/F),data warehouse,http://data.europa.eu/esco/skill/3ec2e4d6-7000-4905-bf1a-c5b1679416de,entrepôt de données,"de l'architecture data
+-       Contribuer à la définition et à l'évolution de l'architecture data (data warehouse, data lake).
+-       Participer au choix des technologies et des outils (ETL/ELT, stockage, orches",baseline_lexicale_v2,description,data warehouse,data warehouse,alternativeLabel,ESCO,candidat_lexical,1414,1428,2
+215FDWN,"Data Scientist- Génomique, Single Cell & Transcriptomique Spatial (H/F)",Cartographie,http://data.europa.eu/esco/skill/2dfa5bd5-c87c-461c-bce9-69b2c58732bd,cartographie,"nalyse de données de spatial transcriptomics (10x Visium, Xenium, CosMx, MERFISH ou équivalents)
+- Cartographie spatiale des populations et états cellulaires
+- Intégration spatial / single-cell
+- Interaction a",baseline_lexicale_v2,description,cartographie,cartographie,preferredLabel,ESCO,candidat_lexical,1427,1439,1
+215FDWN,"Data Scientist- Génomique, Single Cell & Transcriptomique Spatial (H/F)",Cartographie spatiale,http://data.europa.eu/esco/skill/2dfa5bd5-c87c-461c-bce9-69b2c58732bd,cartographie,"nalyse de données de spatial transcriptomics (10x Visium, Xenium, CosMx, MERFISH ou équivalents)
+- Cartographie spatiale des populations et états cellulaires
+- Intégration spatial / single-cell
+- Interaction avec donné",baseline_lexicale_v2,description,cartographie spatiale,cartographie spatiale,alternativeLabel,ESCO,candidat_lexical,1427,1448,1
+213PYVN,Chargé(e) d'Approvisionnement & Data Analyst (H/F),Analyse de données,http://data.europa.eu/esco/skill/97bd1c21-66b2-4b7e-ad0f-e3cda590e378,analyse de données,"- Tu remontes les anomalies - erreurs de stock, écarts d'inventaire - et tu aides à les corriger
+
+Analyse de données & amélioration continue
+
+- Tu collectes, consolides et fiabilises les données liées aux ventes, s",baseline_lexicale_v2,description,analyse de donnees,analyse de données,preferredLabel,ESCO,candidat_lexical,1463,1481,1
+214RZRX,Développeur DevOps & Intégration IA (H/F),Paris,http://data.europa.eu/esco/skill/2cc75284-f385-42d6-9b70-8262bc6c603a,paris,"use, avec un bon socle en développement et capable de chercher et proposer des solutions. 
+
+CDI - Paris
+40-45 K€ brut annuel selon profil et expérience
+Prise de poste : dès que possible",baseline_lexicale_v2,description,paris,paris,preferredLabel,ESCO,candidat_lexical,1501,1506,1
+209VCCG,Data Engineer (H/F),ETL,http://data.europa.eu/esco/skill/9d0d89be-bffa-4393-b6f6-8d05bea49051,outils d’extraction de transformation et de chargement,"ture data (data warehouse, data lake).
+-       Participer au choix des technologies et des outils (ETL/ELT, stockage, orchestration).
+-       Définir les modèles de données adaptés aux besoins analytiq",baseline_lexicale_v2,description,etl,ETL,alternativeLabel,ESCO,candidat_lexical,1503,1506,2
+6899741,Chef(fe) de projets data & data analyst confirmé(e) H/F,ETL,http://data.europa.eu/esco/skill/9d0d89be-bffa-4393-b6f6-8d05bea49051,outils d’extraction de transformation et de chargement,"e leur cycle de vie- Piloter la mise en œuvre, par la TMA data, des évolutions et corrections sur l'ETL (Talend) et les flux de données, en coordination avec l'autre data analyst de l'équipe- Être le(la)",baseline_lexicale_v2,description,etl,ETL,alternativeLabel,ESCO,candidat_lexical,1539,1542,1
+6492720,Senior data engineer - aws (h/f) (H/F),ETL,http://data.europa.eu/esco/skill/9d0d89be-bffa-4393-b6f6-8d05bea49051,outils d’extraction de transformation et de chargement,"rom edge devices and external systems into AWS S3 and structured storage.
+
+o Develop and optimize ETL/ELT workflows using AWS Glue, Lambda, and Kinesis for structured, semi-structured, and unstructured",baseline_lexicale_v2,description,etl,ETL,alternativeLabel,ESCO,candidat_lexical,1555,1558,1
+209VCCG,Data Engineer (H/F),modèles de données,http://data.europa.eu/esco/skill/fecf8a0d-62c4-4e71-9b03-0f4fc2ad7bf5,modèles de données,"er au choix des technologies et des outils (ETL/ELT, stockage, orchestration).
+-       Définir les modèles de données adaptés aux besoins analytiques.
+-       Concevoir et maintenir des pipelines d'ingestion et de tr",baseline_lexicale_v2,description,modeles de donnees,modèles de données,preferredLabel,ESCO,candidat_lexical,1559,1577,1
+215MPSB,DATA ANALYST - TEMPS PLEIN H/F,communication,http://data.europa.eu/esco/skill/15d76317-c71a-4fa2-aadc-2ecc34e627b7,communication,"ité à contrôler et s'auto contrôler
+Etre Rigoureux (Capacité à faire un travail sans faute)
+Bonne communication avec d'autres services
+Savoir planifier son temps
+Travailler vite et bien
+
+
+Vos avantages :
+",baseline_lexicale_v2,description,communication,communication,preferredLabel,ESCO,candidat_lexical,1564,1577,1
+215KQXC,Ingénieur Fullstack et IA (H/F),Animations,http://data.europa.eu/esco/skill/8afe68ff-b261-4fa8-ab25-bb30b0e5c292,graphiques animés,"au centre.
+
+Missions secondaires :
+- Participations à des salons, conférences, webinaires pro
+- Animations d'ateliers ou formations (selon profil)
+- Participations à des hackathons en équipe (selon disponi",baseline_lexicale_v2,description,animations,animations,alternativeLabel,ESCO,candidat_lexical,1578,1588,1
+4635079,Data scientist - recherche operationnelle  f/h (H/F),analyse de données,http://data.europa.eu/esco/skill/97bd1c21-66b2-4b7e-ad0f-e3cda590e378,analyse de données,"rs, et des aéroports. Cette initiative reflète l'ambition de Thales d'améliorer significativement l'analyse de données et la prise de décision dans des contextes critiques, en répondant à des exigences élevées de cyber",baseline_lexicale_v2,description,analyse de donnees,analyse de données,preferredLabel,ESCO,candidat_lexical,1588,1606,1
+215FDWN,"Data Scientist- Génomique, Single Cell & Transcriptomique Spatial (H/F)",Analyses de données,http://data.europa.eu/esco/skill/c5e8abde-d2ba-4e8e-a65e-720b71180666,données non structurées,"ation spatial / single-cell
+- Interaction avec données histologiques
+3. Génomique (secondaire)
+- Analyses de données WGS / WES / ciblées
+- Mapping / alignement des reads (BWA, Bowtie2, etc.)
+- Variant calling : SNP",baseline_lexicale_v2,description,analyses de donnees,analyses de données,alternativeLabel,ESCO,candidat_lexical,1595,1614,1
+215MPSB,DATA ANALYST - TEMPS PLEIN H/F,planifier,http://data.europa.eu/esco/skill/e49f4158-9d4c-425d-bf32-dfe89b19840a,planifier,"oureux (Capacité à faire un travail sans faute)
+Bonne communication avec d'autres services
+Savoir planifier son temps
+Travailler vite et bien
+
+
+Vos avantages :
+
+
+Rémunération fixe : à négocier selon l",baseline_lexicale_v2,description,planifier,planifier,preferredLabel,ESCO,candidat_lexical,1609,1618,1
+6907642,CARSAT Hauts de France - Data engineer (H/F),informatique,http://data.europa.eu/esco/skill/ddc3119d-1d6e-4324-9125-a3380d299ac5,technologie informatique,"sant et en développant des solutions techniques et organisationnelles ;
+Développer la coordination informatique et simplifier les échanges entre régimes de retraite de la sphère sociale.
+
+A ce titre la DSI s'e",baseline_lexicale_v2,description,informatique,informatique,alternativeLabel,ESCO,candidat_lexical,1610,1622,1
+6907642,CARSAT Hauts de France - Data engineer (H/F),informatique,http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787,informatique,"sant et en développant des solutions techniques et organisationnelles ;
+Développer la coordination informatique et simplifier les échanges entre régimes de retraite de la sphère sociale.
+
+A ce titre la DSI s'e",baseline_lexicale_v2,description,informatique,informatique,preferredLabel,ESCO,candidat_lexical,1610,1622,1
+215FNTV,Développeur Full Stack E-commerce - Spécialisation IA (H/F),analyse des données commerciales,http://data.europa.eu/esco/skill/98a1dec3-8138-4f46-a596-5e2a83b884b9,analyse des entreprises," des automatisations pour améliorer la productivité des équipes.
+- Exploiter l'IA pour faciliter l'analyse des données commerciales.
+- Tester et déployer de nouvelles applications IA adaptées aux besoins de l'entreprise.
+C. Optim",baseline_lexicale_v2,description,analyse des donnees commerciales,analyse des données commerciales,alternativeLabel,ESCO,candidat_lexical,1640,1672,1
+209VCCG,Data Engineer (H/F),bases de données,http://data.europa.eu/esco/skill/43ae58b9-5e56-4524-b45a-b422777a0576,base de données,"te, transformation, stockage).
+-       Automatiser les flux de données depuis différentes sources (bases de données, API, fichiers, outils métiers).
+-       Optimiser les performances des flux et des requêtes.
+-  ",baseline_lexicale_v2,description,bases de donnees,bases de données,alternativeLabel,ESCO,candidat_lexical,1808,1824,2
+6236514,AI Lead Engineer @ ETI française - Remote - F/H,gestion des coûts,http://data.europa.eu/esco/skill/7d35602d-bc94-4975-aa7c-f4e8e05ce8e0,gestion des coûts,"ns.
+- Industrialisation et fiabilité : Garantir la robustesse, la sécurité, la documentation et la gestion des coûts des solutions déployées en production (FinOps/MLOps)
+
+
+PROFIL
+Issu(e) d'une formation supérieur",baseline_lexicale_v2,description,gestion des couts,gestion des coûts,preferredLabel,ESCO,candidat_lexical,1849,1866,1
+215FNTV,Développeur Full Stack E-commerce - Spécialisation IA (H/F),référencement naturel,http://data.europa.eu/esco/skill/eda4d727-4374-49af-ace4-118c7c906835,optimisation des moteurs de recherche," performance commerciale
+- Améliorer le parcours d'achat et le taux de conversion.
+- Optimiser le référencement naturel (SEO).
+- Participer à l'amélioration de l'ergonomie du site (UX/UI).
+- Analyser les performances ",baseline_lexicale_v2,description,referencement naturel,référencement naturel,alternativeLabel,ESCO,candidat_lexical,1885,1906,1
+215FNTV,Développeur Full Stack E-commerce - Spécialisation IA (H/F),SEO,http://data.europa.eu/esco/skill/eda4d727-4374-49af-ace4-118c7c906835,optimisation des moteurs de recherche,"e
+- Améliorer le parcours d'achat et le taux de conversion.
+- Optimiser le référencement naturel (SEO).
+- Participer à l'amélioration de l'ergonomie du site (UX/UI).
+- Analyser les performances techn",baseline_lexicale_v2,description,seo,SEO,alternativeLabel,ESCO,candidat_lexical,1908,1911,2
+4635452,Sw engineer senior / tech lead - ia défense f/h (H/F),capteurs,http://data.europa.eu/esco/skill/70a7b3b3-31ef-4b29-a30f-bb7299dff39b,capteurs," Labs concentre ses efforts sur la recherche, CortAIx Sensors vise à l'intégration de l'IA dans les capteurs, et enfin CortAIx Factory qui vise à industrialiser des solutions d'IA avancées dans les systèmes d",baseline_lexicale_v2,description,capteurs,capteurs,preferredLabel,ESCO,candidat_lexical,1915,1923,1
+5133836,Compensation hr data analyst - f/h (H/F),Data Warehouse,http://data.europa.eu/esco/skill/3ec2e4d6-7000-4905-bf1a-c5b1679416de,entrepôt de données,"a stratégie RH fondée sur les données en utilisant les données extraites de Workday et, à terme, le Data Warehouse RH..
+
+Dans ce cadre vos principales missions seront :
+- Participer de manière proactive aux atel",baseline_lexicale_v2,description,data warehouse,data warehouse,alternativeLabel,ESCO,candidat_lexical,1927,1941,2
+215FDWN,"Data Scientist- Génomique, Single Cell & Transcriptomique Spatial (H/F)",statistiques,http://data.europa.eu/esco/skill/7ee4c2ea-b349-4bd2-81a3-ec31475d4833,statistiques,"iation GWAS
+- Contribution à l'interprétation biologique des variants
+4. Data Science et analyses statistiques
+- Analyses statistiques classiques pour les études cliniques et omiques (statistiques descriptives",baseline_lexicale_v2,description,statistiques,statistiques,preferredLabel,ESCO,candidat_lexical,1927,1939,4
+7748340,Tech Lead IA Junior (H/F),Résoudre les problèmes,http://data.europa.eu/esco/skill/adc6dc11-3376-467b-96c5-9b0a21edc869,résoudre les problèmes,"s développements ; 
+- Participer activement aux tests et à la validation des fonctionnalités ; 
+- Résoudre les problèmes techniques complexes rencontrés par l'équipe et apporter un support technique permanent ; 
+- Facil",baseline_lexicale_v2,description,resoudre les problemes,résoudre les problèmes,preferredLabel,ESCO,candidat_lexical,1948,1970,1
+215FNTV,Développeur Full Stack E-commerce - Spécialisation IA (H/F),ergonomie,http://data.europa.eu/esco/skill/fbdbed1c-442a-47b3-a26f-0e867d82bbea,ergonomie,"aux de conversion.
+- Optimiser le référencement naturel (SEO).
+- Participer à l'amélioration de l'ergonomie du site (UX/UI).
+- Analyser les performances techniques et commerciales.
+- Proposer des évolution",baseline_lexicale_v2,description,ergonomie,ergonomie,preferredLabel,ESCO,candidat_lexical,1950,1959,1
+215FNTV,Développeur Full Stack E-commerce - Spécialisation IA (H/F),UX,http://data.europa.eu/esco/skill/07dd856d-6141-48a7-a228-918f88494812,créer un prototype de solution en matière d’expérience utilisateur,"
+- Optimiser le référencement naturel (SEO).
+- Participer à l'amélioration de l'ergonomie du site (UX/UI).
+- Analyser les performances techniques et commerciales.
+- Proposer des évolutions permettant",baseline_lexicale_v2,description,UX,UX,alternativeLabel,ESCO,a_valider,1969,1971,1
+6236514,AI Lead Engineer @ ETI française - Remote - F/H,informatique,http://data.europa.eu/esco/skill/ddc3119d-1d6e-4324-9125-a3380d299ac5,technologie informatique,"solutions déployées en production (FinOps/MLOps)
+
+
+PROFIL
+Issu(e) d'une formation supérieure en informatique (Bac+5), vous justifiez d'au moins 3 ans d'expérience dans l'automatisation et le développement d'a",baseline_lexicale_v2,description,informatique,informatique,alternativeLabel,ESCO,candidat_lexical,1971,1983,1
+6236514,AI Lead Engineer @ ETI française - Remote - F/H,informatique,http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787,informatique,"solutions déployées en production (FinOps/MLOps)
+
+
+PROFIL
+Issu(e) d'une formation supérieure en informatique (Bac+5), vous justifiez d'au moins 3 ans d'expérience dans l'automatisation et le développement d'a",baseline_lexicale_v2,description,informatique,informatique,preferredLabel,ESCO,candidat_lexical,1971,1983,1
+213PYVN,Chargé(e) d'Approvisionnement & Data Analyst (H/F),Statistiques,http://data.europa.eu/esco/skill/7ee4c2ea-b349-4bd2-81a3-ec31475d4833,statistiques,"on cherche chez toi :
+
+- Formation & expérience :
+Bac +3 à Bac +5 en Supply Chain, Data Analyse, Statistiques, Gestion, Logistique ou équivalent.
+Une première expérience en approvisionnement, logistique, reta",baseline_lexicale_v2,description,statistiques,statistiques,preferredLabel,ESCO,candidat_lexical,2040,2052,1
+214YWWX,Alternance - Assistant(e) IA / BI (H/F),modèles de données,http://data.europa.eu/esco/skill/fecf8a0d-62c4-4e71-9b03-0f4fc2ad7bf5,modèles de données,"ower BI : modélisation DAX, data 
+refresh incrémental, optimisation des performances 
+- Créer les modèles de données et mettre en place des conventions de nommage et 
+standards BI 
+- Définir et instrumenter les KPI",baseline_lexicale_v2,description,modeles de donnees,modèles de données,preferredLabel,ESCO,candidat_lexical,2042,2060,1
+215MFVN,Business data analyst CDD (H/F),administration,http://data.europa.eu/esco/skill/6a609f8f-1451-4102-ad2d-62c5270e1237,service administratif,"ce d'environ 7 ans  à une fonction similaire, idéalement acquise au sein d'un service commercial ou administration des ventes ou contrôle de gestion commercial.
+
+Vous maîtrisez les outils et logiciels tels que Ex",baseline_lexicale_v2,description,administration,administration,alternativeLabel,ESCO,candidat_lexical,2047,2061,1
+7748340,Tech Lead IA Junior (H/F),communication,http://data.europa.eu/esco/skill/15d76317-c71a-4fa2-aadc-2ecc34e627b7,communication,"ues complexes rencontrés par l'équipe et apporter un support technique permanent ; 
+- Faciliter la communication entre les développeurs, les architectes, les équipes fonctionnelles et les partenaires, animer les ",baseline_lexicale_v2,description,communication,communication,preferredLabel,ESCO,candidat_lexical,2078,2091,1
+215FDWN,"Data Scientist- Génomique, Single Cell & Transcriptomique Spatial (H/F)",machine learning,http://data.europa.eu/esco/skill/3a2d5b45-56e4-4f5a-a55a-4a4a65afdc43,apprentissage automatique,"ques (statistiques descriptives, tests d'hypothèses, modèles de régression)
+- Méthodes avancées de machine learning pour la prédiction et la stratification (forêts aléatoires, gradient boosting, SVM, réseaux de neur",baseline_lexicale_v2,description,machine learning,machine learning,alias_complementaire,enrichissement_TER,candidat_lexical,2108,2124,2
+6907642,CARSAT Hauts de France - Data engineer (H/F),administration,http://data.europa.eu/esco/skill/6a609f8f-1451-4102-ad2d-62c5270e1237,service administratif,"» à travers la gestion des normes d'alimentation des référentiels, la gouvernance de la donnée et l'administration des référentiels et des nomenclatures. La valorisation de la donnée est portée par le pôle « Data F",baseline_lexicale_v2,description,administration,administration,alternativeLabel,ESCO,candidat_lexical,2111,2125,1
+4635079,Data scientist - recherche operationnelle  f/h (H/F),brevets,http://data.europa.eu/esco/skill/1349751e-dfb5-492e-89af-e7d9bd2546ac,brevets,"émiques, Thales s'impose comme un leader de l'IA dans les systèmes critiques, en tête des dépôts de brevets dans ce domaine en Europe. Cette démarche s'inscrit dans la vision à long terme de Thales pour une ",baseline_lexicale_v2,description,brevets,brevets,preferredLabel,ESCO,candidat_lexical,2124,2131,1
+4635452,Sw engineer senior / tech lead - ia défense f/h (H/F),analyse de données,http://data.europa.eu/esco/skill/97bd1c21-66b2-4b7e-ad0f-e3cda590e378,analyse de données,"rs, et des aéroports. Cette initiative reflète l'ambition de Thales d'améliorer significativement l'analyse de données et la prise de décision dans des contextes critiques, en répondant à des exigences élevées de cyber",baseline_lexicale_v2,description,analyse de donnees,analyse de données,preferredLabel,ESCO,candidat_lexical,2153,2171,1
+215MFVN,Business data analyst CDD (H/F),SQL,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,"
+
+Vous maîtrisez les outils et logiciels tels que Excel, Power BI, Power Query et une connaissance SQL serait un plus.
+
+Votre relationnel, votre rigueur, votre esprit analytique et votre optimisme, fo",baseline_lexicale_v2,description,sql,SQL,preferredLabel,ESCO,candidat_lexical,2208,2211,1
+4635079,Data scientist - recherche operationnelle  f/h (H/F),éthique,http://data.europa.eu/esco/skill/cef5c0f8-1e40-4c09-b6a7-aa7811849e5d,éthique,"e démarche s'inscrit dans la vision à long terme de Thales pour une IA transparente, explicable, et éthique, affirmant son rôle de pionnier dans le développement de solutions embarquables et sécurisées répon",baseline_lexicale_v2,description,ethique,éthique,preferredLabel,ESCO,candidat_lexical,2263,2270,1
+215MPSB,DATA ANALYST - TEMPS PLEIN H/F,électrique,http://data.europa.eu/esco/skill/c8ac1986-38fa-43b2-89dc-50a4beeb420e,électricité,"5km pour un trajet par jour (soit 110 km l'aller-retour)
+Chargement gratuit à des bornes pour vélo électrique, moto électrique et voiture électrique
+Convention de la métallurgie (prime d'ancienneté, jours d'a",baseline_lexicale_v2,description,electrique,électrique,alternativeLabel,ESCO,candidat_lexical,2308,2318,3
+6899741,Chef(fe) de projets data & data analyst confirmé(e) H/F,bases de données,http://data.europa.eu/esco/skill/43ae58b9-5e56-4524-b45a-b422777a0576,base de données, : exploiter et mettre à disposition les donnéesEn binôme avec l'autre data-analyst - Exploiter les bases de données et/ou analyser les résultats de manière critique afin de fournir des réponses aux demandes ponctuel,baseline_lexicale_v2,description,bases de donnees,bases de données,alternativeLabel,ESCO,candidat_lexical,2348,2364,1
+215MPSB,DATA ANALYST - TEMPS PLEIN H/F,métallurgie,http://data.europa.eu/esco/skill/5b0a8b4d-7c71-43b1-8e52-4c0cfacd7bbd,métallurgie," gratuit à des bornes pour vélo électrique, moto électrique et voiture électrique
+Convention de la métallurgie (prime d'ancienneté, jours d'ancienneté)
+Une prévoyance dont 43% de la cotisation est prise en cha",baseline_lexicale_v2,description,metallurgie,métallurgie,preferredLabel,ESCO,candidat_lexical,2376,2387,1
+215FDWN,"Data Scientist- Génomique, Single Cell & Transcriptomique Spatial (H/F)",publications scientifiques,http://data.europa.eu/esco/skill/74e49482-75e8-4637-bdb1-fff868d02f7a,littérature scientifique,"rkflows analytiques reproductibles
+5. Valorisation scientifique
+- Participation à la rédaction de publications scientifiques
+- Contribution aux projets institutionnels, nationaux et européens
+- Présentation des résultats e",baseline_lexicale_v2,description,publications scientifiques,publications scientifiques,alternativeLabel,ESCO,candidat_lexical,2422,2448,1
+213PYVN,Chargé(e) d'Approvisionnement & Data Analyst (H/F),SQL,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,"auration, logistique, retail.).
+Tu es à l'aise avec Excel, Google Sheets, Power BI, Looker Studio, SQL. Les tableaux de chiffres ne te font pas peur.
+Tu es rigoureux-se, organisé-e, et tu gardes ton sa",baseline_lexicale_v2,description,sql,SQL,preferredLabel,ESCO,candidat_lexical,2469,2472,1
+215FNTV,Développeur Full Stack E-commerce - Spécialisation IA (H/F),HTML5,http://data.europa.eu/esco/skill/8696aff0-18c0-4ba6-a4d0-9a21861b3e5e,standards du World Wide Web Consortium,"utilisation des outils IA.
+
+3. Compétences techniques recherchées
+Domaine Compétences
+Front-End HTML5, CSS3, JavaScript, React ou Vue.js
+Back-End PHP, Node.js ou Python
+E-commerce PrestaShop, Shopify",baseline_lexicale_v2,description,html5,HTML5,alternativeLabel,ESCO,candidat_lexical,2485,2490,1
+215FNTV,Développeur Full Stack E-commerce - Spécialisation IA (H/F),JavaScript,http://data.europa.eu/esco/skill/3cd569a2-4f88-4c1e-9995-8dce8c5e51a7,JavaScript,"es outils IA.
+
+3. Compétences techniques recherchées
+Domaine Compétences
+Front-End HTML5, CSS3, JavaScript, React ou Vue.js
+Back-End PHP, Node.js ou Python
+E-commerce PrestaShop, Shopify, WooCommerce ou M",baseline_lexicale_v2,description,javascript,JavaScript,preferredLabel,ESCO,candidat_lexical,2498,2508,1
+6236514,AI Lead Engineer @ ETI française - Remote - F/H,Python,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (programmation informatique)," (Azure AI, Claude) et l'écosystème Microsoft / Azure.
+- Développement & Intégration : Maîtrise de Python, SQL (BigQuery) et conception d'API REST. Des notions en Front-end (JS, HTML/CSS) sont appréciées p",baseline_lexicale_v2,description,python,Python,alias_complementaire,enrichissement_TER,candidat_lexical,2498,2504,1
+6236514,AI Lead Engineer @ ETI française - Remote - F/H,SQL,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,"AI, Claude) et l'écosystème Microsoft / Azure.
+- Développement & Intégration : Maîtrise de Python, SQL (BigQuery) et conception d'API REST. Des notions en Front-end (JS, HTML/CSS) sont appréciées pour l",baseline_lexicale_v2,description,sql,SQL,preferredLabel,ESCO,candidat_lexical,2506,2509,1
+214YWWX,Alternance - Assistant(e) IA / BI (H/F),pédagogie,http://data.europa.eu/esco/skill/a117f32c-662b-4dd9-b739-1230dd04cb60,pédagogie,"compagner les équipes dans la prise en main des outils IA et Power Platform : 
+formation, support, pédagogie 
+- Participer aux projets digitaux transverses (BI, automatisation, data) en lien avec la 
+DSI et",baseline_lexicale_v2,description,pedagogie,pédagogie,preferredLabel,ESCO,candidat_lexical,2517,2526,2
+8016677,Data Engineer PySpark - Data Factory - Services Financiers - Ile de France H/F,CI,http://data.europa.eu/esco/skill/2b9f4584-da2e-44e2-a2fb-4dd4fc64c1a2,circuits intégrés,"s ;
+- Le traitement de la donnée jusqu'à l'exposition au métier ;
+- La mise en place de la chaine CI/CD et de sa supervision ;
+- La veille technologie avec nos partenaires éditeurs et la mise en plac",baseline_lexicale_v2,description,CI,CI,alternativeLabel,ESCO,a_valider,2518,2520,1
+4635166,Principal data scientist h/f (H/F),mathématiques,http://data.europa.eu/esco/skill/4339176e-3acd-4f7f-a5d9-445bee3d23f2,mathématiques,"iron 10 ans d'expérience professionnelle en data science et IA
+Vous avez un bac+5 dans ce domaine (mathématiques appliquées, data science ou IA) 
+Un ""PhD"" serait un plus.
+Vous avez idéalement une expérience sig",baseline_lexicale_v2,description,mathematiques,mathématiques,preferredLabel,ESCO,candidat_lexical,2523,2536,1
+215FNTV,Développeur Full Stack E-commerce - Spécialisation IA (H/F),PHP,http://data.europa.eu/esco/skill/4350c38d-0fe9-4ca7-bab9-40ed7f72b04f,PHP,"ques recherchées
+Domaine Compétences
+Front-End HTML5, CSS3, JavaScript, React ou Vue.js
+Back-End PHP, Node.js ou Python
+E-commerce PrestaShop, Shopify, WooCommerce ou Magento
+Bases de données MySQL,",baseline_lexicale_v2,description,php,PHP,preferredLabel,ESCO,candidat_lexical,2536,2539,1
+215FNTV,Développeur Full Stack E-commerce - Spécialisation IA (H/F),Python,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (programmation informatique),"
+Domaine Compétences
+Front-End HTML5, CSS3, JavaScript, React ou Vue.js
+Back-End PHP, Node.js ou Python
+E-commerce PrestaShop, Shopify, WooCommerce ou Magento
+Bases de données MySQL, PostgreSQL
+Intell",baseline_lexicale_v2,description,python,Python,alias_complementaire,enrichissement_TER,candidat_lexical,2552,2558,1
+6236514,AI Lead Engineer @ ETI française - Remote - F/H,HTML,http://data.europa.eu/esco/skill/8696aff0-18c0-4ba6-a4d0-9a21861b3e5e,standards du World Wide Web Consortium,"ration : Maîtrise de Python, SQL (BigQuery) et conception d'API REST. Des notions en Front-end (JS, HTML/CSS) sont appréciées pour la création d'interfaces simples.
+Vos qualités humaines :
+- Pragmatisme",baseline_lexicale_v2,description,html,HTML,alternativeLabel,ESCO,candidat_lexical,2577,2581,1
+6236514,AI Lead Engineer @ ETI française - Remote - F/H,HTML,http://data.europa.eu/esco/skill/69bbd53f-fbb0-4476-b4b2-ef7844464e28,programmation web,"ration : Maîtrise de Python, SQL (BigQuery) et conception d'API REST. Des notions en Front-end (JS, HTML/CSS) sont appréciées pour la création d'interfaces simples.
+Vos qualités humaines :
+- Pragmatisme",baseline_lexicale_v2,description,html,HTML,alternativeLabel,ESCO,candidat_lexical,2577,2581,1
+6236514,AI Lead Engineer @ ETI française - Remote - F/H,CSS,http://data.europa.eu/esco/skill/e5d1f825-60ed-4bdd-872a-e748c387f777,CSS,"n : Maîtrise de Python, SQL (BigQuery) et conception d'API REST. Des notions en Front-end (JS, HTML/CSS) sont appréciées pour la création d'interfaces simples.
+Vos qualités humaines :
+- Pragmatisme & S",baseline_lexicale_v2,description,css,CSS,preferredLabel,ESCO,candidat_lexical,2582,2585,1
+6236514,AI Lead Engineer @ ETI française - Remote - F/H,CSS,http://data.europa.eu/esco/skill/8696aff0-18c0-4ba6-a4d0-9a21861b3e5e,standards du World Wide Web Consortium,"n : Maîtrise de Python, SQL (BigQuery) et conception d'API REST. Des notions en Front-end (JS, HTML/CSS) sont appréciées pour la création d'interfaces simples.
+Vos qualités humaines :
+- Pragmatisme & S",baseline_lexicale_v2,description,css,CSS,alternativeLabel,ESCO,candidat_lexical,2582,2585,1
+6236514,AI Lead Engineer @ ETI française - Remote - F/H,CSS,http://data.europa.eu/esco/skill/c2999f0c-eb37-4cdf-b9b0-82107b628794,langages des feuilles de style,"n : Maîtrise de Python, SQL (BigQuery) et conception d'API REST. Des notions en Front-end (JS, HTML/CSS) sont appréciées pour la création d'interfaces simples.
+Vos qualités humaines :
+- Pragmatisme & S",baseline_lexicale_v2,description,css,CSS,alternativeLabel,ESCO,candidat_lexical,2582,2585,1
+215FNTV,Développeur Full Stack E-commerce - Spécialisation IA (H/F),MySQL,http://data.europa.eu/esco/skill/4da171e5-779c-4983-a76f-91c16751e99f,MySQL,"nd PHP, Node.js ou Python
+E-commerce PrestaShop, Shopify, WooCommerce ou Magento
+Bases de données MySQL, PostgreSQL
+Intelligence Artificielle API LLM, OpenAI, Claude, Gemini
+Automatisation n8n, Make, Z",baseline_lexicale_v2,description,mysql,MySQL,preferredLabel,ESCO,candidat_lexical,2633,2638,1
+215FNTV,Développeur Full Stack E-commerce - Spécialisation IA (H/F),MySQL,http://data.europa.eu/esco/skill/ab1e97ed-2319-4293-a8b7-072d2648822f,systèmes de gestion de base de données,"nd PHP, Node.js ou Python
+E-commerce PrestaShop, Shopify, WooCommerce ou Magento
+Bases de données MySQL, PostgreSQL
+Intelligence Artificielle API LLM, OpenAI, Claude, Gemini
+Automatisation n8n, Make, Z",baseline_lexicale_v2,description,mysql,MySQL,alternativeLabel,ESCO,candidat_lexical,2633,2638,1
+215FNTV,Développeur Full Stack E-commerce - Spécialisation IA (H/F),PostgreSQL,http://data.europa.eu/esco/skill/a8d07b5a-c1a1-42c6-9d53-db9c7a2ca996,PostgreSQL," Node.js ou Python
+E-commerce PrestaShop, Shopify, WooCommerce ou Magento
+Bases de données MySQL, PostgreSQL
+Intelligence Artificielle API LLM, OpenAI, Claude, Gemini
+Automatisation n8n, Make, Zapier
+Intég",baseline_lexicale_v2,description,postgresql,PostgreSQL,preferredLabel,ESCO,candidat_lexical,2640,2650,1
+4635166,Principal data scientist h/f (H/F),gestion du trafic aérien,http://data.europa.eu/esco/skill/34330a42-eeb0-44c3-a41e-670e9b20c7c7,gestion du trafic aérien,"ata science ou IA) 
+Un ""PhD"" serait un plus.
+Vous avez idéalement une expérience significative en gestion du trafic aérien (ATM), à défaut en aéronautique ou dans des environnements à systèmes critiques/embarqués.
+Vous av",baseline_lexicale_v2,description,gestion du trafic aerien,gestion du trafic aérien,preferredLabel,ESCO,candidat_lexical,2650,2674,1
+4635079,Data scientist - recherche operationnelle  f/h (H/F),déploiement de solutions,http://data.europa.eu/esco/skill/1d86f05e-e9cc-40ce-99d8-2b21cc71b16b,déploiement de solutions,"t vous avez un minimum de 5 à 7 ans d'expérience pratique en IA, avec une solide expérience dans le déploiement de solutions Machine Learning
+
+- Vous faites preuve de motivation, d'autonomie et d'initiative 
+
+- Vous avez",baseline_lexicale_v2,description,deploiement de solutions,déploiement de solutions,preferredLabel,ESCO,candidat_lexical,2681,2705,1
+4635452,Sw engineer senior / tech lead - ia défense f/h (H/F),brevets,http://data.europa.eu/esco/skill/1349751e-dfb5-492e-89af-e7d9bd2546ac,brevets,"émiques, Thales s'impose comme un leader de l'IA dans les systèmes critiques, en tête des dépôts de brevets dans ce domaine en Europe. Cette démarche s'inscrit dans la vision à long terme de Thales pour une ",baseline_lexicale_v2,description,brevets,brevets,preferredLabel,ESCO,candidat_lexical,2689,2696,1
+4635079,Data scientist - recherche operationnelle  f/h (H/F),Machine Learning,http://data.europa.eu/esco/skill/3a2d5b45-56e4-4f5a-a55a-4a4a65afdc43,apprentissage automatique," 5 à 7 ans d'expérience pratique en IA, avec une solide expérience dans le déploiement de solutions Machine Learning
+
+- Vous faites preuve de motivation, d'autonomie et d'initiative 
+
+- Vous avez une expérience d",baseline_lexicale_v2,description,machine learning,machine learning,alias_complementaire,enrichissement_TER,candidat_lexical,2706,2722,3
+7748340,Tech Lead IA Junior (H/F),développement logiciel,http://data.europa.eu/esco/skill/925463a7-d51f-4d5b-9f79-4d28cf30acde,environnement de développement intégré,"ure des systèmes d'information, ou génie logiciel. 
+Expérience professionnelle de 3 ans minimum en développement logiciel assisté par l'IA, avec une expérience significative en conduite technique de projets. 
+* Framework",baseline_lexicale_v2,description,developpement logiciel,développement logiciel,alternativeLabel,ESCO,candidat_lexical,2719,2741,1
+209VCCG,Data Engineer (H/F),Assurer la cohérence,http://data.europa.eu/esco/skill/07889c08-7220-47c8-96f7-6068fbea00dc,normaliser les données," Développer et maintenir des rapports et tableaux de bord pour le suivi de la performance.
+-       Assurer la cohérence et la fiabilité des métriques utilisées.
+-       Travailler en étroite collaboration avec les équi",baseline_lexicale_v2,description,assurer la coherence,assurer la cohérence,alternativeLabel,ESCO,candidat_lexical,2735,2755,1
+6236514,AI Lead Engineer @ ETI française - Remote - F/H,Pédagogie,http://data.europa.eu/esco/skill/a117f32c-662b-4dd9-b739-1230dd04cb60,pédagogie,"agmatisme & Sensus du ROI : Vous savez concilier vision prospective et réalités opérationnelles.
+- Pédagogie & Leadership : Vous aimez guider une équipe et rendre des utilisateurs métiers autonomes sur des su",baseline_lexicale_v2,description,pedagogie,pédagogie,preferredLabel,ESCO,candidat_lexical,2772,2781,1
+8016677,Data Engineer PySpark - Data Factory - Services Financiers - Ile de France H/F,analyse de données,http://data.europa.eu/esco/skill/97bd1c21-66b2-4b7e-ad0f-e3cda590e378,analyse de données,"idéation pour nos clients.
+Qualifications
+Vous maitrisez un langage de programmation appliqué à l'analyse de données (Python principalement, SQL, Scala, R, Java), le traitement distribué de données (Spark, Pyspark , ",baseline_lexicale_v2,description,analyse de donnees,analyse de données,preferredLabel,ESCO,candidat_lexical,2793,2811,1
+215FNTV,Développeur Full Stack E-commerce - Spécialisation IA (H/F),Git,http://data.europa.eu/esco/skill/9d2e926f-53d9-41f5-98f3-19dfaa687f3f,outils de gestion de configuration logicielle,"Claude, Gemini
+Automatisation n8n, Make, Zapier
+Intégrations API REST, Webhooks, ERP, CRM
+Outils Git, Docker, environnements Cloud
+Performance SEO technique, Core Web Vitals, sécurité Web
+Une expéri",baseline_lexicale_v2,description,git,GIT,alternativeLabel,ESCO,candidat_lexical,2795,2798,1
+8016677,Data Engineer PySpark - Data Factory - Services Financiers - Ile de France H/F,Python,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (programmation informatique),"ients.
+Qualifications
+Vous maitrisez un langage de programmation appliqué à l'analyse de données (Python principalement, SQL, Scala, R, Java), le traitement distribué de données (Spark, Pyspark , Hadoop) ",baseline_lexicale_v2,description,python,Python,alias_complementaire,enrichissement_TER,candidat_lexical,2813,2819,1
+215FDWN,"Data Scientist- Génomique, Single Cell & Transcriptomique Spatial (H/F)",informatique,http://data.europa.eu/esco/skill/ddc3119d-1d6e-4324-9125-a3380d299ac5,technologie informatique,"PhD) avec une forte expérience en bio-informatiques et analyse de données OMICS ;
+Formation en bio-informatique, biologie computationnelle, génomique ou dans un domaine connexe ;
+Expérience en analyse de donnée",baseline_lexicale_v2,description,informatique,informatique,alternativeLabel,ESCO,candidat_lexical,2814,2826,1
+215FDWN,"Data Scientist- Génomique, Single Cell & Transcriptomique Spatial (H/F)",informatique,http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787,informatique,"PhD) avec une forte expérience en bio-informatiques et analyse de données OMICS ;
+Formation en bio-informatique, biologie computationnelle, génomique ou dans un domaine connexe ;
+Expérience en analyse de donnée",baseline_lexicale_v2,description,informatique,informatique,preferredLabel,ESCO,candidat_lexical,2814,2826,1
+215FDWN,"Data Scientist- Génomique, Single Cell & Transcriptomique Spatial (H/F)",biologie computationnelle,http://data.europa.eu/esco/skill/e464363b-8346-421d-9035-52118b76d8c8,biologie computationnelle,"forte expérience en bio-informatiques et analyse de données OMICS ;
+Formation en bio-informatique, biologie computationnelle, génomique ou dans un domaine connexe ;
+Expérience en analyse de données génomiques et transcripto",baseline_lexicale_v2,description,biologie computationnelle,biologie computationnelle,preferredLabel,ESCO,candidat_lexical,2828,2853,1
+4635452,Sw engineer senior / tech lead - ia défense f/h (H/F),éthique,http://data.europa.eu/esco/skill/cef5c0f8-1e40-4c09-b6a7-aa7811849e5d,éthique,"e démarche s'inscrit dans la vision à long terme de Thales pour une IA transparente, explicable, et éthique, affirmant son rôle de pionnier dans le développement de solutions embarquables et sécurisées répon",baseline_lexicale_v2,description,ethique,éthique,preferredLabel,ESCO,candidat_lexical,2828,2835,1
+215FDWN,"Data Scientist- Génomique, Single Cell & Transcriptomique Spatial (H/F)",biologie,http://data.europa.eu/esco/skill/9433da85-70fa-4a25-8f96-71fa59dd1989,biologie,"forte expérience en bio-informatiques et analyse de données OMICS ;
+Formation en bio-informatique, biologie computationnelle, génomique ou dans un domaine connexe ;
+Expérience en analyse de données génomiqu",baseline_lexicale_v2,description,biologie,biologie,preferredLabel,ESCO,candidat_lexical,2828,2836,1
+215FDWN,"Data Scientist- Génomique, Single Cell & Transcriptomique Spatial (H/F)",biologie,http://data.europa.eu/esco/skill/055192dc-f16c-4855-835d-19cac6ff20aa,sciences du vivant,"forte expérience en bio-informatiques et analyse de données OMICS ;
+Formation en bio-informatique, biologie computationnelle, génomique ou dans un domaine connexe ;
+Expérience en analyse de données génomiqu",baseline_lexicale_v2,description,biologie,biologie,alternativeLabel,ESCO,candidat_lexical,2828,2836,1
+8016677,Data Engineer PySpark - Data Factory - Services Financiers - Ile de France H/F,SQL,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,"
+Vous maitrisez un langage de programmation appliqué à l'analyse de données (Python principalement, SQL, Scala, R, Java), le traitement distribué de données (Spark, Pyspark , Hadoop) et un Framework de s",baseline_lexicale_v2,description,sql,SQL,preferredLabel,ESCO,candidat_lexical,2836,2839,1
+8016677,Data Engineer PySpark - Data Factory - Services Financiers - Ile de France H/F,Scala,http://data.europa.eu/esco/skill/ffddfc7c-a9dd-449f-9e96-882dc447c8b6,Scala," maitrisez un langage de programmation appliqué à l'analyse de données (Python principalement, SQL, Scala, R, Java), le traitement distribué de données (Spark, Pyspark , Hadoop) et un Framework de streamin",baseline_lexicale_v2,description,scala,Scala,preferredLabel,ESCO,candidat_lexical,2841,2846,1
+8016677,Data Engineer PySpark - Data Factory - Services Financiers - Ile de France H/F,R,http://data.europa.eu/esco/skill/51586df8-1c46-4b47-8583-773cb63bf00b,R,"sez un langage de programmation appliqué à l'analyse de données (Python principalement, SQL, Scala, R, Java), le traitement distribué de données (Spark, Pyspark , Hadoop) et un Framework de streaming d",baseline_lexicale_v2,description,R,R,preferredLabel,ESCO,soutenu_par_regles,2848,2849,1
+214YWWX,Alternance - Assistant(e) IA / BI (H/F),informatique,http://data.europa.eu/esco/skill/ddc3119d-1d6e-4324-9125-a3380d299ac5,technologie informatique,"éployé 
+
+
+PROFIL RECHERCHÉ 
+- Formation : étudiant(e) Bac+3 à Bac+5 en Data, BI, IA, digital ou informatique 
+- Une première expérience (stage ou alternance) en automatisation, BI ou data 
+engineering est u",baseline_lexicale_v2,description,informatique,informatique,alternativeLabel,ESCO,candidat_lexical,2854,2866,1
+214YWWX,Alternance - Assistant(e) IA / BI (H/F),informatique,http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787,informatique,"éployé 
+
+
+PROFIL RECHERCHÉ 
+- Formation : étudiant(e) Bac+3 à Bac+5 en Data, BI, IA, digital ou informatique 
+- Une première expérience (stage ou alternance) en automatisation, BI ou data 
+engineering est u",baseline_lexicale_v2,description,informatique,informatique,preferredLabel,ESCO,candidat_lexical,2854,2866,1
+8423962,Contrôleur Financier(e) & Data Analyst (H/F),politique,http://data.europa.eu/esco/skill/3cbe8b8d-69ba-4faa-9a7c-4cb95769df88,politique,"e, Refacturation Interne & Opérations transverses
+
+- Refacturation : Garantir la pertinence de la politique de refacturation interne multi-entités. Mettre à jour la documentation, produire les éléments chiff",baseline_lexicale_v2,description,politique,politique,preferredLabel,ESCO,candidat_lexical,2876,2885,2
+8016677,Data Engineer PySpark - Data Factory - Services Financiers - Ile de France H/F,Spark,http://data.europa.eu/esco/skill/af7ae54f-4649-4c16-87c7-59ba41d4d57f,SPARK,"nalyse de données (Python principalement, SQL, Scala, R, Java), le traitement distribué de données (Spark, Pyspark , Hadoop) et un Framework de streaming de données (Kafka, RabbitMQ, etc.)
+Vous souhaitez ",baseline_lexicale_v2,description,spark,SPARK,preferredLabel,ESCO,candidat_lexical,2894,2899,1
+7748340,Tech Lead IA Junior (H/F),TypeScript,http://data.europa.eu/esco/skill/867137fb-ff1b-4ca3-99f3-cb6969aa2c68,TypeScript,"nique de projets. 
+* Frameworks et outils de développement fullstack modernes (Spring Boot, React, TypeScript) 
+* Langages de programmation : Java, TypeScript 
+* Bases de données et intégration : SQL Server,",baseline_lexicale_v2,description,typescript,TypeScript,preferredLabel,ESCO,candidat_lexical,2910,2920,2
+8016677,Data Engineer PySpark - Data Factory - Services Financiers - Ile de France H/F,Hadoop,http://data.europa.eu/esco/skill/e46291c7-52b9-4174-bd59-178884861038,Hadoop," (Python principalement, SQL, Scala, R, Java), le traitement distribué de données (Spark, Pyspark , Hadoop) et un Framework de streaming de données (Kafka, RabbitMQ, etc.)
+Vous souhaitez évoluer vers un mo",baseline_lexicale_v2,description,hadoop,Hadoop,preferredLabel,ESCO,candidat_lexical,2911,2917,1
+7748340,Tech Lead IA Junior (H/F),Bases de données,http://data.europa.eu/esco/skill/43ae58b9-5e56-4524-b45a-b422777a0576,base de données,"tack modernes (Spring Boot, React, TypeScript) 
+* Langages de programmation : Java, TypeScript 
+* Bases de données et intégration : SQL Server, Liquibase, Kafka 
+* Maîtrise des architectures micro-services et des ",baseline_lexicale_v2,description,bases de donnees,bases de données,alternativeLabel,ESCO,candidat_lexical,2975,2991,1
+8423962,Contrôleur Financier(e) & Data Analyst (H/F),communiquer,http://data.europa.eu/esco/skill/15d76317-c71a-4fa2-aadc-2ecc34e627b7,communication,"nterne multi-entités. Mettre à jour la documentation, produire les éléments chiffrés chaque mois et communiquer les informations en temps et en heure pour les clôtures.
+
+- Cash : Collaborer à la création d'éta",baseline_lexicale_v2,description,communiquer,communiquer,alternativeLabel,ESCO,candidat_lexical,3004,3015,1
+7748340,Tech Lead IA Junior (H/F),SQL Server,http://data.europa.eu/esco/skill/c062bab3-3ea0-4291-9220-a2d8fef4bead,SQL Server," TypeScript) 
+* Langages de programmation : Java, TypeScript 
+* Bases de données et intégration : SQL Server, Liquibase, Kafka 
+* Maîtrise des architectures micro-services et des environnements conteneurisés",baseline_lexicale_v2,description,sql server,SQL Server,preferredLabel,ESCO,candidat_lexical,3009,3019,1
+7748340,Tech Lead IA Junior (H/F),SQL,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL," TypeScript) 
+* Langages de programmation : Java, TypeScript 
+* Bases de données et intégration : SQL Server, Liquibase, Kafka 
+* Maîtrise des architectures micro-services et des environnements conten",baseline_lexicale_v2,description,sql,SQL,preferredLabel,ESCO,candidat_lexical,3009,3012,1
+214YWWX,Alternance - Assistant(e) IA / BI (H/F),logique,http://data.europa.eu/esco/skill/294cf13e-4fdf-4cb8-bb6b-31b9da7f4819,logique,"n automatisation, BI ou data 
+engineering est un plus 
+- Forte capacité d'apprentissage, rigueur, logique et sens du détail 
+- Autonomie, organisation et espérit d'initiative : vous savez avancer seul(e) ",baseline_lexicale_v2,description,logique,logique,preferredLabel,ESCO,candidat_lexical,3018,3025,1
+215FNTV,Développeur Full Stack E-commerce - Spécialisation IA (H/F),informatique,http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787,informatique,"ment E-commerce constituera un atout déterminant.
+
+4. Profil recherché
+- Formation supérieure en informatique ou développement Web (Bac +3 à Bac +5), ou expérience équivalente.
+- Expérience professionnelle de",baseline_lexicale_v2,description,informatique,informatique,preferredLabel,ESCO,candidat_lexical,3061,3073,1
+215FNTV,Développeur Full Stack E-commerce - Spécialisation IA (H/F),informatique,http://data.europa.eu/esco/skill/ddc3119d-1d6e-4324-9125-a3380d299ac5,technologie informatique,"ment E-commerce constituera un atout déterminant.
+
+4. Profil recherché
+- Formation supérieure en informatique ou développement Web (Bac +3 à Bac +5), ou expérience équivalente.
+- Expérience professionnelle de",baseline_lexicale_v2,description,informatique,informatique,alternativeLabel,ESCO,candidat_lexical,3061,3073,1
+5133836,Compensation hr data analyst - f/h (H/F),modèles de données,http://data.europa.eu/esco/skill/fecf8a0d-62c4-4e71-9b03-0f4fc2ad7bf5,modèles de données,"nées sensibles)
+
+Votre profil :
+- Esprit d'analyse et capacité à traduire les besoins métiers en modèles de données.
+- Maîtrise avancée de Power BI, incluant une expertise en DAX, une bonne connaissance du langage ",baseline_lexicale_v2,description,modeles de donnees,modèles de données,preferredLabel,ESCO,candidat_lexical,3081,3099,1
+4635166,Principal data scientist h/f (H/F),machine learning,http://data.europa.eu/esco/skill/3a2d5b45-56e4-4f5a-a55a-4a4a65afdc43,apprentissage automatique,"agir avec des équipes produits, des utilisateurs et l'ingénierie.
+Vous maîtrisez les techniques de machine learning et deep learning, ainsi que les outils data science courants (Python, frameworks ML).
+Vous savez c",baseline_lexicale_v2,description,machine learning,machine learning,alias_complementaire,enrichissement_TER,candidat_lexical,3110,3126,1
+7748340,Tech Lead IA Junior (H/F),DevOps,http://data.europa.eu/esco/skill/f0de4973-0a70-4644-8fd4-3a97080476f4,DevOps,"vices et des environnements conteneurisés (Docker, Kubernetes) 
+* Méthodologies Agile et pratiques DevOps 
+* Outils d'observabilité et de supervision (ex. Dynatrace) 
+* Tests automatisés, intégration con",baseline_lexicale_v2,description,devops,DevOps,preferredLabel,ESCO,candidat_lexical,3178,3184,1
+4635166,Principal data scientist h/f (H/F),Python,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (programmation informatique),"ez les techniques de machine learning et deep learning, ainsi que les outils data science courants (Python, frameworks ML).
+Vous savez concevoir et déployer des modèles en environnement de production (MLOp",baseline_lexicale_v2,description,python,Python,alias_complementaire,enrichissement_TER,candidat_lexical,3189,3195,1
+8016677,Data Engineer PySpark - Data Factory - Services Financiers - Ile de France H/F,Scrum,http://data.europa.eu/esco/skill/bec4359e-cb92-468f-a997-8fb28e32fba9,méthodes de gestion de projets TIC,"ieux(se) et passionné(e) et vous avez le sens du travail en équipe dans une organisation Agile type Scrum ou SAFE
+Vous accordez une importance particulière au développement de vos compétences sur plusieur",baseline_lexicale_v2,description,scrum,scrum,alternativeLabel,ESCO,candidat_lexical,3200,3205,1
+209VCCG,Data Engineer (H/F),informatique,http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787,informatique,"tion avec les équipes métiers et techniques.
+
+VOTRE PROFIL
+Issu(e) d'une formation supérieure en informatique ou en data (Bac+5), vous justifiez d'une expérience d'au moins 3 ans sur des problématiques liées à",baseline_lexicale_v2,description,informatique,informatique,preferredLabel,ESCO,candidat_lexical,3322,3334,1
+209VCCG,Data Engineer (H/F),informatique,http://data.europa.eu/esco/skill/ddc3119d-1d6e-4324-9125-a3380d299ac5,technologie informatique,"tion avec les équipes métiers et techniques.
+
+VOTRE PROFIL
+Issu(e) d'une formation supérieure en informatique ou en data (Bac+5), vous justifiez d'une expérience d'au moins 3 ans sur des problématiques liées à",baseline_lexicale_v2,description,informatique,informatique,alternativeLabel,ESCO,candidat_lexical,3322,3334,1
+4635452,Sw engineer senior / tech lead - ia défense f/h (H/F),algorithmes,http://data.europa.eu/esco/skill/54924a2c-daca-40d3-9716-4b38ceb04f38,algorithmes,"exigeants.
+
+- Vous avez une expérience de mise en place de solutions bout en bout, embarquant des algorithmes complexes ou de l'IA, depuis la collecte de la donnée jusqu'à la mise en production de la solution.",baseline_lexicale_v2,description,algorithmes,algorithmes,preferredLabel,ESCO,candidat_lexical,3357,3368,1
+5133836,Compensation hr data analyst - f/h (H/F),anglais,http://data.europa.eu/esco/skill/6d3edede-8951-4621-a835-e04323300fa0,anglais,"nce des Business Objects pour structurer, organiser et catégoriser les données RH.
+- Maîtrise de l'anglais et à l'aise dans un environnement international et multiculturel.
+- Expérience avec des applicatio",baseline_lexicale_v2,description,anglais,anglais,preferredLabel,ESCO,candidat_lexical,3363,3370,1
+214YWWX,Alternance - Assistant(e) IA / BI (H/F),SQL,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,"NIQUES 
+- Power Automate - niveau confirmé ou fort potentiel 
+- Power BI - modélisation & DAX 
+- SQL - un plus 
+- Notions d'API et intégrations inter-systèmes 
+- IA / LLM - Copilot Studio, agents IA",baseline_lexicale_v2,description,sql,SQL,preferredLabel,ESCO,candidat_lexical,3425,3428,1
+215FDWN,"Data Scientist- Génomique, Single Cell & Transcriptomique Spatial (H/F)",R,http://data.europa.eu/esco/skill/51586df8-1c46-4b47-8583-773cb63bf00b,R,"iens, bio-informaticiens et data scientists.
+
+
+Compétences et qualités
+- Excellente maîtrise de R et/ou Python.
+- Expertise en Single-Cell : 
+Seurat, Scanpy, SingleCellExperiment
+Monocle, Slings",baseline_lexicale_v2,description,R,R,preferredLabel,ESCO,soutenu_par_regles,3471,3472,1
+215FDWN,"Data Scientist- Génomique, Single Cell & Transcriptomique Spatial (H/F)",Python,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (programmation informatique),"o-informaticiens et data scientists.
+
+
+Compétences et qualités
+- Excellente maîtrise de R et/ou Python.
+- Expertise en Single-Cell : 
+Seurat, Scanpy, SingleCellExperiment
+Monocle, Slingshot, CellChat",baseline_lexicale_v2,description,python,Python,alias_complementaire,enrichissement_TER,candidat_lexical,3479,3485,1
+209VCCG,Data Engineer (H/F),Python,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (programmation informatique),"s problématiques liées à la gestion et à l'architecture des données.
+Vos compétences :
+Langages : Python, Java, PowerShell
+Bases de données et SGBD : PostgreSQL, Oracle
+Connaissance du concept d'ETL
+Da",baseline_lexicale_v2,description,python,Python,alias_complementaire,enrichissement_TER,candidat_lexical,3510,3516,1
+214YWWX,Alternance - Assistant(e) IA / BI (H/F),Python,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (programmation informatique)," Notions d'API et intégrations inter-systèmes 
+- IA / LLM - Copilot Studio, agents IA 
+- Bases en Python appréciées 
+- Compréhension ERP / Supply Chain 
+
+
+Pourquoi nous rejoindre ? 
+- Contrat d'appre",baseline_lexicale_v2,description,python,Python,alias_complementaire,enrichissement_TER,candidat_lexical,3542,3548,1
+209VCCG,Data Engineer (H/F),SGBD,http://data.europa.eu/esco/skill/ab1e97ed-2319-4293-a8b7-072d2648822f,systèmes de gestion de base de données,"hitecture des données.
+Vos compétences :
+Langages : Python, Java, PowerShell
+Bases de données et SGBD : PostgreSQL, Oracle
+Connaissance du concept d'ETL
+Dataviz : Power BI, BusinessObjects, Qlik Sens",baseline_lexicale_v2,description,sgbd,SGBD,alternativeLabel,ESCO,candidat_lexical,3556,3560,1
+209VCCG,Data Engineer (H/F),PostgreSQL,http://data.europa.eu/esco/skill/a8d07b5a-c1a1-42c6-9d53-db9c7a2ca996,PostgreSQL,"re des données.
+Vos compétences :
+Langages : Python, Java, PowerShell
+Bases de données et SGBD : PostgreSQL, Oracle
+Connaissance du concept d'ETL
+Dataviz : Power BI, BusinessObjects, Qlik Sense
+Data wareh",baseline_lexicale_v2,description,postgresql,PostgreSQL,preferredLabel,ESCO,candidat_lexical,3563,3573,1
+209VCCG,Data Engineer (H/F),Oracle,http://data.europa.eu/esco/skill/ab1e97ed-2319-4293-a8b7-072d2648822f,systèmes de gestion de base de données,"es.
+Vos compétences :
+Langages : Python, Java, PowerShell
+Bases de données et SGBD : PostgreSQL, Oracle
+Connaissance du concept d'ETL
+Dataviz : Power BI, BusinessObjects, Qlik Sense
+Data warehouse / s",baseline_lexicale_v2,description,oracle,Oracle,alternativeLabel,ESCO,candidat_lexical,3575,3581,1
+5133836,Compensation hr data analyst - f/h (H/F),communiquer,http://data.europa.eu/esco/skill/15d76317-c71a-4fa2-aadc-2ecc34e627b7,communication,"Par ailleurs vous avez une bonne :
+- Compréhension des processus RH.
+- Capacité à collaborer et à communiquer avec des profils fonctionnels (RH) et techniques (IS/IT).
+- Connaissance du langage Python pour la",baseline_lexicale_v2,description,communiquer,communiquer,alternativeLabel,ESCO,candidat_lexical,3616,3627,1
+4635079,Data scientist - recherche operationnelle  f/h (H/F),statistiques,http://data.europa.eu/esco/skill/7ee4c2ea-b349-4bd2-81a3-ec31475d4833,statistiques,"ématiques inhérentes à la mise en production de telles solutions innovantes
+
+- Vous maitrisez les statistiques, le ML et/ou le DL
+
+- Vous avez une écoute développée et une communication fluide et claire, ains",baseline_lexicale_v2,description,statistiques,statistiques,preferredLabel,ESCO,candidat_lexical,3627,3639,1
+4635079,Data scientist - recherche operationnelle  f/h (H/F),communication,http://data.europa.eu/esco/skill/15d76317-c71a-4fa2-aadc-2ecc34e627b7,communication,"
+
+- Vous maitrisez les statistiques, le ML et/ou le DL
+
+- Vous avez une écoute développée et une communication fluide et claire, ainsi, vous êtes à l'aise pour vous exprimer et convaincre sur les objectifs, la ",baseline_lexicale_v2,description,communication,communication,preferredLabel,ESCO,candidat_lexical,3703,3716,1
+8423962,Contrôleur Financier(e) & Data Analyst (H/F),SaaS,http://data.europa.eu/esco/skill/83218cac-3599-417e-93d2-26013cdccd98,modélisation orientée services,"un poste similaire alliant contrôle de gestion et forte dimension BI, idéalement dans le secteur du SaaS ou en environnement international multi-filiales.
+
+Compétences Techniques
+
+- Outils BI : Maîtri",baseline_lexicale_v2,description,saas,saas,alternativeLabel,ESCO,candidat_lexical,3704,3708,1
+5133836,Compensation hr data analyst - f/h (H/F),Python,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (programmation informatique)," à communiquer avec des profils fonctionnels (RH) et techniques (IS/IT).
+- Connaissance du langage Python pour la transformation et l'automatisation des données.
+- Connaissance des environnements de type ",baseline_lexicale_v2,description,python,Python,alias_complementaire,enrichissement_TER,candidat_lexical,3713,3719,1
+209VCCG,Data Engineer (H/F),Git,http://data.europa.eu/esco/skill/9d2e926f-53d9-41f5-98f3-19dfaa687f3f,outils de gestion de configuration logicielle,"ower BI, BusinessObjects, Qlik Sense
+Data warehouse / stockage : BigQuery, Snowflake
+Versioning : Git
+Systèmes d'exploitation : OS Linux, Windows
+
+La connaissance de plateforme docker est un plus (c",baseline_lexicale_v2,description,git,GIT,alternativeLabel,ESCO,candidat_lexical,3725,3728,1
+214YWWX,Alternance - Assistant(e) IA / BI (H/F),Paris,http://data.europa.eu/esco/skill/2cc75284-f385-42d6-9b70-8262bc6c603a,paris,"age uniquement 
+- Durée du contrat : 1 an 
+- Début de contrat : Septembre 2026 
+- Localisation : Paris 8e (St-Augustin / St-Lazare)",baseline_lexicale_v2,description,paris,paris,preferredLabel,ESCO,candidat_lexical,3753,3758,1
+6907642,CARSAT Hauts de France - Data engineer (H/F),analyse de données,http://data.europa.eu/esco/skill/97bd1c21-66b2-4b7e-ad0f-e3cda590e378,analyse de données,"s.
+Contribuer à l'avancée des travaux du socle technique (Framework, outillage de restitution ou d'analyse de données : DataViz & Data Science, CI/CD).
+Identifier les risques techniques et proposer des plans de reméd",baseline_lexicale_v2,description,analyse de donnees,analyse de données,preferredLabel,ESCO,candidat_lexical,3806,3824,1
+6907642,CARSAT Hauts de France - Data engineer (H/F),CI,http://data.europa.eu/esco/skill/2b9f4584-da2e-44e2-a2fb-4dd4fc64c1a2,circuits intégrés,"le technique (Framework, outillage de restitution ou d'analyse de données : DataViz & Data Science, CI/CD).
+Identifier les risques techniques et proposer des plans de remédiation.
+Participer à l'estim",baseline_lexicale_v2,description,CI,CI,alternativeLabel,ESCO,a_valider,3851,3853,2
+215FDWN,"Data Scientist- Génomique, Single Cell & Transcriptomique Spatial (H/F)",anglais,http://data.europa.eu/esco/skill/6d3edede-8951-4621-a835-e04323300fa0,anglais,"x / HPC appréciés
+
+Autonomie, rigueur scientifique, esprit collaboratif et maîtrise courante de l'anglais scientifique.",baseline_lexicale_v2,description,anglais,anglais,preferredLabel,ESCO,candidat_lexical,3897,3904,1
+4635452,Sw engineer senior / tech lead - ia défense f/h (H/F),TypeScript,http://data.europa.eu/esco/skill/867137fb-ff1b-4ca3-99f3-cb6969aa2c68,TypeScript,"ience d'au moins 5 ans avec Java et Spring Framework
+
+- Vous possédez de solides connaissances en TypeScript, NodeJS, React, Kotlin et/ou Python.
+
+- Vous avez une expérience solide avec SQL, les bases de do",baseline_lexicale_v2,description,typescript,TypeScript,preferredLabel,ESCO,candidat_lexical,3974,3984,1
+4635452,Sw engineer senior / tech lead - ia défense f/h (H/F),Python,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (programmation informatique),"ng Framework
+
+- Vous possédez de solides connaissances en TypeScript, NodeJS, React, Kotlin et/ou Python.
+
+- Vous avez une expérience solide avec SQL, les bases de données relationnelles et noSQL.
+
+- ",baseline_lexicale_v2,description,python,Python,alias_complementaire,enrichissement_TER,candidat_lexical,4014,4020,1
+4635079,Data scientist - recherche operationnelle  f/h (H/F),Python,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (programmation informatique),"es ML, DL
+
+- Maîtrise des principaux frameworks (TensorFlow, PyTorch)
+
+- Solide connaissance de Python (Java, Spark, Scala sont un plus)
+
+- Expérience dans 
+
+",baseline_lexicale_v2,description,python,Python,alias_complementaire,enrichissement_TER,candidat_lexical,4059,4065,1
+4635452,Sw engineer senior / tech lead - ia défense f/h (H/F),SQL,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,"sances en TypeScript, NodeJS, React, Kotlin et/ou Python.
+
+- Vous avez une expérience solide avec SQL, les bases de données relationnelles et noSQL.
+
+- Vous avez des 
+
+",baseline_lexicale_v2,description,sql,SQL,preferredLabel,ESCO,candidat_lexical,4064,4067,1
+4635079,Data scientist - recherche operationnelle  f/h (H/F),Spark,http://data.europa.eu/esco/skill/af7ae54f-4649-4c16-87c7-59ba41d4d57f,SPARK," Maîtrise des principaux frameworks (TensorFlow, PyTorch)
+
+- Solide connaissance de Python (Java, Spark, Scala sont un plus)
+
+- Expérience dans 
+
+",baseline_lexicale_v2,description,spark,SPARK,preferredLabel,ESCO,candidat_lexical,4073,4078,1
+4635452,Sw engineer senior / tech lead - ia défense f/h (H/F),bases de données,http://data.europa.eu/esco/skill/43ae58b9-5e56-4524-b45a-b422777a0576,base de données," TypeScript, NodeJS, React, Kotlin et/ou Python.
+
+- Vous avez une expérience solide avec SQL, les bases de données relationnelles et noSQL.
+
+- Vous avez des 
+
+",baseline_lexicale_v2,description,bases de donnees,bases de données,alternativeLabel,ESCO,candidat_lexical,4073,4089,1
+4635079,Data scientist - recherche operationnelle  f/h (H/F),Scala,http://data.europa.eu/esco/skill/ffddfc7c-a9dd-449f-9e96-882dc447c8b6,Scala,"se des principaux frameworks (TensorFlow, PyTorch)
+
+- Solide connaissance de Python (Java, Spark, Scala sont un plus)
+
+- Expérience dans 
+
+",baseline_lexicale_v2,description,scala,Scala,preferredLabel,ESCO,candidat_lexical,4080,4085,1
+4635452,Sw engineer senior / tech lead - ia défense f/h (H/F),noSQL,http://data.europa.eu/esco/skill/76ef6ed3-1658-4a1a-9593-204d799c6d0c,NoSQL,"et/ou Python.
+
+- Vous avez une expérience solide avec SQL, les bases de données relationnelles et noSQL.
+
+- Vous avez des 
+
+",baseline_lexicale_v2,description,nosql,NoSQL,preferredLabel,ESCO,candidat_lexical,4108,4113,1
+8423962,Contrôleur Financier(e) & Data Analyst (H/F),Anglais,http://data.europa.eu/esco/skill/6d3edede-8951-4621-a835-e04323300fa0,anglais,"(ex. Business Central) et des outils d'automatisation (Zapier, IA) est un vrai plus.
+
+- Langues : Anglais opérationnel obligatoire (échanges réguliers avec les filiales européennes).
+
+Savoir-être & Postu",baseline_lexicale_v2,description,anglais,anglais,preferredLabel,ESCO,candidat_lexical,4134,4141,1
+8016677,Data Engineer PySpark - Data Factory - Services Financiers - Ile de France H/F,passerelles,http://data.europa.eu/esco/skill/f9e788df-d68a-4f92-92c7-80e135fc35ff,équipement d’interconnexion réseau,"ividualisé avec un mentor.
+Des opportunités de carrières multiples : plus de 50 métiers, autant de passerelles à imaginer ensemble.
+Plusieurs centaines de formations accessibles en toute autonomie depuis l'app",baseline_lexicale_v2,description,passerelles,passerelles,alternativeLabel,ESCO,candidat_lexical,4147,4158,1
+6907642,CARSAT Hauts de France - Data engineer (H/F),PostgreSQL,http://data.europa.eu/esco/skill/a8d07b5a-c1a1-42c6-9d53-db9c7a2ca996,PostgreSQL,"des performances et de la qualité des données.
+Maîtrise des bases de données relation elles : SMP (PostgreSQL) et MPP (Massivement parallèles type Teradata).
+Maîtrise des outils ETL / ELT : Talend, DBT, .
+Ma",baseline_lexicale_v2,description,postgresql,PostgreSQL,preferredLabel,ESCO,candidat_lexical,4497,4507,1
+6907642,CARSAT Hauts de France - Data engineer (H/F),ETL,http://data.europa.eu/esco/skill/9d0d89be-bffa-4393-b6f6-8d05bea49051,outils d’extraction de transformation et de chargement,"lation elles : SMP (PostgreSQL) et MPP (Massivement parallèles type Teradata).
+Maîtrise des outils ETL / ELT : Talend, DBT, .
+Maîtrise des outils DataViz : Power BI, SAP BO
+Expertise en langage SQL
+M",baseline_lexicale_v2,description,etl,ETL,alternativeLabel,ESCO,candidat_lexical,4577,4580,1
+8423962,Contrôleur Financier(e) & Data Analyst (H/F),Pédagogie,http://data.europa.eu/esco/skill/a117f32c-662b-4dd9-b739-1230dd04cb60,pédagogie,"e assumée, forte prise d'initiative et capacité à proposer des solutions.
+
+- Esprit de synthèse & Pédagogie : Capacité à rendre intelligibles des jeux de données complexes pour faciliter la prise de décision",baseline_lexicale_v2,description,pedagogie,pédagogie,preferredLabel,ESCO,candidat_lexical,4641,4650,1
+6907642,CARSAT Hauts de France - Data engineer (H/F),SQL,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,"ls ETL / ELT : Talend, DBT, .
+Maîtrise des outils DataViz : Power BI, SAP BO
+Expertise en langage SQL
+Maîtrise de la programmation orientée objet (POO) et connaissance du langage Python
+Maîtrise des ",baseline_lexicale_v2,description,sql,SQL,preferredLabel,ESCO,candidat_lexical,4674,4677,1
+6907642,CARSAT Hauts de France - Data engineer (H/F),programmation orientée objet,http://data.europa.eu/esco/skill/5be3d306-6cf1-4b49-aa1d-01651dd4ba4c,modélisation orientée objet,"d, DBT, .
+Maîtrise des outils DataViz : Power BI, SAP BO
+Expertise en langage SQL
+Maîtrise de la programmation orientée objet (POO) et connaissance du langage Python
+Maîtrise des outils de versioning : GIT
+Connaissance d'ou",baseline_lexicale_v2,description,programmation orientee objet,programmation orientée objet,alternativeLabel,ESCO,candidat_lexical,4694,4722,1
+6907642,CARSAT Hauts de France - Data engineer (H/F),POO,http://data.europa.eu/esco/skill/5be3d306-6cf1-4b49-aa1d-01651dd4ba4c,modélisation orientée objet," DataViz : Power BI, SAP BO
+Expertise en langage SQL
+Maîtrise de la programmation orientée objet (POO) et connaissance du langage Python
+Maîtrise des outils de versioning : GIT
+Connaissance d'outils ",baseline_lexicale_v2,description,poo,POO,alternativeLabel,ESCO,candidat_lexical,4724,4727,1
+6907642,CARSAT Hauts de France - Data engineer (H/F),Python,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (programmation informatique),"ertise en langage SQL
+Maîtrise de la programmation orientée objet (POO) et connaissance du langage Python
+Maîtrise des outils de versioning : GIT
+Connaissance d'outils d'intégration et le déploiement con",baseline_lexicale_v2,description,python,Python,alias_complementaire,enrichissement_TER,candidat_lexical,4756,4762,1
+6907642,CARSAT Hauts de France - Data engineer (H/F),GIT,http://data.europa.eu/esco/skill/9d2e926f-53d9-41f5-98f3-19dfaa687f3f,outils de gestion de configuration logicielle,"mmation orientée objet (POO) et connaissance du langage Python
+Maîtrise des outils de versioning : GIT
+Connaissance d'outils d'intégration et le déploiement continu (CI/CD) : JenKins, Gitlab, Bash.
+Ma",baseline_lexicale_v2,description,git,GIT,alternativeLabel,ESCO,candidat_lexical,4800,4803,1
+8423962,Contrôleur Financier(e) & Data Analyst (H/F),Paris,http://data.europa.eu/esco/skill/2cc75284-f385-42d6-9b70-8262bc6c603a,paris,"ntrat : CDD 9 mois - Cadre au forfait jours.
+
+- Lieu : Saint-Sébastien-sur-Loire / Nantes (44) ou Paris, avec politique de télétravail organisée.
+
+Notre processus de recrutement
+
+Échange RH (-30 min ",baseline_lexicale_v2,description,paris,paris,preferredLabel,ESCO,candidat_lexical,4890,4895,1
+6907642,CARSAT Hauts de France - Data engineer (H/F),algorithmes,http://data.europa.eu/esco/skill/54924a2c-daca-40d3-9716-4b38ceb04f38,algorithmes,"sations de données (Merise / Etoile / Flocon / Dénormalisation).
+La connaissance des techniques et algorithmes...",baseline_lexicale_v2,description,algorithmes,algorithmes,preferredLabel,ESCO,candidat_lexical,5020,5031,1

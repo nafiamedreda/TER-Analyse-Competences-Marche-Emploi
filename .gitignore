@@ -31,3 +31,6 @@ htmlcov/
 # Fichiers du système
 .DS_Store
 Thumbs.db
+
+# Nettoyage France Travail : tables INSEE (à télécharger)
+/data/raw/insee/

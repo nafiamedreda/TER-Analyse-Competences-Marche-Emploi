@@ -1,3 +1,7 @@
+# Auteur responsable : Amina Boudaouine
+# Contribution : Préparation légère des textes et validation de l’échantillon commun inchangé.
+# Attribution établie par l’historique Git de ce fichier ; assistance au développement possible.
+
 """Prépare les textes France Travail sans matching ni modification de la source.
 
 Les 21 colonnes sources sont conservées, dont description intégralement.
@@ -27,11 +31,13 @@ COLONNES_ECHANTILLON = (
 )
 
 
+# Implémentation de cette fonction : Amina Boudaouine (historique Git).
 def normaliser_texte(texte):
     """Minuscules et espaces uniquement ; ponctuation et accents préservés."""
     return re.sub(r"\s+", " ", texte.lower()).strip()
 
 
+# Implémentation de cette fonction : Amina Boudaouine (historique Git).
 def verifier_echantillon(offres):
     """Vérifie les 25 offres communes sans sélectionner ni écrire de fichier."""
     with ECHANTILLON.open(encoding="utf-8-sig", newline="") as fichier:
@@ -52,6 +58,7 @@ def verifier_echantillon(offres):
     return selection
 
 
+# Implémentation de cette fonction : Amina Boudaouine (historique Git).
 def ecrire_csv(chemin, colonnes, offres):
     with chemin.open("w", encoding="utf-8-sig", newline="") as fichier:
         writer = csv.DictWriter(fichier, fieldnames=colonnes, extrasaction="ignore")
@@ -59,6 +66,7 @@ def ecrire_csv(chemin, colonnes, offres):
         writer.writerows(offres)
 
 
+# Implémentation de cette fonction : Amina Boudaouine (historique Git).
 def main():
     with SOURCE.open(encoding="utf-8-sig", newline="") as fichier:
         lecteur = csv.DictReader(fichier)

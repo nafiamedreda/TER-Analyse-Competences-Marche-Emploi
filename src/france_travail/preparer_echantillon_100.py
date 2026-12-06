@@ -1,3 +1,7 @@
+# Auteur responsable : Amina Boudaouine
+# Contribution : Échantillonnage diversifié et corrections ciblées des redondances textuelles.
+# Attribution établie par l’historique Git de ce fichier ; assistance au développement possible.
+
 """Prépare ou corrige un échantillon de 100 offres sans textes exacts répétés.
 
 Aucune annotation, aucun matching et aucune modification des fichiers sources.
@@ -58,6 +62,7 @@ REMPLACEMENTS = {
 DIMENSIONS = ("code_rome", "intitule_rome", "type_contrat", "region", "mois", "titre")
 
 
+# Implémentation de cette fonction : Amina Boudaouine (historique Git).
 def lire_csv(chemin):
     with chemin.open(encoding="utf-8-sig", newline="") as fichier:
         lecteur = csv.DictReader(fichier)
@@ -70,6 +75,7 @@ def lire_csv(chemin):
     return colonnes, offres
 
 
+# Implémentation de cette fonction : Amina Boudaouine (historique Git).
 def categories(offre):
     """Clés d'équilibrage uniquement ; les textes enregistrés restent intacts."""
     mois = datetime.fromisoformat(offre["date_creation"].replace("Z", "+00:00")).strftime("%Y-%m")
@@ -83,6 +89,7 @@ def categories(offre):
     )
 
 
+# Implémentation de cette fonction : Amina Boudaouine (historique Git).
 def selectionner(source, initial, colonnes_initiales):
     if len(source) != TAILLE_SOURCE:
         raise ValueError(f"{TAILLE_SOURCE} offres sources attendues, {len(source)} reçues.")
@@ -118,6 +125,7 @@ def selectionner(source, initial, colonnes_initiales):
     cles = {o["job_id"]: categories(o) for o in source}
     compteurs = [Counter() for _ in DIMENSIONS]
 
+    # Implémentation de cette fonction : Amina Boudaouine (historique Git).
     def compter(offre):
         for compteur, cle in zip(compteurs, cles[offre["job_id"]]):
             compteur[cle] += 1
@@ -157,16 +165,19 @@ def selectionner(source, initial, colonnes_initiales):
     return selection
 
 
+# Implémentation de cette fonction : Amina Boudaouine (historique Git).
 def non_suspect(offre):
     """Seules les valeurs explicitement fausses sont admises en candidature."""
     return offre["doublon_suspect"].strip().lower() in {"false", "0", "faux", "non"}
 
 
+# Implémentation de cette fonction : Amina Boudaouine (historique Git).
 def texte_distinct(offre, selection):
     return all(offre[c] != autre[c] for autre in selection
                for c in ("description", "texte_normalise"))
 
 
+# Implémentation de cette fonction : Amina Boudaouine (historique Git).
 def groupes_doublons(offres):
     resultat = {}
     for champ in ("description", "texte_normalise"):
@@ -177,6 +188,7 @@ def groupes_doublons(offres):
     return resultat
 
 
+# Implémentation de cette fonction : Amina Boudaouine (historique Git).
 def verifier_textes_uniques(offres):
     groupes = groupes_doublons(offres)
     if any(groupes.values()):
@@ -184,6 +196,7 @@ def verifier_textes_uniques(offres):
                          + json.dumps(groupes, ensure_ascii=False))
 
 
+# Implémentation de cette fonction : Amina Boudaouine (historique Git).
 def corriger_existant(source, initial, colonnes_initiales, existant, colonnes_source):
     """Remplace seulement les six lignes autorisées ; conserve les autres valeurs."""
     if len(source) != TAILLE_SOURCE:
@@ -234,6 +247,7 @@ def corriger_existant(source, initial, colonnes_initiales, existant, colonnes_so
             raise ValueError("Pas de remplacement admissible sans texte répété.")
         compteurs = [Counter(categories(o)[i] for o in selection) for i in range(len(DIMENSIONS))]
         cible = categories(ancienne)
+        # Implémentation de cette fonction : Amina Boudaouine (historique Git).
         def score(offre):
             cles = categories(offre)
             return (*(int(a != b) for a, b in zip(cles[:5], cible[:5])),
@@ -259,6 +273,7 @@ def corriger_existant(source, initial, colonnes_initiales, existant, colonnes_so
     return resultat
 
 
+# Implémentation de cette fonction : Amina Boudaouine (historique Git).
 def afficher_repartitions(offres):
     for champ in ("type_contrat", "code_rome", "region", "mois"):
         if champ == "mois":
@@ -270,6 +285,7 @@ def afficher_repartitions(offres):
             print(f"  {valeur} : {n}")
 
 
+# Implémentation de cette fonction : Amina Boudaouine (historique Git).
 def main():
     empreinte_initiale = hashlib.sha256(INITIAL.read_bytes()).hexdigest()
     empreinte_source = hashlib.sha256(SOURCE.read_bytes()).hexdigest()

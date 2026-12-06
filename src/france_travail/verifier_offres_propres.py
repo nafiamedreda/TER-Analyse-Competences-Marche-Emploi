@@ -1,9 +1,14 @@
+# Auteur responsable : Amina Boudaouine
+# Contribution : Vérification de la copie du dataset nettoyé par Ania ; aucun nettoyage approfondi.
+# Attribution établie par l’historique Git de ce fichier ; assistance au développement possible.
+
 """Valide le dataset nettoyé sans le modifier (bibliothèque standard uniquement).
 
-Source : feature/nettoyage-offres, commit d'Ania du 28 novembre 2026
-62c539e461ed29fbc7c6c3f20d4492dcee04263b, data/processed/offres_propres.csv.
-La version finale comporte 577 offres : 615 - 18 stages - 9 offres à
-l'étranger - 11 métiers hors périmètre. Les doublons suspects sont conservés.
+Source : feature/nettoyage-offres, commit d'Ania du 30 novembre 2026
+82137f1a3eb25aea08f13b6bdc2a71260d01aad6, data/processed/offres_propres.csv.
+La version finale comporte 552 offres : 615 - 22 stages - 9 offres à
+l'étranger - 18 métiers hors périmètre - 14 exclusions manuelles.
+Les doublons suspects sont conservés.
 """
 
 import csv
@@ -20,6 +25,7 @@ CHAMPS_ANALYSE = ("code_rome",)
 LOCALISATION = ("lieu_libelle", "commune", "departement", "region")
 
 
+# Implémentation de cette fonction : Amina Boudaouine (historique Git).
 def main():
     erreurs = []
     with FICHIER.open(encoding="utf-8-sig", newline="") as fichier:
@@ -84,9 +90,10 @@ def main():
             print(f"    {actifs} offres signalées ; aucune suppression effectuée.")
 
     print("\nRéférence historique : 597 après retrait des seuls 18 stages.")
-    print("Version finale d'Ania : 577 après 9 retraits géographiques et 11 métiers supplémentaires.")
-    if len(offres) != 577:
-        print("ATTENTION : effectif différent de la version source validée (577).")
+    print("Historique : 615 → 597 → 577 → 552 offres.")
+    print("Version finale d'Ania : 552 offres après 63 retraits tracés.")
+    if len(offres) != 552:
+        erreurs.append(f"Effectif différent du corpus de référence : 552 attendues, {len(offres)} reçues.")
     if erreurs:
         for erreur in erreurs:
             print("ERREUR :", erreur)

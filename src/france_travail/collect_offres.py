@@ -1,3 +1,7 @@
+# Auteur responsable : Amina Boudaouine
+# Contribution : Collecte France Travail via OAuth2, recherches paginées et déduplication par identifiant.
+# Attribution établie par l’historique Git de ce fichier ; assistance au développement possible.
+
 # ============================================================
 # TER M1 MIASHS - France Travail x ESCO
 # Collecte des offres d'emploi Data / IA
@@ -9,6 +13,9 @@ import requests
 
 from datetime import datetime, timedelta, timezone
 from dotenv import load_dotenv
+from pathlib import Path
+
+DOSSIER_PROJET = Path(__file__).resolve().parents[2]
 
 
 # ============================================================
@@ -18,7 +25,7 @@ from dotenv import load_dotenv
 # Charge les variables présentes dans le fichier .env
 # Le CLIENT_ID et le CLIENT_SECRET ne sont donc pas écrits
 # directement dans le code ni envoyés sur GitHub.
-load_dotenv(override=True)
+load_dotenv(DOSSIER_PROJET / ".env", override=True)
 
 CLIENT_ID = os.getenv("CLIENT_ID")
 CLIENT_SECRET = os.getenv("CLIENT_SECRET")
@@ -67,6 +74,7 @@ DATE_MAXIMUM = date_maximum.strftime("%Y-%m-%dT%H:%M:%SZ")
 # 3. AUTHENTIFICATION FRANCE TRAVAIL
 # ============================================================
 
+# Implémentation de cette fonction : Amina Boudaouine (historique Git).
 def get_token():
     """
     Récupère un token OAuth2 permettant d'appeler
@@ -108,6 +116,7 @@ def get_token():
 # 4. RECHERCHE DES OFFRES AVEC PAGINATION
 # ============================================================
 
+# Implémentation de cette fonction : Amina Boudaouine (historique Git).
 def rechercher_offres(token, metier, contrat=None):
     """
     Recherche toutes les offres correspondant à un métier.
@@ -193,6 +202,7 @@ def rechercher_offres(token, metier, contrat=None):
 # 5. RECHERCHE DES OFFRES EN ALTERNANCE
 # ============================================================
 
+# Implémentation de cette fonction : Amina Boudaouine (historique Git).
 def rechercher_alternance(token, metier):
     """
     Recherche toutes les offres correspondant au métier
@@ -221,6 +231,7 @@ def rechercher_alternance(token, metier):
 # 6. SUPPRESSION DES DOUBLONS
 # ============================================================
 
+# Implémentation de cette fonction : Amina Boudaouine (historique Git).
 def dedoublonner(offres):
     """
     Supprime les doublons grâce à l'identifiant unique
@@ -243,6 +254,7 @@ def dedoublonner(offres):
 # 7. LANCEMENT DE LA COLLECTE
 # ============================================================
 
+# Implémentation de cette fonction : Amina Boudaouine (historique Git).
 def main():
 
     print("=" * 60)
@@ -471,10 +483,9 @@ def main():
         "%Y-%m-%d_%H-%M"
     )
 
-    nom_fichier = (
-        "data/raw/"
-        f"offres_france_travail_{date_fichier}.json"
-    )
+    dossier_sortie = DOSSIER_PROJET / "data" / "raw"
+    dossier_sortie.mkdir(parents=True, exist_ok=True)
+    nom_fichier = dossier_sortie / f"offres_france_travail_{date_fichier}.json"
 
     with open(
         nom_fichier,

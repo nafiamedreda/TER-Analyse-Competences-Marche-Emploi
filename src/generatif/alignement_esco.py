@@ -19,6 +19,8 @@ puis `extraction_llm.py` exécuté pour produire competences_llm.json.
 
 Utilisation (depuis la racine du dépôt) :
     python src/generatif/alignement_esco.py
+
+Auteur : Ania Aït Cherif
 """
 
 import json

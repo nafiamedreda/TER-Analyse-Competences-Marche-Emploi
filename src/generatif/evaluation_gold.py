@@ -32,6 +32,8 @@ dépendent pas des annotations incertaines.
 Utilisation (depuis la racine du dépôt) :
     python src/generatif/evaluation_gold.py
     python src/generatif/evaluation_gold.py --sans-faible
+
+Auteur : Ania Aït Cherif
 """
 
 import re

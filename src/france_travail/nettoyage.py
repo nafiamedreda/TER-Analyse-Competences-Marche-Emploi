@@ -9,6 +9,8 @@ Lit un fichier d'offres, applique les règles du dictionnaire de données
 Utilisation (depuis la racine du dépôt) :
     python src/france_travail/nettoyage.py                  # vraies offres (JSON)
     python src/france_travail/nettoyage.py data/raw/offres_fictives.csv   # test
+
+Auteur : Ania Aït Cherif
 """
 
 import json

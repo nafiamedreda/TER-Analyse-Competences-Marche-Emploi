@@ -1,20 +1,21 @@
 """
 Prépare le fichier d'annotation du gold standard (plan de projet, phase 5).
 
-Contrairement à preparer_annotation.py, l'annotateur ne juge pas les
-propositions des méthodes : il lit chaque offre et relève toutes les
-compétences demandées, selon le schéma du plan de projet :
+L'annotateur ne regarde pas les propositions des méthodes : il lit chaque
+offre et relève toutes les compétences demandées, selon le schéma du plan de projet :
 offre, passage (span dans le texte), compétence, URI ESCO correcte,
 confiance, commentaire. Les méthodes sont ensuite comparées à ce jeu de
 référence, ce qui permet de distinguer les erreurs d'extraction (compétence
 oubliée ou inventée) des erreurs de rapprochement vers ESCO (mauvais concept).
 
-Les offres déjà réparties pour l'annotation commune gardent leur annotateur ;
-les autres sont réparties selon PARTS.
+Si gold_standard.xlsx existe déjà, ses offres gardent leur annotateur ;
+les nouvelles offres sont réparties selon PARTS.
 
 Utilisation (depuis la racine du dépôt) :
     python src/generatif/preparer_gold_standard.py                      # 25 offres communes
     python src/generatif/preparer_gold_standard.py chemin/echantillon.csv   # ex. les 100 offres
+
+Auteur : Ania Aït Cherif
 """
 
 import json
@@ -26,8 +27,9 @@ from openpyxl.worksheet.datavalidation import DataValidation
 
 from alignement_esco import FICHIER_ESCO
 from extraction_llm import DOSSIER
-from preparer_annotation import ANNOTATEURS, DOSSIER_ANNOTATION, FICHIER_ANNOTATION
 
+DOSSIER_ANNOTATION = DOSSIER / "data" / "annotation"
+ANNOTATEURS = ["Amina", "Ania", "Rayid", "Reda"]
 FICHIER_ECHANTILLON = DOSSIER / "data" / "processed" / "echantillon_offres_extraction.csv"
 FICHIER_GOLD = DOSSIER_ANNOTATION / "gold_standard.xlsx"
 # Lignes vides prévues par offre (une par compétence relevée).
@@ -76,8 +78,11 @@ def repartir(offres, deja):
 def main():
     fichier = sys.argv[1] if len(sys.argv) > 1 else FICHIER_ECHANTILLON
     echantillon = pd.read_csv(fichier, dtype=str, encoding="utf-8-sig")
-    anciens = pd.read_excel(FICHIER_ANNOTATION, sheet_name="offres", dtype=str)
-    qui = repartir(echantillon["job_id"], anciens.set_index("job_id")["annotateur"].to_dict())
+    deja = {}
+    if FICHIER_GOLD.exists():
+        anciens = pd.read_excel(FICHIER_GOLD, sheet_name="offres", dtype=str)
+        deja = anciens.set_index("offre")["annotateur"].to_dict()
+    qui = repartir(echantillon["job_id"], deja)
 
     offres = echantillon[["job_id", "titre", "description"]].copy()
     offres.insert(0, "annotateur", offres["job_id"].map(qui))

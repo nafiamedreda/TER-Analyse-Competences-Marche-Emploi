@@ -13,6 +13,8 @@ Utilisation (depuis la racine du dépôt) :
     python src/generatif/extraction_llm.py 30       # 30 offres tirées au hasard
     python src/generatif/extraction_llm.py data/processed/offres_baseline_test_20.csv
         # les offres d'un fichier (ex. échantillon de la baseline lexicale)
+
+Auteur : Ania Aït Cherif
 """
 
 import json

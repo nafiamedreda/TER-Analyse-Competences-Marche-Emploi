@@ -1,0 +1,5 @@
+methode,extraction_precision,extraction_rappel,extraction_f1,alignement_precision,alignement_rappel,alignement_f1,exactitude_rapprochement,recall_at_1,recall_at_5,mrr
+lexicale (baseline),0.614,0.226,0.33,0.421,0.216,0.285,0.605,,,
+embeddings seuls,0.713,0.513,0.597,0.434,0.196,0.27,0.526,0.442,0.614,0.511
+embeddings + LLM,0.713,0.513,0.597,0.408,0.287,0.337,0.492,0.442,0.614,0.511
+hybride : lexicale OU embeddings + LLM,0.68,0.577,0.624,0.344,0.352,0.348,0.51,,,

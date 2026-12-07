@@ -37,5 +37,3 @@ Thumbs.db
 
 # Partie générative : vecteurs ESCO (lourds, recalculés par alignement_esco.py)
 /data/processed/esco_vecteurs_*.npz
-# Clé méthodes de l'annotation : hors du dépôt pendant l'annotation (régénérée par le script)
-/data/annotation/cle_methodes.csv

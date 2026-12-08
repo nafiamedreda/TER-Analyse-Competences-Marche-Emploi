@@ -139,6 +139,6 @@ La baseline lexicale n'a trouvé aucune compétence pour 4 des 100 offres ; ces 
 - **Erreurs de rapprochement** : ex. « Intégration et déploiement continu Jenkins » → *systèmes embarqués*.
 - **Synonymes ESCO surprenants** : « développement logiciel » est un synonyme officiel d'*environnement de développement intégré*, et la règle du score ≥ 0,90 l'accepte.
 - **Choix final perfectible** : le bon concept est parmi les 5 candidats dans 61 % des cas, mais choisi en premier dans 44 % des cas.
-- **Seuils (0,60 ; 0,75 ; 0,90) fixés à la main**, sur un premier test de 18 offres (`offres_baseline_test_20.csv`), distinct de l'échantillon d'évaluation.
+- **Seuils (0,60 ; 0,75 ; 0,90) fixés à la main**, sur un premier test de 18 offres (`offres_baseline_test_20.csv`). 3 de ces offres (7165131, 7734810, 8017050) font aussi partie des 100 offres d'évaluation, ce qui introduit un léger biais.
 - **Petit modèle (7 milliards de paramètres)** : il oublie parfois des outils quand une offre en cite beaucoup.
 - **Évaluation** : un seul annotateur par offre (pas de mesure d'accord entre annotateurs), et correspondance des compétences par mots communs pour l'extraction.
